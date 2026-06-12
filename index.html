@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Way2Deutsch C-Test тренажер в формате onSET для подготовки к немецкому Einstufungstest." />
+    <title>Way2Deutsch · onSET Trainer</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-frame">
+      <header class="top">
+        <a class="brand" href="#home" data-view-link="home">
+          <span>
+            <strong>Way2Deutsch</strong>
+            <small>onSET Trainer</small>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Навигация">
+          <a href="#home" data-view-link="home">Главная</a>
+          <a href="#library" data-view-link="library">Библиотека</a>
+          <a href="#custom" data-view-link="custom">Свой тест</a>
+          <a href="#mock" data-view-link="mock">Пробный экзамен</a>
+          <a href="#progress" data-view-link="progress">Прогресс</a>
+        </nav>
+      </header>
+
+      <main class="shell">
+      <section class="view active" id="home">
+        <div class="hero">
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              <span>ГОТОВЬСЯ К onSET</span>
+              <span class="red">В СТИЛЕ</span>
+              <span class="yellow">WAY2DEUTSCH</span>
+            </h1>
+            <p class="subtitle">C-Test тренажёр · тексты · mock exam</p>
+            <div class="actions">
+              <button class="primary arrow-button" data-action="open-practice">Начать тренировку</button>
+              <button class="secondary arrow-button" data-action="open-library">Открыть библиотеку</button>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="dots"></div>
+            <div class="stopwatch">
+              <img src="assets/stopwatch.png" alt="" />
+            </div>
+            <img class="paper-clip paper-clip-back" src="assets/paperclip.png" alt="" />
+            <div class="paper-note">
+              <span class="tape"></span>
+              <h2>C-Test</h2>
+              <p>
+                In vielen Studiengängen spielen digitale Arbeitsformen eine
+                immer größ<span class="note-blank short"></span> Rolle. Studierende müssen
+                Informationen gez<span class="note-blank short"></span> auswählen,
+                Quellen kritisch beur<span class="note-blank short"></span> und eigene
+                Argumente klar formul<span class="note-blank short"></span>. Wer Texte aufmerksam
+                liest, erkennt Zusammenh<span class="note-blank short"></span> schneller und
+                kann fehlende Wortteile sicher ergän<span class="note-blank short"></span>.
+              </p>
+            </div>
+            <img class="paper-clip paper-clip-front" src="assets/paperclip.png" alt="" />
+          </div>
+        </div>
+
+        <div class="grid four">
+          <article class="panel feature-card">
+            <span class="card-icon" aria-hidden="true">
+              <svg class="card-svg" viewBox="0 0 48 48" focusable="false">
+                <path d="M8 12c6 0 10 1 16 5v24c-6-4-10-5-16-5V12Z"></path>
+                <path d="M40 12c-6 0-10 1-16 5v24c6-4 10-5 16-5V12Z"></path>
+                <path d="M24 17v24"></path>
+                <path d="M12 18c3 0 6 1 9 3"></path>
+                <path d="M36 18c-3 0-6 1-9 3"></path>
+              </svg>
+            </span>
+            <h2>Библиотека текстов</h2>
+            <p>Тексты в формате C-Test по темам, уровням и типам заданий.</p>
+            <button class="link-button" data-action="open-library" type="button">Открыть библиотеку</button>
+          </article>
+          <article class="panel feature-card">
+            <span class="card-icon icon-flash" aria-hidden="true"></span>
+            <h2>Mock Exam</h2>
+            <p>8 текстов, 40 минут, автоматический переход и итоговая шкала.</p>
+            <button class="link-button" data-action="open-mock" type="button">Пройти экзамен</button>
+          </article>
+          <article class="panel feature-card">
+            <span class="card-icon" aria-hidden="true">
+              <svg class="card-svg" viewBox="0 0 48 48" focusable="false">
+                <path d="M14 7h15l7 7v27H14V7Z"></path>
+                <path d="M29 7v8h7"></path>
+                <path d="M18 23h12"></path>
+                <path d="M18 30h8"></path>
+                <path d="M28 35l8-8 4 4-8 8-5 1 1-5Z"></path>
+              </svg>
+            </span>
+            <h2>Свой тест</h2>
+            <p>Вставьте любой немецкий текст и получите C-Test с рандомными пропусками.</p>
+            <button class="link-button" data-action="open-custom" type="button">Сделать тест</button>
+          </article>
+          <article class="panel feature-card">
+            <span class="card-icon icon-chart" aria-hidden="true"></span>
+            <h2>Прогресс</h2>
+            <p>История попыток, лучший mock exam и слабые темы по ошибкам.</p>
+            <button class="link-button" data-action="open-progress" type="button">Смотреть прогресс</button>
+          </article>
+        </div>
+
+        <section class="sample-card">
+          <div class="sample-head">
+            <div>
+              <h2>Пример C-Test</h2>
+              <span class="level-pill">Уровень: B2</span>
+            </div>
+            <div class="sample-nav" aria-hidden="true">
+              <span>Текст 12 / 105</span>
+              <button type="button">←</button>
+              <button type="button">→</button>
+            </div>
+          </div>
+          <p>
+            Digitale Technologien verändern gesellschaftliche Strukturen tiefgr<span class="sample-blank"></span>
+            (1). Sie beeinflussen, wie Menschen arbeiten, kommunizieren und lernen.
+            Viele beobachten diese Entwicklungen mit wach<span class="sample-blank short"></span> (2)
+            Interesse, während andere den schnellen Wandel kritisch bew<span class="sample-blank short"></span> (3).
+          </p>
+          <p>
+            Deshalb wird digitale Bildung zu einer zentralen Voraus<span class="sample-blank"></span> (4)
+            für Teilhabe, Orientierung und selbstständige Entscheidungen im Alltag.
+            Wer Informationen sorgfältig vergl<span class="sample-blank short"></span> (5),
+            kann neue Werkzeuge gezielter einord<span class="sample-blank short"></span> (6).
+          </p>
+        </section>
+
+        <section class="telegram-card">
+          <div>
+            <p class="label">Way2Deutsch в Telegram</p>
+            <h2>Больше немецкого каждый день</h2>
+            <p>
+              Живой немецкий, полезная лексика, грамматика, мини-разборы,
+              заметки про жизнь и учёбу в Австрии и Германии.
+            </p>
+          </div>
+          <a class="primary telegram-link" href="https://t.me/Way2Deutsch" target="_blank" rel="noreferrer">
+            Открыть Telegram
+          </a>
+        </section>
+      </section>
+
+      <section class="view" id="custom">
+        <div class="head">
+          <div>
+            <p class="label">Свой C-Test</p>
+            <h1>Сделай свой тест</h1>
+          </div>
+        </div>
+
+        <div class="grid practice-grid">
+          <section class="panel">
+            <label class="text-field">
+              Немецкий текст
+              <textarea id="customSource" rows="10" placeholder="Вставьте сюда немецкий текст. Лучше минимум 120–150 слов, чтобы генератор смог выбрать 20 хороших пропусков."></textarea>
+            </label>
+            <div class="custom-controls">
+              <label>
+                Количество пропусков
+                <input id="customGapCount" type="number" min="5" max="40" value="20" />
+              </label>
+              <label>
+                Сложность
+                <select id="customDifficulty">
+                  <option value="normal">Обычная</option>
+                  <option value="hard">Сложнее</option>
+                </select>
+              </label>
+            </div>
+            <div class="actions">
+              <button class="primary" data-action="generate-custom">Сгенерировать C-Test</button>
+              <button class="secondary" data-action="clear-custom">Очистить</button>
+            </div>
+            <p class="result" id="customNotice" aria-live="polite"></p>
+          </section>
+
+          <aside class="panel">
+            <h2>Как работает</h2>
+            <p>Генератор случайно выбирает подходящие слова, но не трогает первое и последнее предложение.</p>
+            <p>Имена, числа, даты, email, ссылки, аббревиатуры и короткие слова пропускаются.</p>
+            <p>Это тренировочная генерация, не официальный onSET.</p>
+          </aside>
+        </div>
+
+        <section class="panel hidden" id="customWork">
+          <div class="meta">
+            <span id="customTotal"></span>
+            <span>Рандомные пропуски</span>
+          </div>
+          <div class="ctest" id="customText"></div>
+          <div class="umlaut-row" aria-label="Немецкие символы">
+            <button class="secondary symbol" data-symbol="ä" type="button">ä</button>
+            <button class="secondary symbol" data-symbol="ö" type="button">ö</button>
+            <button class="secondary symbol" data-symbol="ü" type="button">ü</button>
+            <button class="secondary symbol" data-symbol="ß" type="button">ß</button>
+          </div>
+          <div class="actions">
+            <button class="primary" data-action="check-custom">Проверить</button>
+            <button class="secondary" data-action="regenerate-custom">Сгенерировать заново</button>
+          </div>
+          <p class="result" id="customResult" aria-live="polite"></p>
+          <div class="errors" id="customErrors"></div>
+        </section>
+      </section>
+
+      <section class="view" id="library">
+        <div class="head">
+          <div>
+            <p class="label">Библиотека</p>
+            <h1>Тексты</h1>
+          </div>
+        </div>
+        <div class="panel filters">
+          <label>
+            Поиск
+            <input id="searchInput" type="search" placeholder="Название или тема" />
+          </label>
+          <label>
+            Уровень
+            <select id="levelFilter">
+              <option value="all">Все уровни</option>
+              <option value="A2">A2</option>
+              <option value="B1">B1</option>
+              <option value="B2">B2</option>
+              <option value="C1">C1</option>
+            </select>
+          </label>
+          <label>
+            Тема
+            <select id="topicFilter">
+              <option value="all">Все темы</option>
+            </select>
+          </label>
+          <label>
+            Статус
+            <select id="statusFilter">
+              <option value="all">Все</option>
+              <option value="completed">Пройденные</option>
+              <option value="new">Непройденные</option>
+            </select>
+          </label>
+        </div>
+        <div class="library-grid" id="libraryList"></div>
+      </section>
+
+      <section class="view" id="practice">
+        <div class="head">
+          <div>
+            <p class="label">Тренировка одного теста</p>
+            <h1 id="practiceHeading">Текст</h1>
+          </div>
+          <label class="select-wrap">
+            Выберите текст
+            <select id="testSelect"></select>
+          </label>
+        </div>
+
+        <div class="grid practice-grid">
+          <section class="panel">
+            <div class="meta">
+              <span id="practiceLevel"></span>
+              <span id="practiceTopic"></span>
+              <span id="practiceTotal"></span>
+            </div>
+            <div class="ctest" id="practiceText"></div>
+            <div class="umlaut-row" aria-label="Немецкие символы">
+              <button class="secondary symbol" data-symbol="ä" type="button">ä</button>
+              <button class="secondary symbol" data-symbol="ö" type="button">ö</button>
+              <button class="secondary symbol" data-symbol="ü" type="button">ü</button>
+              <button class="secondary symbol" data-symbol="ß" type="button">ß</button>
+            </div>
+            <div class="actions">
+              <button class="primary" data-action="check-practice">Проверить</button>
+              <button class="secondary" data-action="clear-practice">Очистить</button>
+            </div>
+            <p class="result" id="practiceResult" aria-live="polite"></p>
+            <div class="errors" id="practiceErrors"></div>
+          </section>
+
+          <aside class="panel">
+            <h2>Правило</h2>
+            <p>Вводите только недостающую часть слова.</p>
+            <p>Если ученик вводит полное слово, тренажер тоже засчитывает ответ.</p>
+            <p>Регистр букв не важен. Umlaut и написание важны.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="view" id="mock">
+        <div class="head">
+          <div>
+            <p class="label">Mock Exam</p>
+            <h1>Пробный экзамен</h1>
+          </div>
+          <div class="timer" id="timer">05:00</div>
+        </div>
+
+        <section class="panel" id="mockStart">
+          <h2>8 текстов · 40 минут</h2>
+          <p>
+            На каждый текст дается 5 минут. После завершения текста вернуться
+            назад нельзя. Каждый запуск собирает новый набор из 8 текстов:
+            2 A2, 4 текста среднего уровня B1/B2 и 2 C1.
+          </p>
+          <p class="muted">Результат является тренировочной шкалой Way2Deutsch.</p>
+          <div class="actions">
+            <button class="primary" data-action="start-mock">Сгенерировать новый mock</button>
+            <button class="secondary" data-action="start-mock">Начать случайный экзамен</button>
+          </div>
+        </section>
+
+        <section class="panel hidden" id="mockWork">
+          <div class="meta">
+            <span id="mockStep"></span>
+            <span id="mockLiveScore"></span>
+          </div>
+          <h2 id="mockHeading"></h2>
+          <div class="ctest" id="mockText"></div>
+          <div class="actions">
+            <button class="primary" data-action="finish-mock-text">Завершить текст</button>
+          </div>
+          <p class="result" id="mockNotice" aria-live="polite"></p>
+        </section>
+
+        <section class="panel hidden" id="mockFinish">
+          <h2>Итог</h2>
+          <p id="mockFinal"></p>
+          <p id="mockPercent"></p>
+          <p id="mockLevel"></p>
+          <p class="muted">Это тренировочная шкала Way2Deutsch, не официальный результат onSET.</p>
+          <div class="list compact" id="mockDetails"></div>
+          <div class="errors" id="mockErrors"></div>
+          <button class="secondary" data-action="restart-mock">Начать заново</button>
+        </section>
+      </section>
+
+      <section class="view" id="progress">
+        <div class="head">
+          <div>
+            <p class="label">Прогресс</p>
+            <h1>История попыток</h1>
+          </div>
+          <button class="secondary" data-action="reset-progress">Сбросить</button>
+        </div>
+
+        <div class="grid three">
+          <article class="panel stat">
+            <span>Пройденных тестов</span>
+            <strong id="completedTests">0 / 8</strong>
+          </article>
+          <article class="panel stat">
+            <span>Средний результат</span>
+            <strong id="averageScore">0%</strong>
+          </article>
+          <article class="panel stat">
+            <span>Лучший mock exam</span>
+            <strong id="bestMock">0 / 160</strong>
+          </article>
+        </div>
+
+        <div class="panel">
+          <h2>Последние 10 результатов</h2>
+          <div class="list compact" id="history"></div>
+        </div>
+        <div class="panel progress-panel">
+          <h2>Слабые фокусы по ошибкам</h2>
+          <div class="list compact" id="weakTopics"></div>
+        </div>
+      </section>
+      </main>
+
+      <footer class="footer">
+        <span>Way2Deutsch · C-Test тренажер в формате onSET</span>
+        <a href="https://t.me/Way2Deutsch" target="_blank" rel="noreferrer">Telegram</a>
+      </footer>
+    </div>
+
+    <script src="tests.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
