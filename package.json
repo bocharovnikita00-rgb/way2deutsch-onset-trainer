@@ -1,0 +1,6 @@
+{
+  "name":"way2deutsch-onset-trainer",
+  "version":"2.0.0",
+  "private":true,
+  "scripts":{"build":"node scripts/build-content.cjs","test":"node --test test/*.test.cjs"}
+}
