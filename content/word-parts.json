@@ -1,0 +1,400 @@
+{
+  "Arbeitsphasen": [
+    "Arbeits",
+    "phasen"
+  ],
+  "Arbeitsplatzes": [
+    "Arbeits",
+    "platzes"
+  ],
+  "Ausgangspunkt": [
+    "Ausgangs",
+    "punkt"
+  ],
+  "Bahnhof": [
+    "Bahn",
+    "hof"
+  ],
+  "Bevölkerungsgruppen": [
+    "Bevölkerungs",
+    "gruppen"
+  ],
+  "Bewertungskriterien": [
+    "Bewertungs",
+    "kriterien"
+  ],
+  "Datensammlung": [
+    "Daten",
+    "sammlung"
+  ],
+  "Einflussgrößen": [
+    "Einfluss",
+    "größen"
+  ],
+  "Entscheidungsschritt": [
+    "Entscheidungs",
+    "schritt"
+  ],
+  "Erwerbstätigkeit": [
+    "Erwerbs",
+    "tätigkeit"
+  ],
+  "Fachtexte": [
+    "Fach",
+    "texte"
+  ],
+  "Feierabend": [
+    "Feier",
+    "abend"
+  ],
+  "Fürsorgearbeit": [
+    "Fürsorge",
+    "arbeit"
+  ],
+  "Hallenbad": [
+    "Hallen",
+    "bad"
+  ],
+  "Kennzahlen": [
+    "Kenn",
+    "zahlen"
+  ],
+  "Maßstäbe": [
+    "Maß",
+    "stäbe"
+  ],
+  "Messergebnisse": [
+    "Mess",
+    "ergebnisse"
+  ],
+  "Muttersprachen": [
+    "Mutter",
+    "sprachen"
+  ],
+  "Nutzerverhalten": [
+    "Nutzer",
+    "verhalten"
+  ],
+  "Nutzungskosten": [
+    "Nutzungs",
+    "kosten"
+  ],
+  "Preisbildung": [
+    "Preis",
+    "bildung"
+  ],
+  "Radfahren": [
+    "Rad",
+    "fahren"
+  ],
+  "Reisekette": [
+    "Reise",
+    "kette"
+  ],
+  "Schutzmaßnahmen": [
+    "Schutz",
+    "maßnahmen"
+  ],
+  "Sitzgelegenheiten": [
+    "Sitz",
+    "gelegenheiten"
+  ],
+  "Sonnenstrahlung": [
+    "Sonnen",
+    "strahlung"
+  ],
+  "Sonntag": [
+    "Sonn",
+    "tag"
+  ],
+  "Spielräume": [
+    "Spiel",
+    "räume"
+  ],
+  "Sportangebot": [
+    "Sport",
+    "angebot"
+  ],
+  "Tatsachen": [
+    "Tat",
+    "sachen"
+  ],
+  "Umsteigezeit": [
+    "Umsteige",
+    "zeit"
+  ],
+  "Vorstellungsgespräch": [
+    "Vorstellungs",
+    "gespräch"
+  ],
+  "Wasserzufuhr": [
+    "Wasser",
+    "zufuhr"
+  ],
+  "Wochenende": [
+    "Wochen",
+    "ende"
+  ],
+  "Wohnkosten": [
+    "Wohn",
+    "kosten"
+  ],
+  "bedarfsgerechte": [
+    "bedarfs",
+    "gerechte"
+  ],
+  "darzustellen": [
+    "dar",
+    "zu",
+    "stellen"
+  ],
+  "einhergehende": [
+    "einher",
+    "gehende"
+  ],
+  "hervorheben": [
+    "hervor",
+    "heben"
+  ],
+  "hervorrufen": [
+    "hervor",
+    "rufen"
+  ],
+  "hinausbringt": [
+    "hinaus",
+    "bringt"
+  ],
+  "hineinstellen": [
+    "hinein",
+    "stellen"
+  ],
+  "personenbezogener": [
+    "personen",
+    "bezogener"
+  ],
+  "weiterentwickelt": [
+    "weiter",
+    "entwickelt"
+  ],
+  "zugutekommen": [
+    "zugute",
+    "kommen"
+  ],
+  "Abendkurs": [
+    "Abend",
+    "kurs"
+  ],
+  "Nachmittag": [
+    "Nach",
+    "mittag"
+  ],
+  "Wochenenden": [
+    "Wochen",
+    "enden"
+  ],
+  "zusammengekommen": [
+    "zusammen",
+    "gekommen"
+  ],
+  "Bushaltestelle": [
+    "Bus",
+    "halte",
+    "stelle"
+  ],
+  "Lieblingsfigur": [
+    "Lieblings",
+    "figur"
+  ],
+  "weitergehen": [
+    "weiter",
+    "gehen"
+  ],
+  "Bildschirm": [
+    "Bild",
+    "schirm"
+  ],
+  "Steckdose": [
+    "Steck",
+    "dose"
+  ],
+  "Großmutter": [
+    "Groß",
+    "mutter"
+  ],
+  "Spielplatz": [
+    "Spiel",
+    "platz"
+  ],
+  "fehlerfrei": [
+    "fehler",
+    "frei"
+  ],
+  "Ankunftszeit": [
+    "Ankunfts",
+    "zeit"
+  ],
+  "Ansprechpersonen": [
+    "Ansprech",
+    "personen"
+  ],
+  "Antwortmöglichkeiten": [
+    "Antwort",
+    "möglichkeiten"
+  ],
+  "Arbeitszeit": [
+    "Arbeits",
+    "zeit"
+  ],
+  "Aussagekraft": [
+    "Aussage",
+    "kraft"
+  ],
+  "Bewertungsverfahren": [
+    "Bewertungs",
+    "verfahren"
+  ],
+  "Bildungswege": [
+    "Bildungs",
+    "wege"
+  ],
+  "Dienstleistungen": [
+    "Dienst",
+    "leistungen"
+  ],
+  "Erholungsphasen": [
+    "Erholungs",
+    "phasen"
+  ],
+  "Fehlalarme": [
+    "Fehl",
+    "alarme"
+  ],
+  "Fragestellung": [
+    "Frage",
+    "stellung"
+  ],
+  "Freiraum": [
+    "Frei",
+    "raum"
+  ],
+  "Grundrisse": [
+    "Grund",
+    "risse"
+  ],
+  "Hauptsaison": [
+    "Haupt",
+    "saison"
+  ],
+  "Kaufkraft": [
+    "Kauf",
+    "kraft"
+  ],
+  "Messverfahren": [
+    "Mess",
+    "verfahren"
+  ],
+  "Nachmittage": [
+    "Nach",
+    "mittage"
+  ],
+  "Passwortmanager": [
+    "Passwort",
+    "manager"
+  ],
+  "Preisentwicklung": [
+    "Preis",
+    "entwicklung"
+  ],
+  "Rückgabemöglichkeiten": [
+    "Rückgabe",
+    "möglichkeiten"
+  ],
+  "Sachverhalt": [
+    "Sach",
+    "verhalt"
+  ],
+  "Schreibweise": [
+    "Schreib",
+    "weise"
+  ],
+  "Schulferien": [
+    "Schul",
+    "ferien"
+  ],
+  "Spannungsverhältnis": [
+    "Spannungs",
+    "verhältnis"
+  ],
+  "Sprachverwendung": [
+    "Sprach",
+    "verwendung"
+  ],
+  "Standort": [
+    "Stand",
+    "ort"
+  ],
+  "Tagesablauf": [
+    "Tages",
+    "ablauf"
+  ],
+  "Tageszeiten": [
+    "Tages",
+    "zeiten"
+  ],
+  "Veranstaltungstag": [
+    "Veranstaltungs",
+    "tag"
+  ],
+  "Vergleichswerten": [
+    "Vergleichs",
+    "werten"
+  ],
+  "Verkehrsbelastung": [
+    "Verkehrs",
+    "belastung"
+  ],
+  "Werkzeug": [
+    "Werk",
+    "zeug"
+  ],
+  "Wohnumfeld": [
+    "Wohn",
+    "umfeld"
+  ],
+  "Zeitplan": [
+    "Zeit",
+    "plan"
+  ],
+  "Zeitpunkt": [
+    "Zeit",
+    "punkt"
+  ],
+  "Zeiträume": [
+    "Zeit",
+    "räume"
+  ],
+  "Öffnungszeiten": [
+    "Öffnungs",
+    "zeiten"
+  ],
+  "gesundheitsförderliche": [
+    "gesundheits",
+    "förderliche"
+  ],
+  "gleichbleibender": [
+    "gleich",
+    "bleibender"
+  ],
+  "wiederkehrende": [
+    "wieder",
+    "kehrende"
+  ],
+  "zurücktreten": [
+    "zurück",
+    "treten"
+  ],
+  "freihaben": [
+    "frei",
+    "haben"
+  ]
+}
