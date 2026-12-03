@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "a2-01",
+    "level": "A2",
+    "topic": "Учёба",
+    "title": "Ein Platz zum Lernen",
+    "intro": "In der Stadtbibliothek kann man nicht nur Bücher ausleihen.",
+    "body": "Viele Studierende kommen am Nachmittag hierher, weil sie einen ruhigen Arbeitsplatz suchen. An den großen Tischen sitzen sie nebeneinander und lesen ihre Bücher. Wer eine Pause braucht, geht in den kleinen Garten. Dort darf man auch etwas essen und trinken. Im Lesesaal ist das jedoch nicht erlaubt.",
+    "ending": "Die Bibliothek bleibt an Werktagen bis zum Abend geöffnet."
+  },
+  {
+    "id": "a2-02",
+    "level": "A2",
+    "topic": "Жильё и город",
+    "title": "Das Paket bei der Nachbarin",
+    "intro": "Manchmal kommt ein Paket an, wenn niemand zu Hause ist.",
+    "body": "Unser Nachbar arbeitet jeden Tag bis zum Abend und kann deshalb die Tür nicht öffnen. Seine Pakete nimmt oft eine ältere Nachbarin entgegen. Sie wohnt im ersten Stock und ist meistens zu Hause. Nach der Arbeit holt er seine Sachen bei ihr ab. Dabei sprechen die beiden kurz miteinander.",
+    "ending": "Aus dieser kleinen Hilfe ist inzwischen eine Freundschaft geworden."
+  },
+  {
+    "id": "a2-03",
+    "level": "A2",
+    "topic": "Транспорт и поездки",
+    "title": "Ein Ausflug mit der Bahn",
+    "intro": "Eine Fahrt ins Umland muss nicht teuer sein.",
+    "body": "Am Wochenende fahren viele Familien mit dem Zug an einen See. Die Kinder schauen während der Fahrt aus dem Fenster. Ihre Eltern haben etwas Obst und Brot eingepackt. Vom Bahnhof führt ein kurzer Weg direkt zum Wasser. Dort können alle schwimmen oder einfach in der Sonne sitzen.",
+    "ending": "Vor der Rückfahrt lohnt sich ein Blick auf den Fahrplan."
+  },
+  {
+    "id": "a2-04",
+    "level": "A2",
+    "topic": "Питание и здоровье",
+    "title": "Gemeinsam kochen",
+    "intro": "In einer Wohngemeinschaft teilen sich mehrere Menschen die Küche.",
+    "body": "Jeden Mittwoch kochen die Bewohner zusammen und essen am großen Tisch. Vorher kauft jemand frisches Gemüse auf dem Markt. Die anderen schneiden Kartoffeln, decken den Tisch oder bereiten einen Salat vor. Beim Essen erzählen alle von ihrem Tag. Danach wird gemeinsam aufgeräumt, damit die Küche wieder sauber ist.",
+    "ending": "Das gemeinsame Abendessen ist für viele der schönste Moment der Woche."
+  },
+  {
+    "id": "a2-05",
+    "level": "A2",
+    "topic": "Работа",
+    "title": "Der erste Arbeitstag",
+    "intro": "Der Anfang an einem neuen Arbeitsplatz ist oft aufregend.",
+    "body": "Eine Kollegin zeigt dem neuen Mitarbeiter zuerst die verschiedenen Räume. Danach erklärt sie ihm, wie der Drucker funktioniert und wo wichtige Unterlagen liegen. In der Pause lernt er die anderen Kollegen kennen. Alle beantworten seine Fragen und geben ihm hilfreiche Tipps. So fühlt er sich bald nicht mehr fremd.",
+    "ending": "Am nächsten Morgen findet er seinen Arbeitsplatz schon ohne Hilfe."
+  },
+  {
+    "id": "a2-06",
+    "level": "A2",
+    "topic": "Деньги и покупки",
+    "title": "Eine Jacke zurückgeben",
+    "intro": "Nicht jeder Einkauf passt zu Hause noch so gut wie im Geschäft.",
+    "body": "Eine Kundin möchte ihre neue Jacke zurückgeben, weil die Ärmel zu kurz sind. Im Laden zeigt sie den Kassenbon und erklärt das Problem. Die Verkäuferin bringt ihr eine größere Jacke aus dem Lager. Diesmal passt alles. Die Kundin entscheidet sich für diese Größe und behält die gleiche Farbe.",
+    "ending": "Beide sind froh, dass sich eine einfache Lösung gefunden hat."
+  },
+  {
+    "id": "a2-07",
+    "level": "A2",
+    "topic": "Спорт и досуг",
+    "title": "Schwimmen am Morgen",
+    "intro": "Ein Besuch im Schwimmbad lässt sich gut vor der Arbeit einplanen.",
+    "body": "Das Hallenbad öffnet schon früh und ist am Morgen noch recht leer. Einige Gäste schwimmen schnell, andere bewegen sich langsam durch das Wasser. Nach einer halben Stunde verlassen die meisten das Becken. Sie duschen, ziehen sich an und fahren anschließend zur Arbeit. Viele fühlen sich danach wacher als vorher.",
+    "ending": "Für diesen Start in den Tag stehen sie gern etwas früher auf."
+  },
+  {
+    "id": "a2-08",
+    "level": "A2",
+    "topic": "Медиа и общение",
+    "title": "Ein Anruf bei den Eltern",
+    "intro": "Wer weit von seiner Familie entfernt lebt, freut sich über regelmäßigen Kontakt.",
+    "body": "Am Sonntag ruft eine Studentin ihre Eltern an und erzählt von ihrer Woche. Ihre Mutter möchte wissen, ob das Studium ihr gefällt. Auch der Vater stellt viele Fragen. Später zeigt die Studentin mit der Kamera ihr kleines Zimmer. Auf dem Schreibtisch stehen Fotos von der Familie und ihren Freunden.",
+    "ending": "Bis zum nächsten Besuch dauert es noch einige Wochen."
+  },
+  {
+    "id": "b1-01",
+    "level": "B1",
+    "topic": "Учёба",
+    "title": "Lernen im Tandem",
+    "intro": "Eine Fremdsprache lässt sich auch außerhalb eines Sprachkurses üben.",
+    "body": "Bei einem Sprachtandem treffen sich zwei Menschen, die unterschiedliche Muttersprachen sprechen. Sie helfen einander beim Lernen und wechseln nach einer vereinbarten Zeit die Sprache. Wichtig ist, dass beide ungefähr gleich viel sprechen dürfen. Fehler sollten freundlich verbessert werden, damit niemand die Lust am Gespräch verliert. Auch gemeinsame Interessen erleichtern den Austausch.",
+    "ending": "Manche Tandempartner bleiben noch lange nach dem Ende ihres Studiums in Kontakt."
+  },
+  {
+    "id": "b1-02",
+    "level": "B1",
+    "topic": "Работа",
+    "title": "Ein Praktikum finden",
+    "intro": "Ein Praktikum kann helfen, einen Beruf besser kennenzulernen.",
+    "body": "Vor einer Bewerbung sollte man überlegen, welche Erfahrungen man sammeln möchte. Nicht jede Stelle passt zu den eigenen Interessen. Wer sich rechtzeitig informiert, findet oft Angebote über die Hochschule oder persönliche Kontakte. Im Vorstellungsgespräch können Bewerber nach konkreten Aufgaben fragen. Außerdem sollten Arbeitszeiten und Bezahlung möglichst früh geklärt werden.",
+    "ending": "So lassen sich Missverständnisse vermeiden, bevor die Zusammenarbeit beginnt."
+  },
+  {
+    "id": "b1-03",
+    "level": "B1",
+    "topic": "Жильё и город",
+    "title": "Regeln für die gemeinsame Wohnung",
+    "intro": "Eine gemeinsame Wohnung spart Geld, verlangt aber auch Rücksicht.",
+    "body": "Wenn mehrere Personen eine Küche benutzen, entstehen leicht unterschiedliche Vorstellungen von Ordnung. Deshalb hilft es, die Aufgaben gemeinsam zu verteilen. Ein Plan zeigt, wer gerade das Bad putzt oder den Müll hinausbringt. Trotzdem sollten die Bewohner miteinander sprechen, sobald ein Problem auftritt. Schriftliche Regeln können persönliche Gespräche nicht ersetzen.",
+    "ending": "Entscheidend ist, dass alle die Vereinbarungen verstehen und sich daran halten."
+  },
+  {
+    "id": "b1-04",
+    "level": "B1",
+    "topic": "Деньги и покупки",
+    "title": "Reparieren statt wegwerfen",
+    "intro": "Ein defektes Gerät muss nicht sofort im Müll landen.",
+    "body": "In vielen Städten bieten freiwillige Helfer regelmäßige Treffen zum Reparieren an. Besucher bringen kaputte Lampen oder andere kleine Geräte mit. Gemeinsam wird geprüft, ob sich der Fehler beheben lässt. Dabei lernen die Besitzer häufig etwas über die Technik ihrer Geräte. Ersatzteile müssen sie allerdings meistens selbst bezahlen oder mitbringen.",
+    "ending": "Eine erfolgreiche Reparatur spart Geld und vermeidet unnötigen Abfall."
+  },
+  {
+    "id": "b1-05",
+    "level": "B1",
+    "topic": "Транспорт и поездки",
+    "title": "Mit dem Fahrrad zur Arbeit",
+    "intro": "Auf kurzen Strecken ist das Fahrrad eine praktische Alternative zum Auto.",
+    "body": "Wer regelmäßig mit dem Rad fährt, braucht keinen Parkplatz und bleibt in Bewegung. Allerdings hängt die Entscheidung auch von den Bedingungen vor Ort ab. Sichere Wege und gute Abstellmöglichkeiten machen das Radfahren angenehmer. Bei schlechtem Wetter steigen manche Menschen auf öffentliche Verkehrsmittel um. Andere nehmen einfach passende Kleidung mit.",
+    "ending": "Eine gute Verbindung verschiedener Verkehrsmittel erleichtert den Alltag."
+  },
+  {
+    "id": "b1-06",
+    "level": "B1",
+    "topic": "Питание и здоровье",
+    "title": "Eine Pause für die Augen",
+    "intro": "Viele Beschäftigte verbringen einen großen Teil ihres Tages vor einem Bildschirm.",
+    "body": "Nach mehreren Stunden fühlen sich die Augen oft trocken und müde an. Kurze Pausen können helfen, die Augen zu entlasten. Dabei sollte man nicht gleich auf das Handy schauen, sondern bewusst in die Ferne blicken. Auch die Beleuchtung des Arbeitsplatzes spielt eine Rolle. Helles Licht darf nicht direkt blenden.",
+    "ending": "Wer länger Beschwerden hat, sollte diese ärztlich abklären lassen."
+  },
+  {
+    "id": "b1-07",
+    "level": "B1",
+    "topic": "Медиа и общение",
+    "title": "Nachrichten weiterleiten",
+    "intro": "Eine überraschende Nachricht lässt sich mit wenigen Klicks an viele Menschen schicken.",
+    "body": "Bevor man einen Beitrag weiterleitet, sollte man jedoch seine Herkunft prüfen. Häufig fehlt eine verlässliche Quelle oder ein wichtiges Datum. Manchmal wurde auch eine alte Meldung aus ihrem ursprünglichen Zusammenhang genommen. Wer nur die Überschrift liest, übersieht solche Einzelheiten leicht. Deshalb lohnt sich ein Blick auf den vollständigen Artikel.",
+    "ending": "Im Zweifel ist es besser, eine ungeprüfte Behauptung nicht weiterzuverbreiten."
+  },
+  {
+    "id": "b1-08",
+    "level": "B1",
+    "topic": "Культура и общество",
+    "title": "Bücher für alle",
+    "intro": "In manchen Straßen stehen kleine Schränke voller gebrauchter Bücher.",
+    "body": "Jeder darf dort ein Buch mitnehmen oder ein eigenes hineinstellen. Die Schränke sind meistens rund um die Uhr zugänglich und kosten nichts. Damit das Angebot funktioniert, müssen die Bücher in einem guten Zustand sein. Freiwillige kontrollieren regelmäßig den Inhalt und räumen beschädigte Exemplare aus. Oft entstehen dabei Gespräche zwischen Nachbarn.",
+    "ending": "So wird aus einem einfachen Schrank ein kleiner Treffpunkt im Viertel."
+  },
+  {
+    "id": "b2-01",
+    "level": "B2",
+    "topic": "Учёба",
+    "title": "Mehr als eine Vorlesung",
+    "intro": "Ein Studium besteht aus unterschiedlichen Formen des Lernens.",
+    "body": "Während Vorlesungen einen Überblick über ein Fachgebiet vermitteln, ermöglichen Seminare die vertiefte Auseinandersetzung mit ausgewählten Fragen. Die Studierenden sollen nicht nur Informationen aufnehmen, sondern auch eigene Argumente entwickeln. Dafür müssen sie Fachtexte lesen, Quellen vergleichen und Ergebnisse nachvollziehbar darstellen. Entscheidend ist dabei weniger die Menge als die Qualität ihrer Beiträge.",
+    "ending": "Wer diese Arbeitsweisen verbindet, kann neue Kenntnisse besser in bestehendes Wissen einordnen."
+  },
+  {
+    "id": "b2-02",
+    "level": "B2",
+    "topic": "Работа",
+    "title": "Arbeit von zu Hause",
+    "intro": "Die Möglichkeit, von zu Hause aus zu arbeiten, verändert den Berufsalltag.",
+    "body": "Für Beschäftigte entfallen lange Arbeitswege, wodurch mehr Zeit für andere Aufgaben bleibt. Gleichzeitig verschwimmen die Grenzen zwischen beruflichen Pflichten und privatem Leben. Wer ständig erreichbar ist, kann sich nach Feierabend schwerer erholen. Klare Absprachen innerhalb eines Teams helfen deshalb, Erwartungen zu begrenzen. Auch feste Arbeitszeiten können die notwendige Trennung erleichtern.",
+    "ending": "Ob das Modell gelingt, hängt somit auch von der Organisation der Zusammenarbeit ab."
+  },
+  {
+    "id": "b2-03",
+    "level": "B2",
+    "topic": "Деньги и покупки",
+    "title": "Der Preis einer Entscheidung",
+    "intro": "Beim Einkaufen beeinflusst der Preis häufig unsere Wahrnehmung eines Produkts.",
+    "body": "Wird neben einem günstigen Angebot eine deutlich teurere Variante gezeigt, erscheint das erste Produkt besonders attraktiv. Dieser Vergleich sagt jedoch wenig über seine tatsächliche Qualität aus. Verbraucher sollten deshalb prüfen, welche Eigenschaften sie wirklich benötigen. Auch laufende Kosten verdienen Aufmerksamkeit, denn ein niedriger Kaufpreis garantiert noch keine langfristige Ersparnis.",
+    "ending": "Eine bewusste Entscheidung berücksichtigt den gesamten Nutzen und die voraussichtlichen Ausgaben."
+  },
+  {
+    "id": "b2-04",
+    "level": "B2",
+    "topic": "Жильё и город",
+    "title": "Wem gehört der öffentliche Raum?",
+    "intro": "Plätze und Straßen erfüllen in einer Stadt unterschiedliche Aufgaben.",
+    "body": "Sie dienen nicht nur dem Verkehr, sondern bieten auch Raum für Begegnungen. Werden zusätzliche Parkplätze eingerichtet, fehlt diese Fläche möglicherweise für Bäume oder Sitzgelegenheiten. Solche Entscheidungen betreffen verschiedene Gruppen, deren Interessen sich nicht immer miteinander vereinbaren lassen. Eine öffentliche Diskussion kann sichtbar machen, welche Bedürfnisse bisher zu wenig berücksichtigt wurden.",
+    "ending": "Gute Planung muss deshalb mehr leisten, als den vorhandenen Platz effizient aufzuteilen."
+  },
+  {
+    "id": "b2-05",
+    "level": "B2",
+    "topic": "Экология и природа",
+    "title": "Bäume gegen die Hitze",
+    "intro": "An heißen Tagen unterscheiden sich die Temperaturen innerhalb einer Stadt deutlich.",
+    "body": "Versiegelte Flächen nehmen Sonnenstrahlung auf und geben gespeicherte Wärme nur allmählich wieder ab. Die durch Verdunstung entstehende Kühlung bleibt dagegen gering, weil Regenwasser kaum in den Boden eindringen kann. Zusätzliche Bepflanzung verbessert das örtliche Klima allerdings nur dann dauerhaft, wenn ausreichend Wurzelraum zur Verfügung steht und geeignete Baumarten ausgewählt werden.",
+    "ending": "Städtisches Grün erfordert daher nicht nur neue Pflanzungen, sondern auch langfristige Pflege."
+  },
+  {
+    "id": "b2-06",
+    "level": "B2",
+    "topic": "Техника и цифровая среда",
+    "title": "Wenn Geräte nicht zusammenpassen",
+    "intro": "Digitale Geräte sollen den Alltag erleichtern, doch ihre Zusammenarbeit ist nicht selbstverständlich.",
+    "body": "Unterschiedliche Hersteller verwenden häufig eigene Anschlüsse oder technische Standards. Dadurch lassen sich Zubehörteile nicht immer problemlos austauschen. Einheitliche Lösungen könnten die Nutzung vereinfachen und zugleich unnötigen Abfall vermeiden. Allerdings müssen solche Standards regelmäßig weiterentwickelt werden, damit sie neue Anforderungen erfüllen. Technische Veränderungen brauchen deshalb eine Abstimmung zwischen mehreren Beteiligten.",
+    "ending": "Für Nutzer zählt vor allem, dass ein Gerät auch nach einem Wechsel zuverlässig funktioniert."
+  },
+  {
+    "id": "b2-07",
+    "level": "B2",
+    "topic": "Питание и здоровье",
+    "title": "Gesundheit verständlich erklären",
+    "intro": "Medizinische Informationen helfen nur, wenn Patienten sie auch verstehen können.",
+    "body": "Die verständliche Darstellung medizinischer Zusammenhänge setzt voraus, dass Fachbegriffe erläutert und mögliche Folgen einer Behandlung nachvollziehbar beschrieben werden. Werden Risiken ausschließlich durch Prozentangaben dargestellt, bleibt deren Bedeutung für einzelne Patienten häufig unklar. Konkrete Vergleiche können deshalb die Einschätzung erleichtern, dürfen jedoch bestehende Unsicherheiten nicht verschweigen oder einen sicheren Behandlungserfolg versprechen.",
+    "ending": "Verständlichkeit bedeutet dabei nicht, wichtige Zusammenhänge unzulässig zu vereinfachen."
+  },
+  {
+    "id": "b2-08",
+    "level": "B2",
+    "topic": "Культура и общество",
+    "title": "Ein Museum für verschiedene Menschen",
+    "intro": "Museen bewahren Gegenstände, erzählen aber zugleich Geschichten über die Gesellschaft.",
+    "body": "Welche Objekte ausgestellt werden, hängt von Entscheidungen ab, die bestimmte Perspektiven hervorheben. Andere Erfahrungen bleiben dadurch möglicherweise unsichtbar. Viele Häuser versuchen deshalb, unterschiedliche Bevölkerungsgruppen an der Gestaltung neuer Ausstellungen zu beteiligen. Dabei geht es nicht nur um zusätzliche Informationen, sondern auch um die Frage, wer über ihre Bedeutung entscheiden darf.",
+    "ending": "Eine solche Öffnung kann vertraute Sammlungen in einem neuen Licht erscheinen lassen."
+  },
+  {
+    "id": "b2-09",
+    "level": "B2",
+    "topic": "Исследования",
+    "title": "Wer wird eigentlich befragt?",
+    "intro": "Die Ergebnisse einer Umfrage hängen wesentlich von der Auswahl der Befragten ab.",
+    "body": "Wenn ausschließlich Studierende teilnehmen, lassen sich die Antworten nicht ohne Weiteres auf die gesamte Bevölkerung übertragen. Eine geeignete Stichprobe sollte die untersuchte Gruppe möglichst gut abbilden. Außerdem beeinflusst die Formulierung einzelner Fragen das Ergebnis. Forschende müssen daher offenlegen, wie ihre Daten erhoben wurden und welche Einschränkungen bei der Auswertung bestehen.",
+    "ending": "Eine große Zahl von Antworten allein garantiert noch keine verlässliche Aussage."
+  },
+  {
+    "id": "b2-10",
+    "level": "B2",
+    "topic": "Работа",
+    "title": "Lernen während des Berufslebens",
+    "intro": "Neue Technologien verändern die Kenntnisse, die im Berufsleben benötigt werden.",
+    "body": "Eine einmal erworbene Qualifikation reicht angesichts veränderter beruflicher Anforderungen nicht zwangsläufig für das gesamte Arbeitsleben aus. Wer zusätzliche Kenntnisse erwerben möchte, ist jedoch auf zeitliche Spielräume und zugängliche Bildungsangebote angewiesen. Besonders wirksam erscheint eine Weiterbildung dann, wenn das Gelernte unmittelbar angewendet und durch den Austausch mit erfahrenen Kollegen vertieft werden kann.",
+    "ending": "Weiterbildung ist damit eine gemeinsame Aufgabe und nicht ausschließlich private Verantwortung."
+  },
+  {
+    "id": "b2-11",
+    "level": "B2",
+    "topic": "Деньги и покупки",
+    "title": "Kleine Beträge, große Wirkung",
+    "intro": "Ein einzelnes Abonnement kostet oft nur wenige Euro im Monat.",
+    "body": "Mehrere Verträge können sich jedoch zu einer erheblichen regelmäßigen Ausgabe summieren. Wer seine Finanzen überblicken möchte, sollte deshalb sämtliche laufenden Zahlungen erfassen. Dabei zeigt sich häufig, dass manche Angebote kaum noch genutzt werden. Vor einer Kündigung lohnt es sich, die vereinbarten Fristen zu prüfen und eine schriftliche Bestätigung anzufordern.",
+    "ending": "Ein regelmäßiger Überblick hilft, Geld für tatsächlich wichtige Ausgaben zurückzulegen."
+  },
+  {
+    "id": "b2-12",
+    "level": "B2",
+    "topic": "Транспорт и поездки",
+    "title": "Anschlüsse statt Einzelstrecken",
+    "intro": "Die Attraktivität öffentlicher Verkehrsmittel hängt nicht nur von schnellen Fahrzeugen ab.",
+    "body": "Für eine zuverlässige Reisekette müssen unterschiedliche Verbindungen sowohl zeitlich als auch räumlich aufeinander abgestimmt werden. Verzögert sich die Ankunft eines Zuges, kann bereits eine knappe Umsteigezeit zum Verlust sämtlicher nachfolgender Anschlüsse führen. Verkehrsunternehmen sollten deshalb gemeinsame Lösungen entwickeln, die auch bei unerwarteten Störungen eine Fortsetzung der Reise ohne erhebliche Umwege ermöglichen.",
+    "ending": "Ein gelungenes Angebot betrachtet deshalb die gesamte Strecke von der Wohnung bis zum Ziel."
+  },
+  {
+    "id": "b2-13",
+    "level": "B2",
+    "topic": "Экология и природа",
+    "title": "Wasser im richtigen Moment",
+    "intro": "Längere Trockenperioden stellen die Landwirtschaft vor neue Herausforderungen.",
+    "body": "Eine bedarfsgerechte Bewässerung setzt genaue Kenntnisse darüber voraus, wie viel Feuchtigkeit im Boden tatsächlich verfügbar ist. Sensoren ermöglichen inzwischen eine fortlaufende Überwachung, auf deren Grundlage sich die Wasserzufuhr gezielt anpassen lässt. Allerdings müssen Messergebnisse im Zusammenhang mit der Bodenbeschaffenheit und dem Entwicklungszustand der Pflanzen beurteilt werden, um eine unzureichende Versorgung zu vermeiden.",
+    "ending": "Technik kann somit helfen, ersetzt aber nicht die sorgfältige Beobachtung der natürlichen Bedingungen."
+  },
+  {
+    "id": "b2-14",
+    "level": "B2",
+    "topic": "Медиа и общение",
+    "title": "Warum eine Überschrift nicht reicht",
+    "intro": "In sozialen Netzwerken begegnen uns häufig nur kurze Ausschnitte längerer Beiträge.",
+    "body": "Eine zugespitzte Überschrift soll Aufmerksamkeit erzeugen, bildet aber selten sämtliche Zusammenhänge ab. Wer sich eine Meinung bilden möchte, sollte deshalb den vollständigen Beitrag lesen. Zusätzlich ist zu prüfen, ob Tatsachen und persönliche Bewertungen klar voneinander getrennt werden. Auch die Herkunft der Informationen spielt eine Rolle für ihre Glaubwürdigkeit.",
+    "ending": "Kritisches Lesen beginnt damit, die eigene erste Reaktion nicht sofort für ein Urteil zu halten."
+  },
+  {
+    "id": "b2-15",
+    "level": "B2",
+    "topic": "Семья и общество",
+    "title": "Unterstützung zwischen Generationen",
+    "intro": "In vielen Familien helfen sich Angehörige unterschiedlicher Generationen gegenseitig.",
+    "body": "Großeltern übernehmen gelegentlich die Betreuung ihrer Enkel, während erwachsene Kinder bei technischen Problemen helfen. Solche Beziehungen beruhen nicht ausschließlich auf praktischen Leistungen. Gemeinsame Zeit ermöglicht auch den Austausch von Erfahrungen und stärkt das Gefühl der Zusammengehörigkeit. Allerdings dürfen Erwartungen nicht selbstverständlich werden, denn alle Beteiligten haben eigene Bedürfnisse und Grenzen.",
+    "ending": "Verlässliche Unterstützung entsteht dort, wo Hilfe angeboten und nicht stillschweigend vorausgesetzt wird."
+  },
+  {
+    "id": "b2-16",
+    "level": "B2",
+    "topic": "Спорт и досуг",
+    "title": "Sport ohne Leistungsdruck",
+    "intro": "Nicht alle Menschen treiben Sport, um schneller oder stärker als andere zu sein.",
+    "body": "Ein ausschließlich auf Leistung ausgerichtetes Sportangebot kann Menschen abschrecken, deren körperliche Fähigkeiten den üblichen Erwartungen nicht entsprechen. Werden Übungen dagegen an individuelle Voraussetzungen angepasst, entstehen zusätzliche Möglichkeiten der Beteiligung. Entscheidend ist dabei, Fortschritte am eigenen Ausgangspunkt zu messen, statt ständig Vergleiche mit anderen anzustellen. Dadurch kann sich eine langfristige Motivation entwickeln.",
+    "ending": "Auch kleine Fortschritte können dann als persönlicher Erfolg wahrgenommen werden."
+  },
+  {
+    "id": "c1-01",
+    "level": "C1",
+    "topic": "Исследования",
+    "title": "Zusammenhang ist nicht Ursache",
+    "intro": "Zwei Entwicklungen können gemeinsam auftreten, ohne dass die eine die andere verursacht.",
+    "body": "Wer statistische Zusammenhänge interpretiert, muss deshalb mögliche weitere Einflussfaktoren berücksichtigen. Andernfalls besteht die Gefahr, zufällige Übereinstimmungen als ursächliche Beziehungen darzustellen. Besonders überzeugend wirken solche Erklärungen, wenn sie bereits vorhandene Erwartungen bestätigen. Wissenschaftliche Untersuchungen versuchen demgegenüber, alternative Deutungen systematisch zu prüfen und die Bedingungen einzugrenzen, unter denen eine Aussage überhaupt gelten kann.",
+    "ending": "Gerade diese Einschränkungen machen eine Schlussfolgerung belastbarer, statt ihren Wert grundsätzlich zu mindern."
+  },
+  {
+    "id": "c1-02",
+    "level": "C1",
+    "topic": "Работа",
+    "title": "Was Kennzahlen nicht zeigen",
+    "intro": "Die Leistung von Beschäftigten wird häufig anhand messbarer Ergebnisse beurteilt.",
+    "body": "Solche Kennzahlen schaffen zwar Vergleichbarkeit, erfassen jedoch nicht sämtliche Beiträge zum gemeinsamen Erfolg. Wer Kolleginnen unterstützt oder Konflikte frühzeitig erkennt, leistet Arbeit, deren Nutzen sich schwer unmittelbar beziffern lässt. Werden ausschließlich sichtbare Ergebnisse belohnt, können wichtige Tätigkeiten vernachlässigt werden. Eine angemessene Bewertung sollte deshalb quantitative Angaben durch qualitative Beobachtungen ergänzen.",
+    "ending": "Andernfalls besteht die Gefahr, dass das Messbare allmählich mit dem Wesentlichen verwechselt wird."
+  },
+  {
+    "id": "c1-03",
+    "level": "C1",
+    "topic": "Техника и цифровая среда",
+    "title": "Entscheidungen durch Algorithmen",
+    "intro": "Automatisierte Systeme werden zunehmend eingesetzt, um große Mengen an Informationen zu bewerten.",
+    "body": "Ihre Ergebnisse erscheinen objektiv, beruhen jedoch auf Entscheidungen über Daten und Bewertungskriterien. Sind bestimmte Gruppen in den verwendeten Daten unzureichend vertreten, können bestehende Ungleichheiten verstärkt werden. Deshalb ist nicht nur die technische Genauigkeit eines Systems zu prüfen. Ebenso wichtig bleibt die Frage, wer seine Entscheidungen nachvollziehen und gegebenenfalls anfechten kann.",
+    "ending": "Verantwortung lässt sich nicht vollständig an ein Verfahren delegieren, dessen Folgen Menschen betreffen."
+  },
+  {
+    "id": "c1-04",
+    "level": "C1",
+    "topic": "Жильё и город",
+    "title": "Aufwertung mit Nebenwirkungen",
+    "intro": "Die Erneuerung eines Stadtviertels kann die Lebensqualität deutlich verbessern.",
+    "body": "Die mit baulicher Aufwertung einhergehende Steigerung der Nachfrage schlägt sich häufig in höheren Mieten nieder, wodurch einkommensschwächere Haushalte unter erheblichen Verdrängungsdruck geraten. Ob die ursprünglich angestrebten Verbesserungen auch den bisherigen Bewohnern zugutekommen, hängt folglich von begleitenden Schutzmaßnahmen ab. Eine ausschließlich an der Gebäudesubstanz orientierte Erfolgsmessung würde diese Verteilungswirkungen systematisch ausblenden.",
+    "ending": "Erst der Blick auf die Verteilung der Folgen zeigt, ob eine Veränderung tatsächlich als Fortschritt gelten kann."
+  },
+  {
+    "id": "c1-05",
+    "level": "C1",
+    "topic": "Экология и природа",
+    "title": "Effizienter heißt nicht immer sparsamer",
+    "intro": "Eine sparsame Technik senkt den Verbrauch pro einzelner Anwendung.",
+    "body": "Die infolge technischer Verbesserungen sinkenden Nutzungskosten können zusätzliche Nachfrage hervorrufen, wodurch ursprünglich erwartete Einsparungen teilweise wieder aufgehoben werden. Dieser als Rückkopplung zu verstehende Zusammenhang ist bei der Beurteilung ökologischer Maßnahmen insofern zu berücksichtigen, als deren Wirksamkeit nicht unabhängig vom Nutzerverhalten bestimmt werden kann. Eine isolierte Betrachtung einzelner Geräte greift daher zu kurz.",
+    "ending": "Wer ökologische Wirkungen beurteilt, muss daher sowohl die Technik als auch ihre tatsächliche Nutzung betrachten."
+  },
+  {
+    "id": "c1-06",
+    "level": "C1",
+    "topic": "Культура и общество",
+    "title": "Erinnerung im öffentlichen Raum",
+    "intro": "Denkmäler erzählen nicht nur von vergangenen Ereignissen, sondern auch von späteren Bewertungen.",
+    "body": "Welche Personen öffentlich geehrt werden, spiegelt gesellschaftliche Vorstellungen einer bestimmten Zeit wider. Verändern sich diese Maßstäbe, können vertraute Symbole umstritten werden. Dabei geht es häufig weniger um die Leugnung historischer Ereignisse als um deren heutige Einordnung. Zusätzliche Informationen können Widersprüche sichtbar machen, ohne die materielle Überlieferung vollständig zu beseitigen.",
+    "ending": "Eine kritische Erinnerungskultur hält unterschiedliche Perspektiven aus, statt Geschichte als abgeschlossene Erzählung zu behandeln."
+  },
+  {
+    "id": "c1-07",
+    "level": "C1",
+    "topic": "Учёба",
+    "title": "Gleicher Zugang, ungleiche Voraussetzungen",
+    "intro": "Formell offene Bildungsangebote stehen nicht automatisch allen Menschen gleichermaßen zur Verfügung.",
+    "body": "Die formale Zugänglichkeit eines Bildungsangebots gewährleistet keineswegs dessen tatsächliche Nutzbarkeit, sofern finanzielle Belastungen oder familiäre Verpflichtungen einer Teilnahme entgegenstehen. Werden solche ungleich verteilten Voraussetzungen bei der Beurteilung von Lernerfolgen ausgeblendet, besteht die Gefahr, strukturell bedingte Benachteiligungen individuellen Defiziten zuzuschreiben. Wirksame Förderung muss deshalb über die bloße Bereitstellung identischer Unterrichtsbedingungen hinausgehen.",
+    "ending": "Chancengleichheit verlangt somit mehr, als lediglich dieselben Regeln für sämtliche Teilnehmenden festzulegen."
+  },
+  {
+    "id": "c1-08",
+    "level": "C1",
+    "topic": "Медиа и общение",
+    "title": "Vertrauen und wissenschaftliche Unsicherheit",
+    "intro": "Wissenschaftliche Aussagen enthalten häufig Einschränkungen, die in öffentlichen Debatten verloren gehen.",
+    "body": "Wer Unsicherheit ausdrücklich benennt, wirkt auf manche Menschen weniger überzeugend als jemand, der eindeutige Antworten verspricht. Dabei gehört die Bereitschaft zur Überprüfung gerade zu den Stärken wissenschaftlicher Arbeit. Neue Erkenntnisse können frühere Annahmen verändern, ohne dass sämtliche bisherigen Ergebnisse wertlos werden. Verständliche Kommunikation sollte diesen vorläufigen Charakter erklären und nachvollziehbar machen.",
+    "ending": "Vertrauen entsteht dann nicht durch den Eindruck von Unfehlbarkeit, sondern durch transparente Verfahren."
+  },
+  {
+    "id": "c1-09",
+    "level": "C1",
+    "topic": "Исследования",
+    "title": "Wenn Forschung wiederholt wird",
+    "intro": "Ein überzeugendes Forschungsergebnis sollte nicht ausschließlich von einer einmaligen Untersuchung abhängen.",
+    "body": "Wer eine Studie wiederholt, prüft, ob sich deren Ergebnisse unter vergleichbaren Bedingungen erneut beobachten lassen. Abweichungen bedeuten nicht zwangsläufig, dass die ursprüngliche Arbeit fehlerhaft war. Sie können vielmehr auf bislang unbeachtete Einflussgrößen hinweisen. Deshalb ist eine genaue Beschreibung der verwendeten Verfahren wesentlich, damit andere Forschende die Untersuchung nachvollziehen können.",
+    "ending": "Die Wiederholung erweitert so das Wissen über die Reichweite einer Aussage."
+  },
+  {
+    "id": "c1-10",
+    "level": "C1",
+    "topic": "Работа",
+    "title": "Wissen, das nirgends steht",
+    "intro": "Ein erheblicher Teil betrieblicher Erfahrung lässt sich nur schwer in Anleitungen festhalten.",
+    "body": "Erfahrene Beschäftigte erkennen häufig frühzeitig, wann ein Ablauf angepasst werden muss, ohne jeden Entscheidungsschritt ausdrücklich benennen zu können. Dieses Wissen entsteht durch wiederholte Beobachtung und praktische Beteiligung. Verlässt jemand das Unternehmen, gehen solche Kenntnisse möglicherweise verloren. Gemeinsame Arbeitsphasen ermöglichen deshalb einen Austausch, der über die bloße Weitergabe schriftlicher Unterlagen hinausgeht.",
+    "ending": "Eine gute Dokumentation bleibt wichtig, ersetzt jedoch nicht jede Form des persönlichen Lernens."
+  },
+  {
+    "id": "c1-11",
+    "level": "C1",
+    "topic": "Деньги и покупки",
+    "title": "Kosten, die andere tragen",
+    "intro": "Der Preis eines Produkts bildet nicht immer sämtliche Folgen seiner Herstellung ab.",
+    "body": "Wenn bei der Produktion Schadstoffe entstehen, können Menschen belastet werden, die am Kauf gar nicht beteiligt sind. Solche Auswirkungen bleiben in der unmittelbaren Preisbildung möglicherweise unberücksichtigt. Wirtschaftspolitische Maßnahmen versuchen deshalb, zusätzliche Kosten den Verursachern zuzuordnen. Wie dies gestaltet wird, beeinflusst allerdings nicht nur Unternehmen, sondern auch die Verteilung finanzieller Belastungen.",
+    "ending": "Eine wirksame Regelung muss ökologische Ziele und soziale Folgen gemeinsam in den Blick nehmen."
+  },
+  {
+    "id": "c1-12",
+    "level": "C1",
+    "topic": "Транспорт и поездки",
+    "title": "Reisen und die Perspektive der Bewohner",
+    "intro": "Tourismus kann einer Region Einkommen bringen und zugleich ihren Alltag verändern.",
+    "body": "Die mit zunehmender touristischer Nachfrage einhergehende Umwandlung von Wohnraum in Ferienunterkünfte kann die örtliche Bevölkerung erheblich belasten, ohne dass ihr daraus entsprechende Vorteile erwachsen. Während zusätzliche Einnahmen einzelnen Eigentümern zugutekommen, verteilen sich steigende Wohnkosten auf zahlreiche Haushalte. Eine ausschließlich an Übernachtungszahlen ausgerichtete Erfolgsmessung lässt diese ungleiche Verteilung von Erträgen und Belastungen außer Acht.",
+    "ending": "Der Erfolg eines Reiseziels lässt sich folglich nicht allein an steigenden Besucherzahlen ablesen."
+  },
+  {
+    "id": "c1-13",
+    "level": "C1",
+    "topic": "Экология и природа",
+    "title": "Anpassung an veränderte Bedingungen",
+    "intro": "Beim Umgang mit dem Klimawandel ergänzen sich die Vermeidung weiterer Schäden und die Anpassung an bereits eingetretene Veränderungen.",
+    "body": "Während geringere Emissionen die langfristige Entwicklung beeinflussen sollen, reagieren Schutzmaßnahmen auf konkrete örtliche Risiken. Welche Lösung geeignet ist, hängt von natürlichen Gegebenheiten und gesellschaftlichen Voraussetzungen ab. Maßnahmen können außerdem unbeabsichtigte Folgen haben, wenn sie Belastungen lediglich verlagern. Deshalb müssen unterschiedliche Möglichkeiten sorgfältig gegeneinander abgewogen und ihre Wirkungen regelmäßig überprüft werden.",
+    "ending": "Eine einmal getroffene Entscheidung bleibt damit nicht zwangsläufig dauerhaft die beste."
+  },
+  {
+    "id": "c1-14",
+    "level": "C1",
+    "topic": "Техника и цифровая среда",
+    "title": "Daten für einen begrenzten Zweck",
+    "intro": "Digitale Angebote benötigen Informationen, um bestimmte Funktionen bereitstellen zu können.",
+    "body": "Die bloße Verfügbarkeit personenbezogener Informationen rechtfertigt weder deren unbegrenzte Speicherung noch eine vom ursprünglichen Zweck losgelöste Weiterverwendung. Vielmehr ist jeweils darzulegen, inwiefern die erhobenen Angaben für die betreffende Leistungserbringung unerlässlich sind. Eine vorsorgliche Datensammlung, deren künftiger Nutzen lediglich vermutet wird, vergrößert dagegen die Angriffsfläche für Missbrauch und erschwert die Zuweisung eindeutiger Verantwortlichkeiten.",
+    "ending": "Technische Möglichkeiten allein liefern noch keine ausreichende Begründung für ihre Nutzung."
+  },
+  {
+    "id": "c1-15",
+    "level": "C1",
+    "topic": "Семья и общество",
+    "title": "Fürsorge als gesellschaftliche Aufgabe",
+    "intro": "Die Betreuung von Kindern und pflegebedürftigen Angehörigen ermöglicht viele andere Formen gesellschaftlicher Beteiligung.",
+    "body": "Trotzdem bleibt unbezahlte Fürsorgearbeit in wirtschaftlichen Betrachtungen häufig wenig sichtbar. Ihre Verteilung beeinflusst, wer einer Erwerbstätigkeit nachgehen oder berufliche Verantwortung übernehmen kann. Werden diese Zusammenhänge ausgeblendet, erscheinen unterschiedliche Karriereverläufe als Ergebnis rein persönlicher Entscheidungen. Eine angemessene Diskussion muss deshalb berücksichtigen, unter welchen Bedingungen solche Entscheidungen überhaupt getroffen werden können.",
+    "ending": "Gesellschaftliche Anerkennung zeigt sich nicht nur in Worten, sondern auch in verlässlichen Unterstützungsangeboten."
+  },
+  {
+    "id": "c1-16",
+    "level": "C1",
+    "topic": "Язык и общение",
+    "title": "Was eine höfliche Bitte ausmacht",
+    "intro": "Ob eine Äußerung höflich wirkt, hängt nicht allein von ihrer grammatischen Form ab.",
+    "body": "Die durch sprachliche Zurückhaltung vermittelte Höflichkeit beruht auf Erwartungen, die innerhalb einer Gemeinschaft geteilt werden, außerhalb dieses Zusammenhangs jedoch keineswegs selbstverständlich sind. Eine indirekte Aufforderung kann daher als Rücksichtnahme verstanden, unter anderen Voraussetzungen hingegen als ausweichend empfunden werden. Wer solche Äußerungen angemessen deuten will, muss neben sprachlichen Formen auch deren situative Einbettung berücksichtigen.",
+    "ending": "Missverständnisse lassen sich leichter klären, wenn unterschiedliche Gewohnheiten nicht vorschnell als mangelnder Respekt bewertet werden."
+  },
+  {
+    "id": "a2-09",
+    "level": "A2",
+    "topic": "Учёба",
+    "title": "Ein neuer Sprachkurs",
+    "intro": "Im Herbst möchte Lea einen Deutschkurs besuchen.",
+    "body": "Sie findet im Internet eine Schule in ihrer Nähe. Am Montag geht sie ins Büro und fragt nach den Kursen. Eine Mitarbeiterin erklärt ihr die verschiedenen Zeiten. Lea arbeitet vormittags und braucht deshalb einen Platz in einem Abendkurs. Vor der Anmeldung macht sie einen kurzen Test. Danach weiß die Schule, welcher Kurs zu ihr passt.",
+    "ending": "In der nächsten Woche lernt Lea ihre neue Gruppe kennen."
+  },
+  {
+    "id": "a2-10",
+    "level": "A2",
+    "topic": "Учёба",
+    "title": "Zusammen für die Prüfung lernen",
+    "intro": "In zwei Wochen schreiben vier Freunde eine wichtige Prüfung.",
+    "body": "Sie treffen sich jeden Dienstag in einem freien Raum. Zuerst liest jeder seine Notizen und schreibt schwierige Fragen auf. Dann erklären die anderen, was sie darüber wissen. Wenn niemand die Antwort kennt, schauen alle gemeinsam im Buch nach. Nach einer Stunde machen sie eine kurze Pause. So bleibt noch genug Zeit für andere Aufgaben.",
+    "ending": "Am Ende des Treffens planen die Freunde den nächsten Termin."
+  },
+  {
+    "id": "a2-11",
+    "level": "A2",
+    "topic": "Жильё и город",
+    "title": "Der erste Tag in der neuen Wohnung",
+    "intro": "Am Samstag zieht Ben in eine kleinere Wohnung um.",
+    "body": "Seine Freunde helfen ihm mit den schweren Kisten. Ein Nachbar hält die Tür auf, während sie die Möbel hineintragen. In der Küche stehen noch keine Stühle. Deshalb sitzen alle beim Essen auf dem Boden. Später sucht Ben seine Teller und findet sie zwischen den Büchern. Die Kisten haben leider keine Schilder.",
+    "ending": "Beim nächsten Umzug will er auf jede Kiste den Inhalt schreiben."
+  },
+  {
+    "id": "a2-12",
+    "level": "A2",
+    "topic": "Жильё и город",
+    "title": "Die Heizung bleibt kalt",
+    "intro": "An einem kalten Morgen wird es in Paulas Zimmer nicht warm.",
+    "body": "Sie ruft ihren Vermieter an und beschreibt das Problem. Er möchte wissen, ob die anderen Räume auch kalt sind. Paula prüft die Heizung in der Küche und im Bad. Dort funktioniert alles. Am Nachmittag kommt ein Handwerker und repariert das Gerät. Dafür braucht er ein kleines Teil aus seinem Auto.",
+    "ending": "Schon am Abend kann Paula wieder ohne Jacke am Schreibtisch sitzen."
+  },
+  {
+    "id": "a2-13",
+    "level": "A2",
+    "topic": "Транспорт и поездки",
+    "title": "Die richtige Fahrkarte",
+    "intro": "Am Bahnhof möchte ein Besucher eine Fahrkarte zum Flughafen kaufen.",
+    "body": "Er schaut auf den Automaten und versteht die verschiedenen Preise nicht. Eine Frau zeigt ihm die richtige Taste. Für die Fahrt braucht er nur eine einfache Karte. Die Rückfahrt ist erst nächste Woche. Dann bezahlt er mit seiner Karte und nimmt den Ausdruck. Auf der Anzeige sieht er, wann die nächste Bahn fährt.",
+    "ending": "Bis zur Abfahrt bleiben noch zehn Minuten für einen Kaffee."
+  },
+  {
+    "id": "a2-14",
+    "level": "A2",
+    "topic": "Транспорт и поездки",
+    "title": "Ein Koffer auf dem Gepäckband",
+    "intro": "Nach einem langen Flug wartet Mia auf ihren Koffer.",
+    "body": "Viele Reisende nehmen ihr Gepäck und gehen zum Ausgang. Mia bleibt stehen, denn ihr roter Koffer kommt nicht. Sie bittet einen Mitarbeiter um Hilfe. Gemeinsam schauen sie auf ein anderes Band. Dort liegt ein roter Koffer, aber der Name auf dem Schild ist falsch. Schließlich findet Mia ihr Gepäck neben dem ersten Band.",
+    "ending": "Jemand hat den Koffer dort abgestellt, und Mia kann endlich weiterfahren."
+  },
+  {
+    "id": "a2-15",
+    "level": "A2",
+    "topic": "Питание и здоровье",
+    "title": "Ein Termin beim Arzt",
+    "intro": "Seit einigen Tagen hat Jonas Schmerzen im Rücken.",
+    "body": "Er ruft in einer Praxis an und bekommt einen Termin. Die Mitarbeiterin fragt nach seinem Namen und dem Grund für seinen Besuch. Am nächsten Morgen kommt Jonas etwas früher. Im Wartezimmer liest er eine Zeitung. Dann untersucht ihn die Ärztin und fragt nach seiner Arbeit. Er sitzt täglich viele Stunden am Computer.",
+    "ending": "Die Ärztin erklärt ihm, wie er sich im Alltag mehr bewegen kann."
+  },
+  {
+    "id": "a2-16",
+    "level": "A2",
+    "topic": "Питание и здоровье",
+    "title": "Gemüse für die ganze Woche",
+    "intro": "Nina möchte für mehrere Tage frisches Gemüse kaufen.",
+    "body": "Auf dem Markt vergleicht sie die Preise an verschiedenen Ständen. Ein Verkäufer bietet ihr eine große Kiste mit Tomaten an. Nina braucht aber nur ein Kilo, weil sie allein wohnt. Dazu kauft sie Karotten und einen kleinen Salat. Zu Hause legt sie alles an den passenden Ort und plant ihre Mahlzeiten.",
+    "ending": "Mit einem genauen Plan muss sie später weniger Lebensmittel wegwerfen."
+  },
+  {
+    "id": "a2-17",
+    "level": "A2",
+    "topic": "Работа",
+    "title": "Eine Schicht tauschen",
+    "intro": "Am Freitag möchte Omar zur Hochzeit seines Bruders fahren.",
+    "body": "Er arbeitet normalerweise an diesem Tag in einem Hotel. Deshalb fragt er eine Kollegin, ob sie seine Schicht übernehmen kann. Sie hat am Freitag Zeit, möchte aber am Montag freihaben. Omar kann dann für sie arbeiten. Beide sprechen mit ihrem Chef und tragen die Änderung in den Plan ein. Nun können sie ihre Termine sicher planen.",
+    "ending": "Omar bedankt sich bei der Kollegin und bucht seine Fahrkarte."
+  },
+  {
+    "id": "a2-18",
+    "level": "A2",
+    "topic": "Работа",
+    "title": "Ein kleines Café sucht Hilfe",
+    "intro": "In einem Café hängt ein Schild mit einem Stellenangebot.",
+    "body": "Das Team sucht für die Wochenenden eine freundliche Hilfe. Lara interessiert sich für die Arbeit und geht hinein. Die Besitzerin fragt, ob sie schon in einem Café gearbeitet hat. Lara erzählt von ihrer früheren Stelle und stellt Fragen zu den Arbeitszeiten. Am nächsten Samstag darf sie einen Vormittag zur Probe mitarbeiten.",
+    "ending": "Danach wollen beide entscheiden, ob sie sich eine Zusammenarbeit vorstellen können."
+  },
+  {
+    "id": "a2-19",
+    "level": "A2",
+    "topic": "Деньги и покупки",
+    "title": "Für ein Fahrrad sparen",
+    "intro": "Luis möchte ein Fahrrad kaufen, aber sein Geld reicht noch nicht.",
+    "body": "Jeden Monat legt er einen kleinen Betrag zur Seite. Dafür nimmt er sein Essen öfter von zu Hause mit. Außerdem verkauft er einige Dinge, die er nicht mehr braucht. In einem Heft schreibt er auf, wie viel Geld schon zusammengekommen ist. Nach drei Monaten fehlt nur noch ein kleiner Teil.",
+    "ending": "Luis sucht ein gebrauchtes Fahrrad und findet ein günstiges Angebot in seiner Nähe."
+  },
+  {
+    "id": "a2-20",
+    "level": "A2",
+    "topic": "Деньги и покупки",
+    "title": "Die falsche Größe bestellt",
+    "intro": "Ein bestelltes Paar Schuhe ist für Eva leider zu klein.",
+    "body": "Sie öffnet die Nachricht des Geschäfts und sucht nach Informationen zur Rückgabe. Dort findet sie ein Formular, das sie ausfüllen muss. Eva packt die Schuhe wieder in den Karton und klebt das neue Schild darauf. Dann bringt sie das Paket zur Post. Eine Woche später bekommt sie ihr Geld zurück.",
+    "ending": "Beim nächsten Kauf möchte Eva die Schuhe lieber direkt im Laden anprobieren."
+  },
+  {
+    "id": "a2-21",
+    "level": "A2",
+    "topic": "Спорт и досуг",
+    "title": "Zum ersten Mal im Sportverein",
+    "intro": "Nach dem Umzug möchte Kim in ihrer neuen Stadt Sport machen.",
+    "body": "Sie besucht einen Verein und schaut bei einem Training zu. Die Trainerin begrüßt sie und stellt ihr die anderen vor. Zuerst laufen alle langsam durch die Halle. Danach üben sie gemeinsam mit einem Ball. Kim versteht noch nicht jede Regel und fragt deshalb oft nach. Die anderen helfen ihr gern.",
+    "ending": "Nach dem Training verabreden sie sich für die nächste Woche."
+  },
+  {
+    "id": "a2-22",
+    "level": "A2",
+    "topic": "Спорт и досуг",
+    "title": "Eine Wanderung für Anfänger",
+    "intro": "Eine Gruppe plant für Sonntag eine zweistündige Wanderung in die Berge.",
+    "body": "Der Weg ist leicht und dauert ungefähr zwei Stunden. Alle sollen feste Schuhe tragen und genug Wasser mitnehmen. Am Morgen treffen sie sich an der Bushaltestelle. Eine Teilnehmerin hat eine Karte dabei und kennt die Strecke. Unterwegs machen sie mehrere Pausen und genießen die Aussicht. Niemand muss schneller gehen als die anderen.",
+    "ending": "Am Nachmittag kommen alle müde und zufrieden wieder im Dorf an."
+  },
+  {
+    "id": "a2-23",
+    "level": "A2",
+    "topic": "Медиа и общение",
+    "title": "Eine Nachricht für die ganze Gruppe",
+    "intro": "Für einen gemeinsamen Ausflug haben Freunde eine Gruppe auf dem Handy eingerichtet.",
+    "body": "Dort schreiben sie, wann sie Zeit haben und wohin sie fahren möchten. Eine Freundin sammelt die Antworten und macht einen Vorschlag. Leider lesen manche Teilnehmer die Nachricht erst am nächsten Tag. Deshalb steht der Termin noch nicht fest. Die Gruppe entscheidet, wichtige Fragen künftig etwas früher zu besprechen. So können alle rechtzeitig antworten.",
+    "ending": "Nach der Buchung bekommt jeder noch einmal die Adresse des Treffpunkts."
+  },
+  {
+    "id": "a2-24",
+    "level": "A2",
+    "topic": "Медиа и общение",
+    "title": "Das Handy bleibt in der Tasche",
+    "intro": "Bei einem Essen mit Freunden schaut Tom ständig auf sein Handy.",
+    "body": "Seine Freundin erzählt gerade von ihrer Reise und merkt, dass er nicht zuhört. Sie bittet ihn, das Gerät in die Tasche zu legen. Tom entschuldigt sich und stellt den Ton aus. Danach kann er dem Gespräch besser folgen. Auch die anderen legen ihre Handys weg. Nur für ein gemeinsames Foto holen sie diese kurz heraus.",
+    "ending": "Am Ende des Abends weiß Tom viel mehr über die Reise."
+  },
+  {
+    "id": "a2-25",
+    "level": "A2",
+    "topic": "Культура и общество",
+    "title": "Ein Abend im Theater",
+    "intro": "Zwei Freundinnen möchten am Samstag ein Theaterstück sehen.",
+    "body": "Sie kaufen ihre Karten früh, weil die Vorstellung sehr beliebt ist. Vor dem Eingang warten schon viele Menschen. Eine Mitarbeiterin zeigt ihnen den Weg zu ihren Plätzen. Während der Vorstellung bleiben die Handys aus. In der Pause trinken die Freundinnen etwas und sprechen über die Geschichte. Danach beginnt der zweite Teil.",
+    "ending": "Auf dem Weg nach Hause erzählen sie einander, welche Szene ihnen am besten gefallen hat."
+  },
+  {
+    "id": "a2-26",
+    "level": "A2",
+    "topic": "Культура и общество",
+    "title": "Ein Fest auf dem Marktplatz",
+    "intro": "Jeden Sommer findet auf dem Marktplatz ein kleines Fest statt.",
+    "body": "Die Bewohner stellen Tische auf und bringen Essen mit. Eine Band spielt Musik, während Kinder auf einer freien Fläche tanzen. An einem Stand können Besucher alte Fotos aus dem Viertel anschauen. Manche erkennen darauf ihr eigenes Haus. Am Abend helfen viele beim Aufräumen. Auch neue Nachbarn kommen dabei miteinander ins Gespräch.",
+    "ending": "Das Fest kostet keinen Eintritt und wird gemeinsam von den Bewohnern organisiert."
+  },
+  {
+    "id": "a2-27",
+    "level": "A2",
+    "topic": "Культура и общество",
+    "title": "Eine Geschichte vorlesen",
+    "intro": "In der Bibliothek findet jeden Mittwoch eine Lesung für Kinder statt.",
+    "body": "Eine Mitarbeiterin liest aus einem Buch vor und zeigt die Bilder. Die Kinder sitzen auf kleinen Kissen und hören zu. Manchmal dürfen sie sagen, wie die Geschichte weitergehen könnte. Danach malen alle ihre Lieblingsfigur auf ein Blatt. Die Eltern können währenddessen neue Bücher aussuchen. Am Ende nehmen die Kinder ihre Bilder mit.",
+    "ending": "Einige möchten das vorgelesene Buch ausleihen und zu Hause noch einmal anschauen."
+  },
+  {
+    "id": "a2-28",
+    "level": "A2",
+    "topic": "Экология и природа",
+    "title": "Tomaten auf dem Balkon",
+    "intro": "Auch auf einem kleinen Balkon kann man Gemüse anbauen.",
+    "body": "Im Frühling kauft eine Familie junge Pflanzen und große Töpfe. Die Kinder helfen dabei, die Erde einzufüllen. Jeden Morgen schauen sie nach den Pflanzen und geben ihnen Wasser. Nach einigen Wochen sehen sie die ersten grünen Tomaten. Nun müssen sie noch warten, bis die Früchte rot sind. An heißen Tagen brauchen die Pflanzen besonders viel Wasser.",
+    "ending": "Im Sommer kann die Familie endlich die ersten eigenen Tomaten essen."
+  },
+  {
+    "id": "a2-29",
+    "level": "A2",
+    "topic": "Экология и природа",
+    "title": "Wohin mit dem alten Papier?",
+    "intro": "In einem Wohnhaus stehen mehrere Tonnen für verschiedene Arten von Müll.",
+    "body": "Ein neuer Bewohner weiß noch nicht, wohin er seine Kartons bringen soll. Eine Nachbarin zeigt ihm die Tonne für Papier. Große Kartons muss er vorher klein machen, damit genug Platz bleibt. Alte Flaschen gehören in einen anderen Behälter. Für kaputte Elektrogeräte gibt es eine Sammelstelle in der Stadt. Die Öffnungszeiten stehen auf einem Schild.",
+    "ending": "Jetzt kann der Bewohner seine alten Sachen an die richtigen Orte bringen."
+  },
+  {
+    "id": "a2-30",
+    "level": "A2",
+    "topic": "Экология и природа",
+    "title": "Nach dem Regen im Wald",
+    "intro": "Nach einer regnerischen Nacht geht eine Familie im Wald spazieren.",
+    "body": "Der Boden ist noch nass und an einigen Stellen rutschig. Die Kinder bleiben deshalb auf dem breiten Weg. Unter den Bäumen entdecken sie verschiedene Pilze und machen Fotos davon. Ihre Eltern erklären, dass man unbekannte Pilze nicht essen darf. Unterwegs sammeln sie auch etwas Müll ein, den andere Besucher liegen gelassen haben.",
+    "ending": "Vor der Heimfahrt putzen alle ihre Schuhe und trinken einen warmen Tee."
+  },
+  {
+    "id": "a2-31",
+    "level": "A2",
+    "topic": "Техника и цифровая среда",
+    "title": "Der Drucker macht eine Pause",
+    "intro": "Kurz vor einem Termin möchte Ali ein wichtiges Dokument ausdrucken.",
+    "body": "Er schaltet den Drucker ein, aber das Gerät druckt nicht. Auf dem kleinen Bildschirm steht eine Nachricht. Im Fach liegt kein Papier mehr. Ali legt neue Blätter hinein und versucht es noch einmal. Jetzt funktioniert alles. Er nimmt die gedruckten Seiten und prüft, ob der Text vollständig ist. Danach schaltet er das Gerät wieder aus.",
+    "ending": "Für den nächsten Termin will Ali seine Unterlagen schon am Abend vorbereiten."
+  },
+  {
+    "id": "a2-32",
+    "level": "A2",
+    "topic": "Техника и цифровая среда",
+    "title": "Ein Gespräch mit Bild",
+    "intro": "Mara möchte ihrer Schwester die neue Wohnung in einem Videogespräch zeigen.",
+    "body": "Sie öffnet das Programm und wartet auf den Anruf. Zuerst hört sie ihre Schwester, sieht aber kein Bild. Die Kamera ist noch ausgeschaltet. Mit einem Klick ändert Mara die Einstellung. Nun kann sie durch die Wohnung gehen und die einzelnen Räume zeigen. Ihre Schwester stellt Fragen und schlägt einen Platz für das Sofa vor.",
+    "ending": "Obwohl die beiden weit voneinander entfernt wohnen, können sie so gemeinsam planen."
+  },
+  {
+    "id": "a2-33",
+    "level": "A2",
+    "topic": "Техника и цифровая среда",
+    "title": "Unterwegs ohne Akku",
+    "intro": "Auf einer längeren Zugfahrt merkt Nora, dass ihr Handy fast leer ist.",
+    "body": "Sie möchte ihre Freundin über die Verspätung informieren, aber der Akku reicht kaum noch. Zum Glück hat sie ein Kabel in ihrer Tasche. Neben ihrem Sitz findet sie eine Steckdose. Sie schließt das Handy an und wartet einige Minuten. Danach schreibt sie die Nachricht und steckt das Gerät wieder ein.",
+    "ending": "Die Adresse ihrer Freundin hat Nora zusätzlich auf einem kleinen Zettel dabei."
+  },
+  {
+    "id": "a2-34",
+    "level": "A2",
+    "topic": "Исследования",
+    "title": "Was eine Pflanze zum Wachsen braucht",
+    "intro": "In einer Schule beobachten Kinder mehrere Wochen lang zwei Pflanzen.",
+    "body": "Eine Pflanze steht direkt am Fenster, die andere weiter hinten im Raum. Beide bekommen gleich viel Wasser. Jeden Freitag messen die Kinder, wie groß die Pflanzen geworden sind. Sie schreiben die Zahlen in eine Tabelle und machen Fotos. Nach einigen Wochen sehen sie einen Unterschied. Die Pflanze am Fenster ist größer.",
+    "ending": "Die Lehrerin bespricht mit der Klasse, welche Rolle das Licht dabei spielt."
+  },
+  {
+    "id": "a2-35",
+    "level": "A2",
+    "topic": "Исследования",
+    "title": "Fragen auf dem Schulhof",
+    "intro": "Eine Klasse möchte wissen, wie die Schüler morgens zur Schule kommen.",
+    "body": "Die Kinder schreiben mehrere kurze Fragen auf einen Zettel. In der Pause sprechen sie mit Schülern aus anderen Klassen. Einige gehen zu Fuß, andere fahren mit dem Bus oder dem Fahrrad. Alle Antworten werden auf einem großen Blatt gesammelt. Danach zählt die Klasse, welche Antwort am häufigsten vorkommt. Die Ergebnisse stellt sie in einer Zeichnung dar.",
+    "ending": "So kann jeder erkennen, welche Wege die Schüler am meisten nutzen."
+  },
+  {
+    "id": "a2-36",
+    "level": "A2",
+    "topic": "Исследования",
+    "title": "Sterne am dunklen Himmel",
+    "intro": "An einem klaren Abend besucht eine Familie eine Sternwarte.",
+    "body": "Ein Mitarbeiter zeigt ihnen zuerst den Mond durch ein großes Gerät. Die Kinder sehen dunkle Stellen und stellen viele Fragen. Danach erklärt er, welche hellen Punkte am Himmel Planeten sind. Zum Vergleichen benutzt er eine Karte. Die Familie schaut noch eine Weile nach oben. In der Stadt sieht sie wegen der vielen Lampen viel weniger Sterne.",
+    "ending": "Für einen weiteren Besuch wollen alle auf eine Nacht ohne Wolken warten."
+  },
+  {
+    "id": "a2-37",
+    "level": "A2",
+    "topic": "Семья и общество",
+    "title": "Ein Geburtstag mit vielen Gästen",
+    "intro": "Für den Geburtstag ihrer Großmutter plant eine Familie ein gemeinsames Essen.",
+    "body": "Jeder übernimmt eine kleine Aufgabe, damit niemand alles allein machen muss. Eine Tochter backt den Kuchen, ein Enkel kauft Getränke. Die anderen bereiten den Garten vor und stellen genügend Stühle auf. Vor dem Essen machen alle ein Foto. Die Großmutter freut sich besonders, weil auch ihre Schwester aus einer anderen Stadt gekommen ist.",
+    "ending": "Nach dem Fest helfen die Gäste beim Aufräumen, bevor sie nach Hause fahren."
+  },
+  {
+    "id": "a2-38",
+    "level": "A2",
+    "topic": "Семья и общество",
+    "title": "Neue Leute im Haus",
+    "intro": "Vor einer Woche ist eine Familie in das Nachbarhaus eingezogen.",
+    "body": "Die Kinder kennen noch niemanden und spielen meistens im eigenen Garten. Ein Junge aus der Straße fragt, ob sie mit zum Spielplatz kommen möchten. Ihre Eltern finden die Idee gut und gehen beim ersten Mal mit. Dort treffen sie weitere Familien. Bald verabreden sich die Kinder selbst und besuchen einander regelmäßig.",
+    "ending": "Durch die gemeinsamen Spiele fühlt sich die neue Familie schnell zu Hause."
+  },
+  {
+    "id": "a2-39",
+    "level": "A2",
+    "topic": "Семья и общество",
+    "title": "Einkaufen für die Nachbarin",
+    "intro": "Eine ältere Nachbarin kann nach einer Operation noch nicht selbst einkaufen gehen.",
+    "body": "Ein Student aus dem Haus bietet ihr seine Hilfe an. Gemeinsam schreiben sie auf, was sie braucht. Im Supermarkt findet er fast alles auf der Liste. Nur eine bestimmte Sorte Brot gibt es nicht. Er ruft die Nachbarin an und fragt nach einer anderen Möglichkeit. Anschließend bringt er ihr die Einkäufe in die Wohnung.",
+    "ending": "Am nächsten Tag bedankt sie sich mit einer Tasse Kaffee bei ihm."
+  },
+  {
+    "id": "a2-40",
+    "level": "A2",
+    "topic": "Язык и общение",
+    "title": "Neue Wörter unterwegs wiederholen",
+    "intro": "Beim Deutschlernen schreibt Sora neue Wörter auf kleine Karten.",
+    "body": "Auf einer Seite steht das deutsche Wort, auf der anderen die Übersetzung. Dazu schreibt sie einen kurzen Satz als Beispiel. Im Bus nimmt sie die Karten aus ihrer Tasche und liest sie. Wörter, die sie schon gut kennt, legt sie zur Seite. Die schwierigen Karten schaut sie am nächsten Tag noch einmal an.",
+    "ending": "So kann Sora auch kurze freie Momente zum Lernen nutzen."
+  },
+  {
+    "id": "a2-41",
+    "level": "A2",
+    "topic": "Язык и общение",
+    "title": "Ein Café zum Deutschsprechen",
+    "intro": "Einmal pro Woche treffen sich Menschen zum Deutschsprechen in einem Café.",
+    "body": "Die Teilnehmer sitzen in kleinen Gruppen und erzählen von ihrem Alltag. Niemand muss fehlerfrei sprechen, denn alle möchten üben. Eine Leiterin hilft, wenn jemand ein Wort nicht kennt. Manchmal bringt sie ein Foto mit, über das die Gruppe sprechen kann. Neue Besucher können jederzeit dazukommen und zunächst einfach zuhören. Nach einer Weile sprechen meistens alle mit.",
+    "ending": "Besonders wichtig ist, dass jeder genug Zeit für seine Geschichte bekommt."
+  },
+  {
+    "id": "a2-42",
+    "level": "A2",
+    "topic": "Язык и общение",
+    "title": "Noch einmal langsam, bitte",
+    "intro": "Am Telefon versteht Lin eine wichtige Adresse nicht sofort.",
+    "body": "Sie bittet den Mann, den Namen der Straße langsam zu wiederholen. Er spricht deutlich und nennt danach die Nummer. Lin schreibt alles auf und liest es zur Sicherheit noch einmal vor. Dabei merkt sie, dass sie eine Zahl falsch verstanden hat. Der Mann verbessert sie freundlich. Nun kann sie den richtigen Weg suchen.",
+    "ending": "Bei wichtigen Informationen lohnt es sich, lieber einmal mehr nachzufragen."
+  },
+  {
+    "id": "b1-09",
+    "level": "B1",
+    "topic": "Учёба",
+    "title": "Eine Präsentation gemeinsam vorbereiten",
+    "intro": "Bei einer Gruppenarbeit reicht es nicht, die Aufgaben einfach gleichmäßig zu verteilen.",
+    "body": "Die Mitglieder müssen zuerst klären, welches Ziel ihre Präsentation haben soll. Danach übernimmt jeder einen Teil, der zu seinen Interessen passt. Trotzdem sollten alle regelmäßig besprechen, wie weit sie gekommen sind. Sonst bemerken sie vielleicht erst am Schluss, dass wichtige Informationen fehlen oder sich einzelne Teile wiederholen. Ein gemeinsamer Probelauf hilft, solche Probleme rechtzeitig zu erkennen.",
+    "ending": "Dabei lässt sich auch überprüfen, ob die geplante Zeit tatsächlich ausreicht."
+  },
+  {
+    "id": "b1-10",
+    "level": "B1",
+    "topic": "Учёба",
+    "title": "Mit einem Lernplan ruhiger bleiben",
+    "intro": "Vor einer Prüfung erscheint die Menge des Lernstoffs oft größer, als sie tatsächlich ist.",
+    "body": "Ein genauer Plan kann helfen, den Überblick zu behalten. Dazu teilt man den Stoff in kleinere Abschnitte ein und legt passende Termine fest. Wichtig sind auch freie Zeiten, damit verpasste Aufgaben nachgeholt werden können. Wer täglich nur liest, merkt nicht immer, was er wirklich verstanden hat. Kurze Fragen ohne Unterlagen zeigen mögliche Lücken deutlicher.",
+    "ending": "Der Plan sollte deshalb sowohl Wiederholungen als auch kleine Selbsttests enthalten."
+  },
+  {
+    "id": "b1-11",
+    "level": "B1",
+    "topic": "Жильё и город",
+    "title": "Wenn Musik durch die Wand klingt",
+    "intro": "In einem Mehrfamilienhaus lassen sich Geräusche nicht vollständig vermeiden.",
+    "body": "Wenn abends regelmäßig laute Musik zu hören ist, kann darunter das Verhältnis zwischen Nachbarn leiden. Ein ruhiges Gespräch hilft oft mehr als eine wütende Nachricht. Dabei sollte man erklären, wann der Lärm besonders stört, und nach einer gemeinsamen Lösung suchen. Vielleicht lässt sich die Probe auf eine frühere Uhrzeit verschieben oder in einen anderen Raum verlegen.",
+    "ending": "Eine konkrete Vereinbarung ist meist hilfreicher als die allgemeine Forderung nach mehr Rücksicht."
+  },
+  {
+    "id": "b1-12",
+    "level": "B1",
+    "topic": "Жильё и город",
+    "title": "Ein Garten hinter dem Haus",
+    "intro": "Ein ungenutzter Hof kann zu einem gemeinsamen Garten werden.",
+    "body": "Bevor Bewohner mit dem Pflanzen beginnen, müssen sie die Nutzung der Fläche klären. Anschließend verteilen sie Aufgaben wie Gießen und Unkrautentfernen. Wer wenig Zeit hat, kann vielleicht Werkzeug bereitstellen oder bei der Planung helfen. Wichtig ist, dass sich niemand dauerhaft für alles verantwortlich fühlt. Regelmäßige Treffen geben Gelegenheit, Wünsche und Schwierigkeiten offen anzusprechen.",
+    "ending": "So entsteht neben Gemüse und Blumen auch ein Ort für neue Kontakte."
+  },
+  {
+    "id": "b1-13",
+    "level": "B1",
+    "topic": "Транспорт и поездки",
+    "title": "Wenn der Anschluss nicht wartet",
+    "intro": "Eine Zugverspätung kann eine sorgfältig geplante Reise durcheinanderbringen.",
+    "body": "Wer seinen Anschluss verpasst, sollte zunächst nach einer anderen Verbindung suchen. Aktuelle Informationen gibt es häufig in der App oder direkt beim Personal. Wichtig ist, die geplante Ankunftszeit nicht mit einer sicheren Zusage zu verwechseln. Manchmal ändert sich die Lage noch während der Fahrt. Für einen wichtigen Termin lohnt es sich deshalb, etwas zusätzliche Zeit einzuplanen.",
+    "ending": "Ein kleiner Zeitpuffer macht die Reise zwar länger, kann aber unnötigen Stress vermeiden."
+  },
+  {
+    "id": "b1-14",
+    "level": "B1",
+    "topic": "Транспорт и поездки",
+    "title": "Eine Reise mit unterschiedlichen Bedürfnissen",
+    "intro": "Wer gemeinsam verreist, muss nicht jeden Urlaubstag zusammen verbringen.",
+    "body": "Während manche möglichst viele Sehenswürdigkeiten besuchen möchten, brauchen andere vor allem Ruhe. Wenn diese Wünsche vorher besprochen werden, lassen sich Enttäuschungen vermeiden. Eine Gruppe kann gemeinsame Aktivitäten planen und trotzdem freie Nachmittage behalten. Auch das verfügbare Geld sollte offen angesprochen werden, damit niemand sich zu teuren Ausgaben gedrängt fühlt. So bleiben unterschiedliche Interessen miteinander vereinbar.",
+    "ending": "Ein gelungener Urlaub hängt oft stärker von guten Absprachen als von einem vollen Programm ab."
+  },
+  {
+    "id": "b1-15",
+    "level": "B1",
+    "topic": "Питание и здоровье",
+    "title": "Informationen für das Arztgespräch sammeln",
+    "intro": "Bei einem kurzen Arzttermin vergisst man leicht eine wichtige Frage.",
+    "body": "Deshalb kann es helfen, Beschwerden und Fragen vorher aufzuschreiben. Wer genau beschreibt, seit wann ein Problem besteht und wann es auftritt, erleichtert das Gespräch. Auch bereits verwendete Medikamente können wichtig sein. Unbekannte Begriffe sollte man sich erklären lassen, statt nur zu nicken. Am Ende ist es sinnvoll, die nächsten Schritte noch einmal gemeinsam zusammenzufassen.",
+    "ending": "So können beide Seiten prüfen, ob die besprochenen Informationen richtig verstanden wurden."
+  },
+  {
+    "id": "b1-16",
+    "level": "B1",
+    "topic": "Питание и здоровье",
+    "title": "Abends leichter zur Ruhe kommen",
+    "intro": "Nach einem vollen Tag gelingt der Wechsel zur Ruhe nicht immer sofort.",
+    "body": "Manche Menschen beantworten noch im Bett Nachrichten oder denken an unerledigte Aufgaben. Ein gleichbleibender Ablauf kann helfen, den Abend bewusster zu gestalten. Dazu gehört vielleicht ein kurzer Spaziergang oder das Lesen eines Buches. Entscheidend ist, eine Gewohnheit zu finden, die zur eigenen Situation passt. Wer regelmäßig schlecht schläft, sollte die Ursachen nicht allein bei fehlender Disziplin suchen.",
+    "ending": "Anhaltende Schlafprobleme können ein Anlass sein, sich ärztlich beraten zu lassen."
+  },
+  {
+    "id": "b1-17",
+    "level": "B1",
+    "topic": "Работа",
+    "title": "Eine Aufgabe freiwillig übernehmen",
+    "intro": "Viele Vereine sind auf Menschen angewiesen, die ihre Zeit freiwillig zur Verfügung stellen.",
+    "body": "Bevor jemand eine Aufgabe übernimmt, sollte klar sein, wie viel Zeit dafür gebraucht wird. Eine kleine regelmäßige Tätigkeit passt oft besser zum Alltag als eine große Verpflichtung. Neue Helfer brauchen außerdem eine Person, an die sie sich mit Fragen wenden können. Wenn sich ihre Lebenssituation verändert, sollten auch andere Aufgaben oder Pausen möglich sein.",
+    "ending": "Freiwilliges Engagement bleibt leichter bestehen, wenn Erwartungen auf beiden Seiten realistisch sind."
+  },
+  {
+    "id": "b1-18",
+    "level": "B1",
+    "topic": "Работа",
+    "title": "Rückmeldungen, mit denen man arbeiten kann",
+    "intro": "Eine hilfreiche Rückmeldung beschreibt mehr als nur einen allgemeinen Eindruck.",
+    "body": "Wer die Arbeit eines Kollegen beurteilt, sollte konkrete Beispiele nennen. Statt eine Person als unzuverlässig zu bezeichnen, lässt sich eine verpasste Frist ansprechen. Danach können beide überlegen, was beim nächsten Mal anders laufen soll. Ebenso wichtig ist, gelungene Schritte zu erwähnen und Fragen zuzulassen. So wird aus einer Bewertung ein Gespräch über mögliche Verbesserungen.",
+    "ending": "Die andere Person braucht dabei die Gelegenheit, ihre eigene Sicht zu erklären."
+  },
+  {
+    "id": "b1-19",
+    "level": "B1",
+    "topic": "Деньги и покупки",
+    "title": "Ein gebrauchtes Gerät kaufen",
+    "intro": "Ein niedriger Preis macht ein gebrauchtes Gerät noch nicht zu einem guten Kauf.",
+    "body": "Vor einer Entscheidung sollte man prüfen, ob alle wichtigen Funktionen arbeiten. Hilfreich sind genaue Fotos und eine klare Beschreibung möglicher Schäden. Wenn Angaben fehlen, lohnt es sich nachzufragen, statt einfach auf einen guten Zustand zu hoffen. Auch passendes Zubehör kann zusätzliche Kosten verursachen. Wer das Gerät abholt, kann es oft vor Ort ausprobieren.",
+    "ending": "Ein Vergleich mit ähnlichen Angeboten hilft, den Preis besser einzuschätzen."
+  },
+  {
+    "id": "b1-20",
+    "level": "B1",
+    "topic": "Деньги и покупки",
+    "title": "Kleine Ausgaben im Blick behalten",
+    "intro": "Manchmal ist am Monatsende weniger Geld übrig, als man erwartet hatte.",
+    "body": "Viele kleine Einkäufe fallen einzeln kaum auf, ergeben zusammen aber einen größeren Betrag. Wer seine Ausgaben einige Wochen notiert, erkennt häufig wiederkehrende Gewohnheiten. Dabei geht es nicht darum, jede Freude zu streichen. Ein Überblick hilft vielmehr, bewusster zwischen wichtigen und weniger wichtigen Ausgaben zu wählen. Für unerwartete Rechnungen kann außerdem eine kleine Reserve nützlich sein.",
+    "ending": "Ein realistischer Plan muss zum eigenen Einkommen und zum tatsächlichen Alltag passen."
+  },
+  {
+    "id": "b1-21",
+    "level": "B1",
+    "topic": "Спорт и досуг",
+    "title": "Tanzen ohne feste Partnerin",
+    "intro": "Wer einen Tanzkurs besuchen möchte, braucht nicht unbedingt schon einen festen Partner.",
+    "body": "Die Teilnehmenden wechseln ihre Partner regelmäßig, damit alle mit unterschiedlichen Personen üben können. Am Anfang fühlen sich einige dabei unsicher. Mit klaren Anleitungen und einfachen Schritten wird der Einstieg jedoch leichter. Wichtig ist, eigene Grenzen zu äußern und die Wünsche anderer zu respektieren. Ein freundlicher Umgang macht Fehler weniger peinlich und ermutigt zum Weiterlernen.",
+    "ending": "Der gemeinsame Spaß kann dann wichtiger werden als die perfekte Bewegung."
+  },
+  {
+    "id": "b1-22",
+    "level": "B1",
+    "topic": "Спорт и досуг",
+    "title": "Mehr Bewegung auf kurzen Wegen",
+    "intro": "Nicht jeder findet im Alltag Zeit für ein langes Training.",
+    "body": "Kleine Veränderungen lassen sich oft leichter einplanen als ein zusätzliches Sportprogramm. Wer einen kurzen Weg zu Fuß geht oder eine Treppe nimmt, bewegt sich ohne besonderen Termin. Entscheidend ist, passende Möglichkeiten im eigenen Tagesablauf zu finden. Dabei sollte niemand seine körperlichen Grenzen übergehen. Auch kleine Schritte können Teil einer Gewohnheit werden, die langfristig bestehen bleibt.",
+    "ending": "Ein erreichbares Ziel lässt sich häufig besser durchhalten als ein besonders ehrgeiziger Plan."
+  },
+  {
+    "id": "b1-23",
+    "level": "B1",
+    "topic": "Спорт и досуг",
+    "title": "Gemeinsam ein Turnier organisieren",
+    "intro": "Für ein kleines Turnier im Verein werden nicht nur Spieler gebraucht.",
+    "body": "Jemand muss die Anmeldung betreuen, Plätze vorbereiten und den Zeitplan im Blick behalten. Wenn alle Aufgaben rechtzeitig verteilt werden, entsteht am Veranstaltungstag weniger Stress. Neue Helfer sollten wissen, wen sie bei Fragen erreichen können. Auch eine Pause und etwas zu trinken müssen eingeplant werden. Nach dem Turnier lohnt es sich, Erfahrungen für das nächste Mal zu sammeln.",
+    "ending": "Ein gelungenes Fest zeigt oft, wie gut die Zusammenarbeit hinter den Spielen funktioniert."
+  },
+  {
+    "id": "b1-24",
+    "level": "B1",
+    "topic": "Медиа и общение",
+    "title": "Wenn Werbung wie ein Rat aussieht",
+    "intro": "In sozialen Medien ist eine persönliche Empfehlung nicht immer von Werbung zu unterscheiden.",
+    "body": "Wer ein Produkt besonders begeistert vorstellt, kann dafür Geld oder kostenlose Waren erhalten haben. Das bedeutet nicht automatisch, dass die Empfehlung falsch ist. Trotzdem lohnt sich ein Blick auf mögliche Kennzeichnungen und weitere Quellen. Wichtig ist auch, ob Nachteile erwähnt werden oder nur Vorteile sichtbar sind. Eine Entscheidung sollte nicht allein auf einem sympathischen Auftritt beruhen.",
+    "ending": "Je genauer man den Hintergrund kennt, desto besser lässt sich eine Empfehlung einordnen."
+  },
+  {
+    "id": "b1-25",
+    "level": "B1",
+    "topic": "Медиа и общение",
+    "title": "Fotos teilen, ohne andere zu übergehen",
+    "intro": "Ein schönes Gruppenfoto ist schnell aufgenommen und noch schneller weitergeschickt.",
+    "body": "Bevor jemand das Bild veröffentlicht, sollte er die abgebildeten Personen nach ihrer Zustimmung fragen. Nicht jeder möchte, dass private Momente für viele Menschen sichtbar werden. Besonders bei Kindern entscheiden oft Erwachsene, obwohl die Bilder lange erhalten bleiben können. Eine kleine Nachfrage verhindert Missverständnisse und zeigt Respekt. Auch bereits geteilte Bilder sollten auf Wunsch wieder entfernt werden.",
+    "ending": "Gemeinsame Erinnerungen bleiben auch ohne Veröffentlichung im Internet für die Beteiligten wertvoll."
+  },
+  {
+    "id": "b1-26",
+    "level": "B1",
+    "topic": "Культура и общество",
+    "title": "Über dasselbe Buch anders denken",
+    "intro": "In einem Lesekreis sprechen Menschen über ein Buch, das alle gelesen haben.",
+    "body": "Dabei geht es nicht darum, die einzig richtige Deutung zu finden. Unterschiedliche Erfahrungen führen oft dazu, dass dieselbe Figur sehr verschieden beurteilt wird. Eine offene Frage kann mehr Gespräch ermöglichen als eine fertige Bewertung. Hilfreich ist, konkrete Stellen im Buch zu nennen und anderen Zeit für ihre Gedanken zu geben. Auch Kritik am Buch darf Platz haben.",
+    "ending": "So wird das Lesen durch Perspektiven ergänzt, auf die man allein vielleicht nicht gekommen wäre."
+  },
+  {
+    "id": "b1-27",
+    "level": "B1",
+    "topic": "Культура и общество",
+    "title": "Die eigene Stadt neu kennenlernen",
+    "intro": "Auch wer lange in einer Stadt wohnt, kennt nicht jede ihrer Geschichten.",
+    "body": "Eine Führung durch das eigene Viertel kann vertraute Gebäude in einem anderen Licht zeigen. Vielleicht war eine heutige Schule früher eine Fabrik oder ein Platz einmal ein Garten. Alte Fotos helfen, solche Veränderungen sichtbar zu machen. Besonders interessant wird die Führung, wenn Bewohner eigene Erinnerungen ergänzen. Dadurch entsteht ein Bild der Stadt, das über bekannte Sehenswürdigkeiten hinausgeht.",
+    "ending": "Nach dem Rundgang fällt manchen ein Detail auf, an dem sie jahrelang vorbeigegangen sind."
+  },
+  {
+    "id": "b1-28",
+    "level": "B1",
+    "topic": "Экология и природа",
+    "title": "Lebensmittel gemeinsam retten",
+    "intro": "In manchen Nachbarschaften werden überschüssige Lebensmittel kostenlos weitergegeben.",
+    "body": "Wer zu viel eingekauft hat, kann ungeöffnete haltbare Produkte an einem vereinbarten Ort abgeben. Dabei müssen klare Regeln dafür sorgen, dass die Lebensmittel sauber und geeignet bleiben. Frische oder leicht verderbliche Waren benötigen besondere Aufmerksamkeit. Eine verantwortliche Gruppe kontrolliert den Platz regelmäßig und entfernt ungeeignete Produkte. Das Angebot ergänzt eine bewusste Einkaufsplanung, ersetzt sie aber nicht.",
+    "ending": "Am besten wird bereits beim Einkaufen vermieden, dass große Mengen unnötig übrig bleiben."
+  },
+  {
+    "id": "b1-29",
+    "level": "B1",
+    "topic": "Экология и природа",
+    "title": "Eine Wiese darf länger wachsen",
+    "intro": "Nicht jede Grünfläche in einer Stadt muss wie ein kurzer Rasen aussehen.",
+    "body": "Wenn Pflanzen länger wachsen dürfen, können unterschiedliche Blüten entstehen und Insekten Nahrung finden. Für Spaziergänger sieht eine solche Fläche manchmal zunächst ungepflegt aus. Ein Schild kann erklären, warum hier seltener gemäht wird. Gleichzeitig sollten Wege und häufig genutzte Aufenthaltsbereiche zugänglich bleiben. So lassen sich verschiedene Bedürfnisse auf derselben Fläche berücksichtigen, ohne alles auf gleiche Weise zu pflegen.",
+    "ending": "Eine sichtbar erklärte Veränderung wird von Anwohnern oft leichter verstanden."
+  },
+  {
+    "id": "b1-30",
+    "level": "B1",
+    "topic": "Экология и природа",
+    "title": "Wetter beobachten und Warnungen beachten",
+    "intro": "Eine dunkle Wolke bedeutet nicht immer, dass gleich ein schweres Gewitter kommt.",
+    "body": "Trotzdem lohnt es sich, vor längeren Ausflügen aktuelle Wetterinformationen zu prüfen. Entscheidend sind nicht nur die erwarteten Temperaturen, sondern auch Hinweise auf Wind oder starken Regen. Wer unterwegs ist, sollte Veränderungen beobachten und rechtzeitig einen sicheren Ort aufsuchen. Eine Vorhersage kann sich ändern, besonders wenn der geplante Ausflug noch mehrere Tage entfernt ist.",
+    "ending": "Flexible Pläne helfen, auf neue Informationen zu reagieren, ohne unnötige Risiken einzugehen."
+  },
+  {
+    "id": "b1-31",
+    "level": "B1",
+    "topic": "Техника и цифровая среда",
+    "title": "Ein Passwort für jeden Zugang",
+    "intro": "Viele Menschen verwenden dasselbe Passwort, weil sie sich nicht zahlreiche Varianten merken möchten.",
+    "body": "Wird dieses Passwort jedoch bekannt, können mehrere Konten gleichzeitig betroffen sein. Unterschiedliche Passwörter begrenzen dieses Risiko, sind aber schwieriger zu behalten. Ein geeigneter Passwortmanager kann helfen, sichere Zugänge zu verwalten. Wichtig ist außerdem, zusätzliche Schutzmöglichkeiten zu nutzen und unbekannte Anfragen kritisch zu prüfen. Bequemlichkeit sollte nicht der einzige Grund für eine Entscheidung sein.",
+    "ending": "Ein sorgfältiger Umgang mit Zugangsdaten gehört genauso zum Alltag wie das Abschließen einer Tür."
+  },
+  {
+    "id": "b1-32",
+    "level": "B1",
+    "topic": "Техника и цифровая среда",
+    "title": "Warum ein Gerät neue Software braucht",
+    "intro": "Eine Meldung über neue Software erscheint oft gerade dann, wenn man wenig Zeit hat.",
+    "body": "Trotzdem sollte eine Aktualisierung nicht immer wieder verschoben werden. Neben neuen Funktionen können auch Fehler behoben und bekannte Sicherheitslücken geschlossen werden. Vor größeren Änderungen ist es sinnvoll, wichtige Daten zu sichern. Danach lässt sich die Aktualisierung zu einem passenden Zeitpunkt starten. Wer unsicher ist, kann die Informationen des Herstellers lesen oder eine erfahrene Person fragen.",
+    "ending": "Regelmäßige Pflege hilft dabei, Geräte länger zuverlässig und sicher zu verwenden."
+  },
+  {
+    "id": "b1-33",
+    "level": "B1",
+    "topic": "Техника и цифровая среда",
+    "title": "Der kürzeste Weg ist nicht immer der beste",
+    "intro": "Eine Navigationshilfe kann den Weg zeigen, kennt aber nicht jedes persönliche Bedürfnis.",
+    "body": "Eine vorgeschlagene Strecke führt vielleicht über Treppen, obwohl jemand mit einem schweren Koffer unterwegs ist. Auch Baustellen oder gesperrte Wege sind nicht immer sofort eingetragen. Deshalb lohnt sich ein Blick auf die gesamte Route, bevor man losgeht. Wer die Umgebung mitbeobachtet, kann leichter erkennen, wenn eine Anweisung nicht zur tatsächlichen Situation passt. Das Gerät bleibt damit eine Hilfe.",
+    "ending": "Die eigene Aufmerksamkeit sollte es jedoch nicht vollständig ersetzen."
+  },
+  {
+    "id": "b1-34",
+    "level": "B1",
+    "topic": "Исследования",
+    "title": "Vögel zählen für ein gemeinsames Projekt",
+    "intro": "Bei manchen Forschungsprojekten können Menschen ohne besondere Ausbildung Beobachtungen beitragen.",
+    "body": "Wer Vögel im Garten zählt, bekommt dafür klare Hinweise zur Durchführung. Wichtig ist, dieselbe Beobachtungszeit einzuhalten und unsichere Bestimmungen nicht als sicher einzutragen. Viele einzelne Meldungen können zusammen ein größeres Bild ergeben. Dabei müssen Forschende berücksichtigen, wo besonders viele Menschen mitmachen und welche Orte kaum erfasst werden. Die Daten erzählen also nicht von selbst eine vollständige Geschichte.",
+    "ending": "Gemeinsame Regeln machen die Beobachtungen besser vergleichbar und damit für die Auswertung nützlicher."
+  },
+  {
+    "id": "b1-35",
+    "level": "B1",
+    "topic": "Исследования",
+    "title": "Zwei Becher, eine Frage",
+    "intro": "Eine Schulklasse untersucht, ob ein Deckel ein warmes Getränk länger warm hält.",
+    "body": "Dafür füllt sie zwei gleiche Becher mit derselben Menge Wasser. Beide sollen am Anfang die gleiche Temperatur haben. Nur einer bekommt einen Deckel. In regelmäßigen Abständen messen die Schüler die Temperatur und notieren ihre Ergebnisse. Wenn sie mehrere Bedingungen gleichzeitig ändern würden, wäre der Vergleich schwieriger. Deshalb bleibt auch der Standort der Becher gleich.",
+    "ending": "Am Ende bespricht die Klasse, welche Schlussfolgerung ihre Messungen tatsächlich erlauben."
+  },
+  {
+    "id": "b1-36",
+    "level": "B1",
+    "topic": "Исследования",
+    "title": "Eine Frage kann Antworten verändern",
+    "intro": "Bei einer Umfrage kommt es darauf an, wie eine Frage formuliert wird.",
+    "body": "Wenn eine Formulierung bereits eine Bewertung enthält, kann sie die Antwort beeinflussen. Eine neutrale Frage lässt den Befragten mehr Raum für ihre eigene Sicht. Außerdem sollten die Antwortmöglichkeiten verständlich sein und nicht wichtige Optionen ausschließen. Vor einer größeren Befragung hilft ein kurzer Test mit wenigen Personen. Dabei zeigt sich oft, welche Begriffe unterschiedlich verstanden werden.",
+    "ending": "Gute Fragen entstehen deshalb selten ohne Überarbeitung und Rückmeldung."
+  },
+  {
+    "id": "b1-37",
+    "level": "B1",
+    "topic": "Семья и общество",
+    "title": "Aufgaben im Haushalt sichtbar machen",
+    "intro": "Im Haushalt gibt es nicht nur Arbeit, die sofort zu sehen ist.",
+    "body": "Auch Termine planen, Einkäufe vorbereiten und an notwendige Dinge denken kosten Zeit. Wenn diese Aufgaben immer bei derselben Person bleiben, kann Unzufriedenheit entstehen. Eine gemeinsame Liste hilft, die Arbeit sichtbar zu machen und neu zu verteilen. Dabei sollten alle besprechen, was sie zuverlässig übernehmen können. Eine faire Lösung muss nicht bedeuten, dass jeder genau dasselbe macht.",
+    "ending": "Wichtig ist, die Vereinbarung regelmäßig an veränderte Arbeitszeiten und Bedürfnisse anzupassen."
+  },
+  {
+    "id": "b1-38",
+    "level": "B1",
+    "topic": "Семья и общество",
+    "title": "Betreuung gemeinsam organisieren",
+    "intro": "Wenn eine Schule früher schließt, müssen Familien manchmal schnell eine Lösung finden.",
+    "body": "Eltern aus einer Nachbarschaft können sich gegenseitig unterstützen, wenn die Absprachen klar sind. Dazu gehört, wann ein Kind abgeholt wird und wer erreichbar bleibt. Auch besondere Bedürfnisse sollten vorher besprochen werden. Eine kleine Gruppe kann feste Tage vereinbaren und Aufgaben wechseln. Trotzdem braucht jede Familie die Möglichkeit, eine Anfrage abzulehnen, wenn die eigene Zeit nicht reicht.",
+    "ending": "Verlässliche Hilfe entsteht leichter, wenn niemand jederzeit verfügbar sein muss."
+  },
+  {
+    "id": "b1-39",
+    "level": "B1",
+    "topic": "Семья и общество",
+    "title": "Familientraditionen dürfen sich verändern",
+    "intro": "Ein gemeinsames Fest bedeutet nicht für alle Familienmitglieder dasselbe.",
+    "body": "Manche verbinden damit vertraute Gerichte, andere freuen sich vor allem auf gemeinsame Zeit. Wenn neue Partner oder Kinder dazukommen, verändern sich oft auch die Wünsche. Statt alte Gewohnheiten ohne Gespräch vorauszusetzen, kann eine Familie gemeinsam überlegen, was ihr wichtig ist. Vielleicht bleibt ein Teil der Tradition erhalten, während ein anderer neu gestaltet wird. So können sich mehr Menschen einbezogen fühlen.",
+    "ending": "Eine Tradition lebt auch davon, dass sie Platz für neue Erfahrungen lässt."
+  },
+  {
+    "id": "b1-40",
+    "level": "B1",
+    "topic": "Язык и общение",
+    "title": "Wenn Deutsch anders klingt als im Kurs",
+    "intro": "Außerhalb des Unterrichts klingt eine Sprache manchmal ungewohnt.",
+    "body": "Menschen verwenden regionale Wörter, sprechen schneller oder lassen bestimmte Laute weg. Wer nicht sofort alles versteht, muss deshalb nicht an seinen gesamten Kenntnissen zweifeln. Oft hilft es, nachzufragen und einzelne Ausdrücke im Zusammenhang zu lernen. Mit der Zeit werden vertraute Muster leichter erkennbar. Gleichzeitig ist es völlig in Ordnung, um eine langsamere Wiederholung zu bitten.",
+    "ending": "Sprachliche Vielfalt gehört zum Alltag und lässt sich Schritt für Schritt kennenlernen."
+  },
+  {
+    "id": "b1-41",
+    "level": "B1",
+    "topic": "Язык и общение",
+    "title": "Wörter mit ihren Nachbarn lernen",
+    "intro": "Ein einzelnes Wort lässt sich oft leichter merken, wenn es mit anderen verbunden wird.",
+    "body": "Statt nur die Übersetzung aufzuschreiben, kann man einen typischen Satz ergänzen. So lernt man zugleich, welche Präposition oder welches Verb häufig dazugehört. Wer eigene Beispiele bildet, prüft außerdem, ob die Bedeutung wirklich verstanden wurde. Hilfreich sind Situationen, die im eigenen Leben vorkommen. Eine kurze Wiederholung nach einigen Tagen festigt die Verbindung zwischen Wort und Verwendung.",
+    "ending": "Beim späteren Sprechen steht dann eher eine ganze Wendung zur Verfügung."
+  },
+  {
+    "id": "b1-42",
+    "level": "B1",
+    "topic": "Язык и общение",
+    "title": "Im Beruf lieber genau nachfragen",
+    "intro": "Bei einer neuen Aufgabe ist ein unbekanntes Wort nicht das einzige mögliche Problem.",
+    "body": "Auch eine unklare Frist oder eine fehlende Information kann zu Missverständnissen führen. Wer die Aufgabe kurz mit eigenen Worten zusammenfasst, zeigt, was er verstanden hat. Die andere Person kann dann ergänzen oder korrigieren. Nachfragen bedeutet deshalb nicht automatisch, dass jemand schlecht vorbereitet ist. Oft verhindert eine kurze Klärung, dass später viel Arbeit wiederholt werden muss.",
+    "ending": "Besonders bei wichtigen Absprachen hilft es, das Ergebnis zusätzlich schriftlich festzuhalten."
+  },
+  {
+    "id": "b2-17",
+    "level": "B2",
+    "topic": "Учёба",
+    "title": "Feedback braucht einen nächsten Schritt",
+    "intro": "Kommentare zu einer schriftlichen Arbeit führen nicht automatisch zu einem besseren nächsten Text.",
+    "body": "Wenn Rückmeldungen erst nach der endgültigen Bewertung erscheinen, fehlt häufig die Gelegenheit zur unmittelbaren Überarbeitung. Lernende müssen erkennen können, auf welche konkrete Stelle sich ein Hinweis bezieht und wie eine Verbesserung aussehen könnte. Ein kurzer Austausch über ausgewählte Beispiele kann deshalb wirksamer sein als eine lange Liste allgemeiner Fehler. Entscheidend bleibt, die Rückmeldung tatsächlich in eigenes Handeln zu übersetzen.",
+    "ending": "Auch die erneute Betrachtung eines überarbeiteten Abschnitts macht den Lernfortschritt sichtbar."
+  },
+  {
+    "id": "b2-18",
+    "level": "B2",
+    "topic": "Учёба",
+    "title": "Ein fertiger Text ist noch kein Verständnis",
+    "intro": "Digitale Schreibhilfen können bei einer Hausarbeit Formulierungen vorschlagen und vorhandene Texte überarbeiten.",
+    "body": "Die erzeugten Aussagen müssen jedoch auf ihre sachliche Richtigkeit und ihre Verbindung zur Fragestellung geprüft werden. Wer einen überzeugend klingenden Absatz übernimmt, ohne dessen Inhalt nachvollziehen zu können, gewinnt dadurch noch kein eigenes Verständnis. Sinnvoller kann es sein, unterschiedliche Vorschläge zu vergleichen und die Auswahl begründen zu müssen. Damit verschiebt sich ein Teil der Arbeit vom Formulieren zum kritischen Prüfen.",
+    "ending": "Eine verständliche Erklärung der eigenen Entscheidung zeigt mehr als die sprachliche Glätte des Ergebnisses."
+  },
+  {
+    "id": "b2-19",
+    "level": "B2",
+    "topic": "Жильё и город",
+    "title": "Aus leeren Büros werden nicht sofort Wohnungen",
+    "intro": "Leer stehende Bürogebäude erscheinen auf den ersten Blick als einfache Antwort auf Wohnungsmangel.",
+    "body": "Eine Umnutzung hängt allerdings davon ab, ob Grundrisse, Belichtung und technische Ausstattung für dauerhaftes Wohnen geeignet sind. Tiefe Räume lassen sich beispielsweise nicht beliebig in kleinere Wohnungen aufteilen. Hinzu kommen Kosten für notwendige Umbauten und die Frage nach einer passenden Versorgung im Umfeld. Dennoch kann die Nutzung bestehender Gebäude wertvolle Ressourcen sparen, sofern die Bedingungen sorgfältig geprüft werden.",
+    "ending": "Eine pauschale Lösung entsteht daraus nicht, wohl aber eine Möglichkeit für bestimmte Standorte."
+  },
+  {
+    "id": "b2-20",
+    "level": "B2",
+    "topic": "Жильё и город",
+    "title": "Eine lebendige Stadt braucht auch Ruhe",
+    "intro": "Abendliche Veranstaltungen machen ein Viertel attraktiv, können aber den Alltag der dort Wohnenden belasten.",
+    "body": "Zwischen kultureller Nutzung und dem Bedürfnis nach Ruhe entstehen Konflikte, die sich nicht allein durch allgemeine Verbote lösen lassen. Entscheidend sind konkrete Zeiten, räumliche Bedingungen und erreichbare Ansprechpersonen. Werden Anwohner frühzeitig beteiligt, können Probleme bereits vor einer Veranstaltung sichtbar werden. Umgekehrt müssen auch die Interessen der Veranstalter nachvollziehbar dargestellt werden, damit eine gemeinsame Suche nach Lösungen möglich bleibt.",
+    "ending": "Gute Absprachen ersetzen nicht jede Regel, erleichtern aber den Umgang mit unterschiedlichen Erwartungen."
+  },
+  {
+    "id": "b2-21",
+    "level": "B2",
+    "topic": "Транспорт и поездки",
+    "title": "Urlaub außerhalb der Hauptsaison",
+    "intro": "Reisen außerhalb der üblichen Ferienzeiten können beliebte Orte entlasten und andere Eindrücke ermöglichen.",
+    "body": "Eine gleichmäßigere Verteilung der Besucher hängt jedoch nicht nur von günstigen Angeboten ab. Viele Menschen sind durch Schulferien oder berufliche Vorgaben an bestimmte Zeiträume gebunden. Zudem stehen außerhalb der Hauptsaison nicht überall dieselben Verbindungen und Dienstleistungen zur Verfügung. Wer touristische Nachfrage verlagern möchte, muss deshalb sowohl die Möglichkeiten der Reisenden als auch die örtliche Infrastruktur berücksichtigen.",
+    "ending": "Ein niedrigerer Zimmerpreis allein verändert feste zeitliche Bindungen nur begrenzt."
+  },
+  {
+    "id": "b2-22",
+    "level": "B2",
+    "topic": "Транспорт и поездки",
+    "title": "Barrierefreiheit entlang der ganzen Reise",
+    "intro": "Ein zugänglicher Zug genügt nicht, wenn der Weg zum Bahnsteig unüberwindbar bleibt.",
+    "body": "Für eine selbstständige Reise müssen Informationen, Übergänge und Fahrzeuge aufeinander abgestimmt sein. Ein ausgefallener Aufzug kann eine ansonsten mögliche Verbindung unbrauchbar machen. Deshalb gehören aktuelle Hinweise und erreichbare Unterstützung ebenso zum Angebot wie bauliche Maßnahmen. Werden betroffene Reisende in die Planung einbezogen, lassen sich Hindernisse erkennen, die aus einer rein technischen Perspektive leicht übersehen werden.",
+    "ending": "Zuverlässigkeit entsteht erst dann, wenn sämtliche Abschnitte einer Reisekette zusammen funktionieren."
+  },
+  {
+    "id": "b2-23",
+    "level": "B2",
+    "topic": "Питание и здоровье",
+    "title": "Was hinter einer Risikozahl steckt",
+    "intro": "Eine einzelne Prozentzahl sagt wenig darüber aus, wie groß ein gesundheitliches Risiko tatsächlich ist.",
+    "body": "Zur Einordnung muss bekannt sein, auf welche Gruppe und welchen Zeitraum sich die Angabe bezieht. Außerdem macht es einen Unterschied, ob eine Veränderung relativ oder absolut beschrieben wird. Eine Verdoppelung kann beispielsweise von einem sehr kleinen Ausgangswert ausgehen. Verständliche Informationen nennen deshalb die Bezugsgröße und verschweigen bestehende Unsicherheiten nicht. Erst im passenden Zusammenhang erhält die Zahl eine nachvollziehbare Bedeutung.",
+    "ending": "Eine persönliche Entscheidung verlangt darüber hinaus die Betrachtung der individuellen Situation."
+  },
+  {
+    "id": "b2-24",
+    "level": "B2",
+    "topic": "Питание и здоровье",
+    "title": "Wenn der Dienstplan den Schlaf bestimmt",
+    "intro": "Unregelmäßige Arbeitszeiten können die Erholung erschweren, obwohl ausreichend freie Stunden vorhanden zu sein scheinen.",
+    "body": "Die bloße Dauer einer Pause sagt noch wenig darüber aus, ob sie zum persönlichen Schlafrhythmus passt. Häufig wechselnde Dienste erschweren außerdem die Planung gemeinsamer Aktivitäten und familiärer Verpflichtungen. Eine gesundheitsförderliche Organisation muss deshalb mehr berücksichtigen als die rechnerische Verteilung von Arbeitsstunden. Verlässliche Absprachen und rechtzeitig bekannte Pläne können helfen, Belastungen besser zu verteilen und individuelle Bedürfnisse sichtbar zu machen.",
+    "ending": "Erholung ist damit auch eine Frage der Arbeitsorganisation und nicht ausschließlich persönlicher Disziplin."
+  },
+  {
+    "id": "b2-25",
+    "level": "B2",
+    "topic": "Работа",
+    "title": "Weniger Tage, dieselbe Belastung?",
+    "intro": "Eine kürzere Arbeitswoche kann je nach Gestaltung sehr unterschiedliche Folgen haben.",
+    "body": "Werden unveränderte Aufgaben lediglich auf weniger Tage verteilt, steigt möglicherweise die Belastung während der verbleibenden Arbeitszeit. Eine tatsächliche Entlastung setzt deshalb voraus, dass Abläufe überprüft und unnötige Tätigkeiten reduziert werden. Gleichzeitig müssen Erreichbarkeit und Zuständigkeiten im Team geklärt sein. Ob das Modell gelingt, lässt sich nicht allein an der Zahl freier Tage erkennen, sondern auch an der Qualität der Zusammenarbeit.",
+    "ending": "Die konkrete Organisation ist entscheidender als eine attraktive Bezeichnung des Arbeitsmodells."
+  },
+  {
+    "id": "b2-26",
+    "level": "B2",
+    "topic": "Деньги и покупки",
+    "title": "Die Kosten nach dem Kauf",
+    "intro": "Der aufgedruckte Preis eines Geräts bildet nur einen Teil seiner späteren Kosten ab.",
+    "body": "Neben dem Energieverbrauch können Ersatzteile, Zubehör und notwendige Dienstleistungen die tatsächlichen Ausgaben erheblich erhöhen. Ein zunächst günstiges Angebot verliert dadurch möglicherweise seinen Vorteil gegenüber einer teureren Alternative. Für einen sinnvollen Vergleich ist deshalb zu prüfen, wie lange ein Produkt voraussichtlich genutzt werden kann und welche laufenden Kosten entstehen. Auch die Möglichkeit einer Reparatur beeinflusst den langfristigen finanziellen Aufwand.",
+    "ending": "Eine Kaufentscheidung wird übersichtlicher, wenn Anschaffung und spätere Nutzung gemeinsam betrachtet werden."
+  },
+  {
+    "id": "b2-27",
+    "level": "B2",
+    "topic": "Спорт и досуг",
+    "title": "Sportangebote müssen erreichbar sein",
+    "intro": "Ein öffentliches Sportangebot ist nicht schon deshalb für alle zugänglich, weil die Teilnahme kostenlos ist.",
+    "body": "Auch Öffnungszeiten, Entfernung und die Gestaltung der Räume beeinflussen, wer ein Angebot tatsächlich nutzen kann. Menschen mit wechselnden Arbeitszeiten oder Betreuungsaufgaben benötigen möglicherweise andere Bedingungen als die bisher regelmäßig Teilnehmenden. Eine Befragung der vorhandenen Nutzer reicht deshalb nicht immer aus. Ebenso wichtig ist, diejenigen zu erreichen, die trotz Interesse fernbleiben, und ihre Gründe in die Planung einzubeziehen.",
+    "ending": "Erst diese Perspektive zeigt, ob ein Angebot über seine bestehende Gruppe hinaus offen ist."
+  },
+  {
+    "id": "b2-28",
+    "level": "B2",
+    "topic": "Спорт и досуг",
+    "title": "Wenn die Uhr das Training bewertet",
+    "intro": "Digitale Sportuhren machen viele Aspekte körperlicher Aktivität in Zahlen sichtbar.",
+    "body": "Die angezeigten Werte können dabei helfen, eigene Gewohnheiten zu erkennen und Veränderungen über längere Zeiträume zu beobachten. Gleichzeitig hängen sie von Messverfahren und Annahmen ab, die für Nutzer nicht immer erkennbar sind. Ein einzelner Wert ersetzt deshalb weder das persönliche Körpergefühl noch eine sorgfältige Einordnung. Problematisch wird die Orientierung an Zahlen, wenn ein Ruhetag nur noch als verfehltes Ziel erscheint.",
+    "ending": "Die Technik kann das Training begleiten, sollte aber nicht jeden Eindruck bestimmen."
+  },
+  {
+    "id": "b2-29",
+    "level": "B2",
+    "topic": "Медиа и общение",
+    "title": "Warum ähnliche Beiträge immer wieder auftauchen",
+    "intro": "Ein persönlicher Nachrichtenstrom entsteht nicht durch eine zufällige Auswahl aller verfügbaren Beiträge.",
+    "body": "Plattformen berücksichtigen häufig frühere Reaktionen, um weitere Inhalte auszuwählen, die Aufmerksamkeit erwarten lassen. Dadurch können bereits vorhandene Interessen verstärkt werden, während andere Perspektiven seltener erscheinen. Das sichtbare Angebot ist deshalb kein vollständiges Bild dessen, was gesellschaftlich wichtig oder verbreitet ist. Wer zusätzliche Quellen bewusst auswählt, kann diese Begrenzung teilweise ausgleichen und vertraute Eindrücke mit anderen Darstellungen vergleichen.",
+    "ending": "Eine vielfältige Informationsnutzung verlangt damit auch Entscheidungen außerhalb automatisch angebotener Vorschläge."
+  },
+  {
+    "id": "b2-30",
+    "level": "B2",
+    "topic": "Медиа и общение",
+    "title": "Eine gute Geschichte ersetzt keinen Beleg",
+    "intro": "Persönliche Geschichten können komplizierte Themen verständlich und emotional zugänglich machen.",
+    "body": "Ein anschaulicher Einzelfall zeigt jedoch nicht automatisch, wie häufig ein Problem insgesamt auftritt. Besonders eindrucksvolle Beispiele bleiben leicht im Gedächtnis und können dadurch die Einschätzung einer ganzen Situation prägen. Für eine begründete Bewertung braucht es zusätzlich Informationen darüber, wie typisch der geschilderte Fall ist. Geschichten und überprüfbare Daten erfüllen deshalb unterschiedliche Aufgaben, die sich sinnvoll ergänzen können.",
+    "ending": "Problematisch wird die Darstellung, wenn die Wirkung eines Beispiels als Beweis für seine Allgemeingültigkeit dient."
+  },
+  {
+    "id": "b2-31",
+    "level": "B2",
+    "topic": "Культура и общество",
+    "title": "Das Museum auf dem Bildschirm",
+    "intro": "Digitale Sammlungen machen Gegenstände zugänglich, die sonst in einem Depot verborgen bleiben.",
+    "body": "Eine fotografische Abbildung vermittelt allerdings nur einen Teil dessen, was ein Objekt ausmacht. Größe, Material und räumliche Wirkung lassen sich am Bildschirm nicht auf dieselbe Weise erfahren wie vor Ort. Dafür können zusätzliche Informationen und Vergleiche leichter miteinander verbunden werden. Digitale Angebote ersetzen einen Besuch deshalb nicht vollständig, eröffnen aber andere Zugänge und können Menschen unabhängig von ihrem Wohnort erreichen.",
+    "ending": "Ihr Wert liegt auch darin, Fragen anzuregen, die bei einer späteren Begegnung weiterverfolgt werden."
+  },
+  {
+    "id": "b2-32",
+    "level": "B2",
+    "topic": "Культура и общество",
+    "title": "Ein Festival hinterlässt mehr als Besucherzahlen",
+    "intro": "Der Erfolg einer Kulturveranstaltung wird häufig an verkauften Karten und öffentlicher Aufmerksamkeit gemessen.",
+    "body": "Diese Zahlen zeigen jedoch nur begrenzt, welche Bedeutung ein Festival für die örtliche Gemeinschaft hat. Neue Kooperationen, langfristige Begegnungen und die Beteiligung bisher wenig erreichter Gruppen lassen sich schwieriger erfassen. Zugleich können Lärm und zusätzliche Verkehrsbelastung für Anwohner entstehen. Eine umfassende Bewertung muss deshalb verschiedene Perspektiven berücksichtigen und auch danach fragen, wer von einer Veranstaltung tatsächlich profitiert.",
+    "ending": "Erst über mehrere Ausgaben hinweg werden manche Wirkungen deutlich erkennbar."
+  },
+  {
+    "id": "b2-33",
+    "level": "B2",
+    "topic": "Экология и природа",
+    "title": "Mehrweg ist eine Frage des gesamten Weges",
+    "intro": "Eine wiederverwendbare Verpackung ist nur dann sinnvoll, wenn sie tatsächlich mehrfach eingesetzt wird.",
+    "body": "Neben dem Material beeinflussen Transportwege, Reinigung und Rückgabe die ökologische Bilanz. Werden Behälter über große Entfernungen gefahren oder nur selten zurückgebracht, kann ein erwarteter Vorteil geringer ausfallen. Ein funktionierendes System braucht deshalb einfache Rückgabemöglichkeiten und eine verlässliche Organisation. Auch die Bereitschaft der Nutzer spielt eine Rolle, wird aber durch die Gestaltung des Angebots wesentlich mitbestimmt.",
+    "ending": "Der Blick auf die Verpackung allein reicht für eine fundierte Beurteilung nicht aus."
+  },
+  {
+    "id": "b2-34",
+    "level": "B2",
+    "topic": "Техника и цифровая среда",
+    "title": "Wenn automatische Hilfe Wissen ersetzt",
+    "intro": "Automatische Unterstützung kann wiederkehrende Aufgaben erleichtern und Fehler im Alltag reduzieren.",
+    "body": "Wer sich dauerhaft auf fertige Vorschläge verlässt, übt bestimmte Fähigkeiten jedoch möglicherweise seltener. Problematisch wird dies besonders dann, wenn das System ausfällt oder eine ungewöhnliche Situation falsch einordnet. Nutzer müssen deshalb genügend Verständnis behalten, um Ergebnisse prüfen und bei Bedarf selbst handeln zu können. Gute Unterstützung macht ihre Grenzen erkennbar und lässt Raum für eigene Entscheidungen.",
+    "ending": "Entlastung und selbstständiges Können müssen dabei nicht zwangsläufig im Widerspruch stehen."
+  },
+  {
+    "id": "b2-35",
+    "level": "B2",
+    "topic": "Техника и цифровая среда",
+    "title": "Ein austauschbares Teil kann entscheidend sein",
+    "intro": "Ob sich ein Gerät reparieren lässt, wird oft schon bei seiner Entwicklung mitbestimmt.",
+    "body": "Fest verklebte Bauteile erschweren den Austausch einzelner Komponenten, während gut zugängliche Verbindungen eine Reparatur erleichtern können. Auch verfügbare Ersatzteile und verständliche Anleitungen sind dafür wichtig. Ein technisch noch brauchbares Gerät wird sonst möglicherweise entsorgt, weil eine kleine Störung nicht wirtschaftlich behoben werden kann. Reparierbarkeit betrifft deshalb nicht nur Werkstätten, sondern ebenso Gestaltung, Vertrieb und die spätere Versorgung mit Teilen.",
+    "ending": "Eine längere Nutzung beginnt damit häufig lange vor dem eigentlichen Kauf."
+  },
+  {
+    "id": "b2-36",
+    "level": "B2",
+    "topic": "Исследования",
+    "title": "Auch ein unspektakuläres Ergebnis zählt",
+    "intro": "In der Forschung ziehen überraschende Ergebnisse oft mehr Aufmerksamkeit auf sich als unauffällige Befunde.",
+    "body": "Wenn vor allem erfolgreiche Versuche veröffentlicht werden, kann ein verzerrtes Bild des vorhandenen Wissens entstehen. Untersuchungen ohne den erwarteten Effekt sind jedoch ebenfalls wichtig, weil sie Grenzen einer Annahme sichtbar machen. Eine offene Darstellung verschiedener Ergebnisse erleichtert es, die Aussagekraft einer Forschungsrichtung einzuschätzen. Entscheidend ist deshalb nicht nur die Qualität einzelner Studien, sondern auch, welche Untersuchungen überhaupt zugänglich werden.",
+    "ending": "Fehlende Veröffentlichungen lassen sich aus den sichtbaren Ergebnissen allein nur schwer erkennen."
+  },
+  {
+    "id": "b2-37",
+    "level": "B2",
+    "topic": "Исследования",
+    "title": "Veränderungen über Jahre beobachten",
+    "intro": "Manche Entwicklungen werden erst verständlich, wenn dieselben Menschen über einen längeren Zeitraum beobachtet werden.",
+    "body": "Solche Untersuchungen können zeigen, wie sich Lebensbedingungen und Verhalten gemeinsam verändern. Gleichzeitig wird die Auswertung schwieriger, wenn Teilnehmende im Laufe der Zeit ausscheiden. Die verbleibende Gruppe entspricht dann möglicherweise nicht mehr der ursprünglichen Zusammensetzung. Forschende müssen deshalb prüfen, welche Auswirkungen diese Veränderungen auf ihre Schlussfolgerungen haben. Ein langer Beobachtungszeitraum allein garantiert noch keine verlässliche Erklärung für die gefundenen Zusammenhänge.",
+    "ending": "Sorgfältige Dokumentation ist ebenso wichtig wie die dauerhafte Fortführung der Untersuchung."
+  },
+  {
+    "id": "b2-38",
+    "level": "B2",
+    "topic": "Семья и общество",
+    "title": "Familienfreundlichkeit zeigt sich im Alltag",
+    "intro": "Ein familienfreundlicher Arbeitsplatz entsteht nicht allein durch eine entsprechende Beschreibung in einer Stellenanzeige.",
+    "body": "Entscheidend ist, ob Beschäftigte vereinbarte Möglichkeiten tatsächlich nutzen können, ohne berufliche Nachteile befürchten zu müssen. Flexible Zeiten helfen wenig, wenn wichtige Besprechungen regelmäßig außerhalb der erreichbaren Zeiträume stattfinden. Ebenso beeinflusst die Haltung innerhalb eines Teams, ob private Verpflichtungen offen angesprochen werden. Verlässliche Regelungen müssen deshalb durch alltägliche Praxis getragen werden und dürfen nicht nur vom Entgegenkommen einzelner Personen abhängen.",
+    "ending": "Erst dann wird aus einem Versprechen eine für Beschäftigte planbare Unterstützung."
+  },
+  {
+    "id": "b2-39",
+    "level": "B2",
+    "topic": "Семья и общество",
+    "title": "Viele Kontakte bedeuten nicht automatisch Nähe",
+    "intro": "Die Zahl persönlicher Kontakte sagt nur begrenzt etwas über das Gefühl sozialer Verbundenheit aus.",
+    "body": "Menschen können häufig anderen begegnen und sich dennoch allein fühlen, wenn Gespräche oberflächlich bleiben. Umgekehrt reichen manchmal wenige verlässliche Beziehungen aus, um Unterstützung und Zugehörigkeit zu erleben. Angebote gegen Einsamkeit müssen deshalb mehr ermöglichen als die bloße Anwesenheit vieler Personen. Wiederholte Begegnungen, gemeinsame Tätigkeiten und die Möglichkeit, sich ohne Druck einzubringen, können den Aufbau tragfähiger Beziehungen erleichtern.",
+    "ending": "Welche Form passend ist, hängt auch von persönlichen Wünschen und bisherigen Erfahrungen ab."
+  },
+  {
+    "id": "b2-40",
+    "level": "B2",
+    "topic": "Язык и общение",
+    "title": "Neue Wörter, vertraute Regeln",
+    "intro": "Wenn eine Sprache Wörter aus anderen Sprachen übernimmt, verändert sich nicht automatisch ihre gesamte Struktur.",
+    "body": "Neue Ausdrücke werden häufig an vorhandene Regeln angepasst und in bestehende Muster eingebaut. Dabei können sich Aussprache, Schreibweise und Bedeutung gegenüber der ursprünglichen Verwendung verändern. Manche Wörter verschwinden wieder, andere werden so selbstverständlich, dass ihre Herkunft kaum noch auffällt. Entscheidend für ihre Verbreitung ist nicht allein modischer Einfluss, sondern auch, ob sie eine nützliche Unterscheidung oder neue Erfahrung ausdrücken.",
+    "ending": "Sprachlicher Wandel lässt sich deshalb besser beobachten als pauschal als Verfall bewerten."
+  },
+  {
+    "id": "b2-41",
+    "level": "B2",
+    "topic": "Язык и общение",
+    "title": "Ein verständlicher Brief spart Rückfragen",
+    "intro": "Behördliche Schreiben enthalten oft wichtige Informationen, die unter komplizierten Formulierungen schwer erkennbar werden.",
+    "body": "Lange Sätze und unklare Verweise erschweren es, die erwartete Handlung und geltende Fristen zu verstehen. Eine übersichtliche Darstellung nennt zunächst den Anlass und erklärt anschließend die notwendigen Schritte. Fachbegriffe lassen sich nicht immer vermeiden, sollten aber dort erläutert werden, wo sie für das Verständnis entscheidend sind. Verständlichkeit bedeutet dabei nicht, sachliche Genauigkeit durch vage Aussagen zu ersetzen.",
+    "ending": "Ein klarer Text hilft sowohl den Empfängern als auch den Beschäftigten, die Rückfragen beantworten."
+  },
+  {
+    "id": "b2-42",
+    "level": "B2",
+    "topic": "Язык и общение",
+    "title": "Mehrsprachig zusammenarbeiten",
+    "intro": "In einem mehrsprachigen Team verfügen nicht alle über dieselbe Sicherheit in der gemeinsamen Arbeitssprache.",
+    "body": "Schnelle Gespräche mit vielen unausgesprochenen Annahmen können dazu führen, dass wichtige Beiträge ungehört bleiben. Schriftliche Zusammenfassungen und klare Begriffe erleichtern dagegen die gemeinsame Verständigung. Auch eine kurze Pause vor Entscheidungen kann helfen, Fragen zu formulieren und Missverständnisse sichtbar zu machen. Entscheidend ist, sprachliche Sicherheit nicht mit fachlicher Kompetenz gleichzusetzen und unterschiedliche Ausdrucksweisen als Teil der Zusammenarbeit zu berücksichtigen.",
+    "ending": "Eine gemeinsame Sprache schafft erst dann Verbindung, wenn alle ausreichend Gelegenheit zur Beteiligung erhalten."
+  },
+  {
+    "id": "c1-17",
+    "level": "C1",
+    "topic": "Учёба",
+    "title": "Was ein Abschluss sichtbar macht",
+    "intro": "Bildungsabschlüsse dienen häufig als leicht verfügbare Hinweise auf Fähigkeiten, die selbst nur aufwendig zu beurteilen wären.",
+    "body": "Die einem Zeugnis zugeschriebene Aussagekraft beruht jedoch darauf, dass vergleichbare Anforderungen und nachvollziehbare Bewertungsverfahren vorausgesetzt werden können. Fehlen diese Voraussetzungen, wird formale Gleichwertigkeit leicht mit tatsächlicher Vergleichbarkeit verwechselt. Zugleich bleiben Kenntnisse unberücksichtigt, die außerhalb anerkannter Bildungswege erworben wurden. Eine differenzierte Beurteilung müsste daher sowohl die Grenzen vorhandener Nachweise als auch die Schwierigkeiten alternativer Prüfverfahren berücksichtigen, ohne Qualifikationen pauschal abzuwerten.",
+    "ending": "Der Nachweis einer Leistung und die Leistung selbst sind miteinander verbunden, aber nicht identisch."
+  },
+  {
+    "id": "c1-18",
+    "level": "C1",
+    "topic": "Учёба",
+    "title": "Gleiche Prüfungsaufgaben, ungleiche Hürden",
+    "intro": "Einheitliche Prüfungsaufgaben können Vergleichbarkeit fördern, ohne damit bereits jede Form von Fairness zu gewährleisten.",
+    "body": "Die für eine Aufgabe erforderlichen Voraussetzungen gehen mitunter über die eigentlich zu prüfende Fähigkeit hinaus. Komplexe Formulierungen können beispielsweise fachliche Leistungen verdecken, sofern sprachliches Verständnis lediglich als Zugang zum Inhalt benötigt wird. Eine angemessene Prüfungsgestaltung muss deshalb unterscheiden, welche Anforderungen zum beabsichtigten Gegenstand gehören und welche vermeidbare Hindernisse darstellen. Vergleichbare Ergebnisse entstehen nicht zwangsläufig dadurch, dass sämtliche Teilnehmenden unter äußerlich identischen Bedingungen arbeiten.",
+    "ending": "Entscheidend ist die begründete Verbindung zwischen Aufgabe, geprüfter Fähigkeit und Interpretation des Ergebnisses."
+  },
+  {
+    "id": "c1-19",
+    "level": "C1",
+    "topic": "Жильё и город",
+    "title": "Wer bei der Stadtplanung tatsächlich mitredet",
+    "intro": "Öffentliche Beteiligungsverfahren sollen unterschiedliche Interessen sichtbar machen und Entscheidungen nachvollziehbarer gestalten.",
+    "body": "Die bloße Möglichkeit zur Teilnahme gewährleistet allerdings noch keine ausgewogene Vertretung der betroffenen Bevölkerung. Wer über Zeit, sprachliche Sicherheit und vertraute Kontakte verfügt, kann seine Anliegen häufig wirkungsvoller einbringen. Bleiben solche Unterschiede unberücksichtigt, erscheinen die geäußerten Positionen leicht als vollständiges Abbild örtlicher Bedürfnisse. Eine ernsthafte Beteiligung muss deshalb auch diejenigen erreichen, deren Perspektiven in etablierten Verfahren regelmäßig unterrepräsentiert bleiben.",
+    "ending": "Die Zahl abgegebener Stellungnahmen allein sagt wenig über die Vielfalt tatsächlich berücksichtigter Erfahrungen aus."
+  },
+  {
+    "id": "c1-20",
+    "level": "C1",
+    "topic": "Жильё и город",
+    "title": "Verdichtung zwischen Flächenschutz und Lebensqualität",
+    "intro": "Kompaktere Siedlungsformen können den Flächenverbrauch begrenzen und zugleich neue Konflikte innerhalb bestehender Quartiere hervorrufen.",
+    "body": "Die mit zusätzlicher Bebauung einhergehende Nutzung vorhandener Infrastruktur ist gegen mögliche Einbußen an Freiraum und klimatischer Entlastung abzuwägen. Dabei hängt die Bewertung wesentlich davon ab, welche Qualitäten am jeweiligen Standort bereits fehlen. Eine ausschließlich auf bauliche Dichte bezogene Betrachtung greift deshalb zu kurz. Erst die Verbindung von Erreichbarkeit, öffentlichem Raum und sozialer Versorgung erlaubt eine differenzierte Einschätzung der tatsächlichen Auswirkungen.",
+    "ending": "Mehr Wohnungen auf derselben Fläche bedeuten für sich genommen weder automatisch Fortschritt noch zwangsläufig Verlust."
+  },
+  {
+    "id": "c1-21",
+    "level": "C1",
+    "topic": "Транспорт и поездки",
+    "title": "Kompensation und die Frage nach vermiedenen Emissionen",
+    "intro": "Die rechnerische Kompensation einer Reise beruht auf Annahmen darüber, welche Emissionen andernorts tatsächlich vermieden werden.",
+    "body": "Entscheidend ist dabei nicht allein die ausgewiesene Menge, sondern auch, ob eine finanzierte Maßnahme ohne zusätzliche Unterstützung überhaupt unterblieben wäre. Ebenso stellt sich die Frage, wie dauerhaft ein behaupteter Nutzen bestehen bleibt. Werden solche Unsicherheiten ausgeblendet, vermittelt eine einfache Bilanz leicht mehr Gewissheit, als sachlich gerechtfertigt ist. Eine nachvollziehbare Bewertung muss daher die zugrunde gelegten Annahmen und ihre Grenzen offenlegen.",
+    "ending": "Rechnerischer Ausgleich und unmittelbare Vermeidung sind deshalb nicht ohne Weiteres als gleichwertig anzusehen."
+  },
+  {
+    "id": "c1-22",
+    "level": "C1",
+    "topic": "Транспорт и поездки",
+    "title": "Mobilität als ungleich verteilte Möglichkeit",
+    "intro": "Reisefreiheit wird häufig als persönliche Entscheidung behandelt, obwohl ihre Voraussetzungen gesellschaftlich sehr unterschiedlich verteilt sind.",
+    "body": "Die Möglichkeit, einen Ort vorübergehend oder dauerhaft zu verlassen, hängt nicht lediglich von individuellen Wünschen ab. Finanzielle Mittel, familiäre Bindungen und rechtliche Zugangsbedingungen bestimmen wesentlich, welche Optionen überhaupt verfügbar werden. Wer Bewegung ausschließlich als Ausdruck persönlicher Offenheit deutet, übersieht daher strukturelle Einschränkungen. Eine differenzierte Betrachtung muss zwischen freiwilligem Bleiben, erzwungener Ortsgebundenheit und einer Mobilität unterscheiden, die selbst unter erheblichem Druck zustande kommt.",
+    "ending": "Der bloße Ortswechsel sagt folglich wenig über die tatsächlich vorhandene Entscheidungsfreiheit aus."
+  },
+  {
+    "id": "c1-23",
+    "level": "C1",
+    "topic": "Питание и здоровье",
+    "title": "Prävention jenseits individueller Vorsätze",
+    "intro": "Gesundheitsbezogene Empfehlungen setzen häufig voraus, dass Menschen ihren Alltag weitgehend selbst gestalten können.",
+    "body": "Die tatsächlichen Handlungsspielräume werden jedoch durch Arbeitsbedingungen, Wohnumfeld und den Zugang zu geeigneten Angeboten mitbestimmt. Wird gesundheitliches Verhalten ausschließlich als persönliche Entscheidung bewertet, geraten solche Voraussetzungen leicht aus dem Blick. Eine wirksame Prävention muss deshalb neben verständlichen Informationen auch Bedingungen berücksichtigen, unter denen diese praktisch umgesetzt werden können. Andernfalls besteht die Gefahr, Verantwortung gerade denjenigen zuzuschreiben, deren Möglichkeiten besonders begrenzt sind.",
+    "ending": "Individuelle Unterstützung und Veränderungen des Umfelds können sich ergänzen, statt als Gegensätze behandelt zu werden."
+  },
+  {
+    "id": "c1-24",
+    "level": "C1",
+    "topic": "Питание и здоровье",
+    "title": "Frühe Erkennung ist nicht automatisch ein Vorteil",
+    "intro": "Ein medizinischer Befund kann früher vorliegen, ohne dass dadurch zwangsläufig ein gesundheitlicher Nutzen entsteht.",
+    "body": "Für die Bewertung einer Untersuchung ist entscheidend, ob sich aus früherer Erkennung tatsächlich wirksame Handlungsmöglichkeiten ergeben. Zugleich müssen mögliche Fehlalarme und unnötige Folgeuntersuchungen in die Betrachtung einbezogen werden. Eine isolierte Angabe darüber, wie viele Veränderungen entdeckt werden, reicht deshalb nicht aus. Erst ein nachvollziehbarer Vergleich von Nutzen und Belastungen erlaubt eine begründete Einordnung, die auch verbleibende Unsicherheiten ausdrücklich benennt.",
+    "ending": "Für einzelne Menschen bleibt darüber hinaus maßgeblich, wie diese Abwägung zu ihrer persönlichen Situation passt."
+  },
+  {
+    "id": "c1-25",
+    "level": "C1",
+    "topic": "Питание и здоровье",
+    "title": "Essgewohnheiten entstehen nicht im luftleeren Raum",
+    "intro": "Die Auswahl von Lebensmitteln wird durch mehr geprägt als durch Wissen über ihre Zusammensetzung.",
+    "body": "Verfügbarkeit, zeitliche Anforderungen und die alltägliche Umgebung beeinflussen, welche Entscheidungen ohne großen Aufwand überhaupt möglich sind. Wird Ernährung lediglich als Ergebnis bewusster Abwägungen dargestellt, bleiben diese Bedingungen häufig unsichtbar. Eine veränderte Gestaltung von Angeboten kann deshalb andere Wirkungen entfalten als die wiederholte Vermittlung derselben Informationen. Ob daraus nachhaltige Veränderungen entstehen, hängt allerdings auch davon ab, wie gut neue Möglichkeiten in bestehende Routinen eingebunden werden.",
+    "ending": "Zwischen persönlicher Vorliebe und äußerer Gestaltung besteht eine Wechselwirkung, die einfache Schuldzuweisungen kaum erfassen."
+  },
+  {
+    "id": "c1-26",
+    "level": "C1",
+    "topic": "Работа",
+    "title": "Messbare Aktivität und tatsächlich geleistete Arbeit",
+    "intro": "Digitale Arbeitsumgebungen erzeugen zahlreiche Spuren, aus denen sich scheinbar präzise Aussagen über Leistung ableiten lassen.",
+    "body": "Die erfasste Häufigkeit einzelner Aktivitäten bildet jedoch nicht zwangsläufig deren Beitrag zum gemeinsamen Ergebnis ab. Werden leicht messbare Vorgänge bevorzugt belohnt, kann sich Verhalten an diesen Kennzahlen orientieren, obwohl andere Tätigkeiten fachlich bedeutsamer wären. Eine verantwortliche Bewertung muss daher zwischen verfügbarer Information und sinnvoller Aussage unterscheiden. Andernfalls droht eine Steuerung, die gerade jene Arbeit verdrängt, deren Qualität sich einer einfachen Zählung entzieht.",
+    "ending": "Technische Genauigkeit der Erfassung ist kein Ersatz für die inhaltliche Angemessenheit des gewählten Maßstabs."
+  },
+  {
+    "id": "c1-27",
+    "level": "C1",
+    "topic": "Деньги и покупки",
+    "title": "Mehr Einkommen und dennoch weniger Spielraum",
+    "intro": "Eine gestiegene Geldsumme bedeutet nicht zwangsläufig, dass mehr Güter und Dienstleistungen verfügbar werden.",
+    "body": "Für die tatsächliche Kaufkraft ist maßgeblich, wie sich das Einkommen im Verhältnis zu den benötigten Ausgaben entwickelt. Dabei kann eine durchschnittliche Preisentwicklung individuelle Belastungen nur eingeschränkt abbilden, weil Haushalte ihr Geld unterschiedlich verwenden. Wer einen besonders großen Anteil für unvermeidbare Kosten aufbringen muss, verfügt über geringere Anpassungsmöglichkeiten. Eine differenzierte Betrachtung unterscheidet deshalb zwischen nominalen Veränderungen und den daraus entstehenden realen Handlungsspielräumen.",
+    "ending": "Eine einzelne Durchschnittszahl beschreibt diese Unterschiede nur unvollständig, selbst wenn sie korrekt berechnet wurde."
+  },
+  {
+    "id": "c1-28",
+    "level": "C1",
+    "topic": "Деньги и покупки",
+    "title": "Bezahlen ohne spürbare Unterbrechung",
+    "intro": "Neue Bezahlverfahren können den Aufwand eines Einkaufs so verringern, dass die Zahlung selbst kaum Aufmerksamkeit erhält.",
+    "body": "Die mit vereinfachten Abläufen verbundene Bequemlichkeit verändert zugleich den Moment, in dem Kosten bewusst wahrgenommen werden. Bleibt die unmittelbare Rückmeldung gering, kann der Überblick über einzelne Ausgaben schwerer fallen. Daraus folgt jedoch nicht, dass bestimmte Verfahren unabhängig vom Nutzungskontext zwangsläufig zu höheren Ausgaben führen. Entscheidend ist vielmehr, welche Informationen verfügbar sind und wie sie in persönliche Gewohnheiten der Kontrolle eingebunden werden.",
+    "ending": "Technische Vereinfachung und finanzielle Übersicht müssen nicht gegeneinander stehen, bedürfen aber einer durchdachten Verbindung."
+  },
+  {
+    "id": "c1-29",
+    "level": "C1",
+    "topic": "Спорт и досуг",
+    "title": "Wenn Fortschritt nur noch in Zahlen erscheint",
+    "intro": "Sportliche Entwicklung umfasst mehr als die stetige Steigerung unmittelbar messbarer Ergebnisse.",
+    "body": "Eine ausschließlich an Vergleichswerten orientierte Bewertung kann individuelle Voraussetzungen und notwendige Erholungsphasen ausblenden. Werden Veränderungen des eigenen Befindens lediglich als Störung eines vorgegebenen Plans behandelt, verliert die Rückmeldung des Körpers an Gewicht. Eine angemessene Trainingsgestaltung müsste dagegen zwischen kurzfristiger Leistung, langfristiger Belastbarkeit und persönlichem Wohlbefinden unterscheiden. Damit bleibt messbarer Fortschritt bedeutsam, wird jedoch in einen umfassenderen Zusammenhang eingeordnet, der auch begründete Unterbrechungen zulässt.",
+    "ending": "Die Fähigkeit, Belastungen anzupassen, kann selbst Ausdruck von Erfahrung und Entwicklung sein."
+  },
+  {
+    "id": "c1-30",
+    "level": "C1",
+    "topic": "Спорт и досуг",
+    "title": "Freizeitflächen als umkämpfter öffentlicher Raum",
+    "intro": "Öffentliche Flächen für Bewegung werden von Gruppen genutzt, deren Vorstellungen von angemessenem Verhalten erheblich auseinandergehen können.",
+    "body": "Die Ausweisung einer Anlage legt noch nicht abschließend fest, welche Formen der Nutzung im Alltag tatsächlich möglich werden. Unterschiedliche Tageszeiten, wahrgenommene Sicherheit und informelle Gewohnheiten beeinflussen, wer sich einen Ort aneignet oder ihm fernbleibt. Eine lediglich bauliche Bereitstellung kann deshalb bestehende Ausschlüsse unbeabsichtigt fortschreiben. Zugänglichkeit verlangt auch eine Auseinandersetzung mit sozialen Regeln, die selten ausdrücklich formuliert sind, aber das Verhalten wesentlich prägen.",
+    "ending": "Die Frage nach offenem Raum ist damit zugleich eine Frage nach gesellschaftlicher Teilhabe."
+  },
+  {
+    "id": "c1-31",
+    "level": "C1",
+    "topic": "Спорт и досуг",
+    "title": "Der Verein zwischen Engagement und Dienstleistung",
+    "intro": "Sportvereine verbinden gemeinsame Interessen häufig mit Leistungen, die außerhalb des Vereins kostenpflichtig angeboten werden.",
+    "body": "Steigen die Erwartungen an Verlässlichkeit und fachliche Betreuung, geraten freiwillig Engagierte mitunter unter erheblichen Druck. Die als selbstverständlich wahrgenommene Verfügbarkeit beruht jedoch auf begrenzten zeitlichen Ressourcen und persönlicher Bereitschaft. Eine nachhaltige Organisation müsste daher offenlegen, welche Aufgaben ehrenamtlich tragbar bleiben und wo bezahlte Unterstützung erforderlich wird. Andernfalls droht eine schleichende Überforderung, die gerade jene Beziehungen beschädigt, auf denen gemeinschaftliche Beteiligung beruht.",
+    "ending": "Ein tragfähiges Verhältnis zwischen Leistung und Mitverantwortung muss deshalb immer wieder ausgehandelt werden."
+  },
+  {
+    "id": "c1-32",
+    "level": "C1",
+    "topic": "Медиа и общение",
+    "title": "Vertrautheit ist kein Nachweis für Wahrheit",
+    "intro": "Eine häufig wiederholte Aussage kann vertraut wirken, ohne dadurch sachlich besser begründet zu sein.",
+    "body": "Die leichte Wiedererkennbarkeit einer Behauptung wird mitunter mit ihrer Verlässlichkeit verwechselt, insbesondere wenn die ursprüngliche Quelle nicht mehr präsent ist. Wiederholungen in unterschiedlichen Kanälen erscheinen dann wie unabhängige Bestätigungen, obwohl sie auf denselben Ausgangspunkt zurückgehen können. Eine sorgfältige Prüfung muss deshalb die Herkunft einzelner Angaben nachvollziehen und zwischen mehrfacher Verbreitung und tatsächlich voneinander unabhängigen Belegen unterscheiden. Bloße Bekanntheit liefert diese Unterscheidung nicht.",
+    "ending": "Gerade eingängige Formulierungen verdienen daher dieselbe Aufmerksamkeit wie zunächst fremd wirkende Behauptungen."
+  },
+  {
+    "id": "c1-33",
+    "level": "C1",
+    "topic": "Медиа и общение",
+    "title": "Wenn Verweildauer zum Maßstab wird",
+    "intro": "Die messbare Aufmerksamkeit eines Publikums lässt sich leichter erfassen als der langfristige Wert einer Information.",
+    "body": "Werden Inhalte vornehmlich danach ausgewählt, wie lange sie betrachtet werden, können unmittelbare Reaktionen gegenüber nachhaltigem Verständnis bevorzugt werden. Eine zugespitzte Darstellung bindet möglicherweise Aufmerksamkeit, ohne den behandelten Sachverhalt angemessen zu erschließen. Daraus ergibt sich ein Spannungsverhältnis zwischen wirtschaftlichen Anreizen und inhaltlicher Qualität. Eine verantwortliche Gestaltung müsste deshalb Kriterien berücksichtigen, die über kurzfristige Nutzung hinausreichen und auch die Folgen wiederholter Darstellungen einbeziehen.",
+    "ending": "Was leicht gezählt werden kann, ist nicht zwangsläufig das, worauf es gesellschaftlich ankommt."
+  },
+  {
+    "id": "c1-34",
+    "level": "C1",
+    "topic": "Культура и общество",
+    "title": "Übersetzen verändert den Zugang zu Literatur",
+    "intro": "Eine literarische Übersetzung vermittelt nicht nur Inhalte, sondern entscheidet mit darüber, wie ein Werk wahrgenommen wird.",
+    "body": "Die Wahl bestimmter Ausdrücke beeinflusst, welche sprachlichen Eigenheiten erhalten bleiben und welche zugunsten leichterer Verständlichkeit zurücktreten. Vollständige Gleichwertigkeit lässt sich dabei kaum herstellen, weil Bedeutungen an kulturelle Erfahrungen und sprachliche Gewohnheiten gebunden sind. Eine überzeugende Übertragung muss deshalb unterschiedliche Ansprüche gegeneinander abwägen, statt lediglich einzelne Wörter zu ersetzen. Gerade begründete Abweichungen können dazu beitragen, die Wirkung eines Textes in einem anderen Zusammenhang erfahrbar zu machen.",
+    "ending": "Die Übersetzung ist damit auch eine interpretierende Arbeit, deren Entscheidungen sichtbar besprochen werden können."
+  },
+  {
+    "id": "c1-35",
+    "level": "C1",
+    "topic": "Культура и общество",
+    "title": "Die Herkunft eines Ausstellungsstücks gehört zur Geschichte",
+    "intro": "Ein Gegenstand im Museum besitzt nicht nur eine künstlerische oder historische Bedeutung, sondern auch eine Erwerbsgeschichte.",
+    "body": "Die Umstände seiner Übernahme können darüber entscheiden, welche Ansprüche und Verantwortlichkeiten heute mit ihm verbunden werden. Fehlen verlässliche Unterlagen, lässt sich eine unproblematische Herkunft nicht einfach voraussetzen. Eine transparente Auseinandersetzung muss deshalb zwischen gesicherten Erkenntnissen, offenen Fragen und begründeten Vermutungen unterscheiden. Dabei verändert die Einbeziehung bisher wenig gehörter Perspektiven auch die Erzählung, innerhalb derer ein Objekt öffentlich gezeigt und bewertet wird.",
+    "ending": "Herkunftsforschung betrifft somit nicht allein Besitzverhältnisse, sondern ebenso die Glaubwürdigkeit kultureller Vermittlung."
+  },
+  {
+    "id": "c1-36",
+    "level": "C1",
+    "topic": "Экология и природа",
+    "title": "Ein Umweltproblem lässt sich nicht auf eine Zahl reduzieren",
+    "intro": "Einzelne Umweltindikatoren erleichtern Vergleiche, können aber zugleich andere relevante Folgen aus dem Blick drängen.",
+    "body": "Eine Maßnahme, die einen bestimmten Verbrauch senkt, kann an anderer Stelle zusätzliche Belastungen hervorrufen. Wird ihre Bewertung auf den günstigsten Kennwert beschränkt, erscheint eine bloße Verlagerung möglicherweise als umfassende Verbesserung. Eine belastbare Einordnung muss deshalb offenlegen, welche Wirkungen berücksichtigt wurden und welche außerhalb der gewählten Betrachtungsgrenze liegen. Erst dann lässt sich beurteilen, ob verschiedene Ziele miteinander vereinbar sind oder bewusste Abwägungen erfordern.",
+    "ending": "Transparenz über diese Grenzen ist aussagekräftiger als eine scheinbar eindeutige Rangfolge ohne erkennbare Voraussetzungen."
+  },
+  {
+    "id": "c1-37",
+    "level": "C1",
+    "topic": "Техника и цифровая среда",
+    "title": "Eine Erklärung muss mehr leisten als Plausibilität",
+    "intro": "Die nachträgliche Erklärung einer automatisierten Entscheidung kann verständlich wirken, ohne deren tatsächliches Zustandekommen vollständig abzubilden.",
+    "body": "Entscheidend ist, ob die genannten Gründe verlässlich mit dem Verfahren verbunden sind oder lediglich eine überzeugende Beschreibung ermöglichen. Für betroffene Personen kommt hinzu, ob sich aus der Erklärung nachvollziehbare Möglichkeiten zur Überprüfung oder Anfechtung ergeben. Eine bloß anschauliche Darstellung genügt daher nicht zwangsläufig den Anforderungen praktischer Verantwortlichkeit. Transparenz muss danach beurteilt werden, welche Fragen tatsächlich beantwortet und welche Handlungsmöglichkeiten eröffnet werden.",
+    "ending": "Verständlichkeit, technische Genauigkeit und wirksame Kontrolle sind miteinander verbunden, aber nicht ohne Weiteres austauschbar."
+  },
+  {
+    "id": "c1-38",
+    "level": "C1",
+    "topic": "Исследования",
+    "title": "Was eine Befragung über Zufriedenheit aussagt",
+    "intro": "Abstrakte Begriffe wie Zufriedenheit werden in Untersuchungen durch konkrete Fragen und Antwortskalen messbar gemacht.",
+    "body": "Die dabei gewählten Formulierungen bestimmen mit, welche Erfahrungen überhaupt als relevante Ausprägungen des untersuchten Merkmals erscheinen. Antworten können zudem von Vergleichsmaßstäben abhängen, die zwischen Personen und Situationen erheblich variieren. Eine sorgfältige Interpretation muss deshalb zwischen dem theoretischen Begriff und seiner begrenzten Erfassung unterscheiden. Messwerte gewinnen ihre Bedeutung erst innerhalb eines begründeten Zusammenhangs und dürfen nicht ohne Prüfung als unmittelbares Abbild innerer Zustände behandelt werden.",
+    "ending": "Eine präzise Zahl kann eine hilfreiche Beobachtung sein, ersetzt aber nicht die Klärung dessen, was gemessen wurde."
+  },
+  {
+    "id": "c1-39",
+    "level": "C1",
+    "topic": "Семья и общество",
+    "title": "Bevölkerungsprognosen beschreiben keine feststehende Zukunft",
+    "intro": "Demografische Vorausberechnungen zeigen, wie sich eine Bevölkerung unter bestimmten Annahmen entwickeln könnte.",
+    "body": "Die ausgewiesenen Veränderungen hängen unter anderem davon ab, welche Entwicklungen bei Geburten, Lebenserwartung und Wanderungen zugrunde gelegt werden. Werden diese Voraussetzungen nicht mitbetrachtet, erscheinen bedingte Ergebnisse leicht als unvermeidbare Zukunft. Für politische Planung sind unterschiedliche Szenarien deshalb häufig hilfreicher als die Fixierung auf eine einzelne Zahl. Sie machen sichtbar, welche Entscheidungen unter verschiedenen Bedingungen tragfähig bleiben und wo zusätzliche Anpassungsmöglichkeiten erforderlich sind.",
+    "ending": "Der Nutzen einer Prognose liegt damit auch darin, Unsicherheit ausdrücklich zu strukturieren."
+  },
+  {
+    "id": "c1-40",
+    "level": "C1",
+    "topic": "Семья и общество",
+    "title": "Starke Gemeinschaften können auch Grenzen ziehen",
+    "intro": "Enge soziale Beziehungen bieten Unterstützung, erleichtern Zusammenarbeit und schaffen ein Gefühl gemeinsamer Zugehörigkeit.",
+    "body": "Dieselben Bindungen können allerdings den Zugang für Außenstehende erschweren, sofern Vertrauen überwiegend an vertraute Zugehörigkeiten geknüpft bleibt. Was innerhalb einer Gruppe als selbstverständliche Hilfe erscheint, kann außerhalb als undurchsichtige Bevorzugung wahrgenommen werden. Eine differenzierte Betrachtung sozialer Netzwerke muss deshalb sowohl ihre unterstützende Wirkung als auch mögliche Ausschlüsse berücksichtigen. Entscheidend ist, ob bestehende Verbindungen durchlässig bleiben und neue Begegnungen ermöglichen oder sich zunehmend gegenüber anderen abschließen.",
+    "ending": "Gemeinschaftlicher Zusammenhalt und gesellschaftliche Offenheit sind nicht automatisch dasselbe, können aber bewusst miteinander verbunden werden."
+  },
+  {
+    "id": "c1-41",
+    "level": "C1",
+    "topic": "Язык и общение",
+    "title": "Bezeichnungen machen Unterschiede sichtbar und unsichtbar",
+    "intro": "Sprachliche Kategorien helfen dabei, komplexe Wirklichkeit zu ordnen, ohne sie jemals vollständig abzubilden.",
+    "body": "Die Zusammenfassung unterschiedlicher Erfahrungen unter einer gemeinsamen Bezeichnung hebt bestimmte Ähnlichkeiten hervor und lässt andere Unterschiede in den Hintergrund treten. Solche Einteilungen können Verständigung erleichtern, zugleich aber Erwartungen verfestigen, die einzelnen Personen nicht gerecht werden. Eine aufmerksame Sprachverwendung muss deshalb prüfen, welche Unterscheidungen für den jeweiligen Zusammenhang tatsächlich erforderlich sind. Begriffe bleiben nützlich, solange ihre begrenzte Reichweite nicht mit einer unveränderlichen Eigenschaft der bezeichneten Menschen verwechselt wird.",
+    "ending": "Eine genauere Benennung kann dann neue Sichtweisen ermöglichen, statt lediglich bekannte Schubladen zu vermehren."
+  },
+  {
+    "id": "c1-42",
+    "level": "C1",
+    "topic": "Язык и общение",
+    "title": "Wenn eine höfliche Andeutung zur unklaren Aufgabe wird",
+    "intro": "Indirekte Formulierungen können im Gespräch Rücksicht ausdrücken, erschweren aber mitunter die eindeutige Zuordnung von Erwartungen.",
+    "body": "Was als unverbindliche Anregung formuliert wird, kann innerhalb eines hierarchischen Verhältnisses durchaus als verbindlicher Auftrag verstanden werden. Bleiben Zuständigkeit und zeitlicher Rahmen unausgesprochen, tragen Beteiligte unterschiedliche Vorstellungen in die weitere Zusammenarbeit hinein. Eine klare Verständigung muss deshalb nicht auf Höflichkeit verzichten, sondern kann Erwartungen ausdrücklich benennen und zugleich Raum für Rückfragen lassen. Entscheidend ist die gemeinsame Klärung dessen, was tatsächlich vereinbart wurde.",
+    "ending": "Sprachliche Zurückhaltung ist damit weder grundsätzlich hilfreich noch problematisch, sondern abhängig von ihrer konkreten Wirkung."
+  }
+]
