@@ -517,7 +517,7 @@
     "level": "A2",
     "topic": "Работа",
     "title": "Ein kleines Café sucht Hilfe",
-    "intro": "In einem Café hängt ein Schild mit einem Stellenangebot.",
+    "intro": "In einem Café entdeckt Lara ein Schild mit einem Stellenangebot.",
     "body": "Das Team sucht für die Wochenenden eine freundliche Hilfe. Lara interessiert sich für die Arbeit und geht hinein. Die Besitzerin fragt, ob sie schon in einem Café gearbeitet hat. Lara erzählt von ihrer früheren Stelle und stellt Fragen zu den Arbeitszeiten. Am nächsten Samstag darf sie einen Vormittag zur Probe mitarbeiten.",
     "ending": "Danach wollen beide entscheiden, ob sie sich eine Zusammenarbeit vorstellen können."
   },
@@ -1373,7 +1373,7 @@
     "topic": "Деньги и покупки",
     "title": "Mehr Einkommen und dennoch weniger Spielraum",
     "intro": "Eine gestiegene Geldsumme bedeutet nicht zwangsläufig, dass mehr Güter und Dienstleistungen verfügbar werden.",
-    "body": "Für die tatsächliche Kaufkraft ist maßgeblich, wie sich das Einkommen im Verhältnis zu den benötigten Ausgaben entwickelt. Dabei kann eine durchschnittliche Preisentwicklung individuelle Belastungen nur eingeschränkt abbilden, weil Haushalte ihr Geld unterschiedlich verwenden. Wer einen besonders großen Anteil für unvermeidbare Kosten aufbringen muss, verfügt über geringere Anpassungsmöglichkeiten. Eine differenzierte Betrachtung unterscheidet deshalb zwischen nominalen Veränderungen und den daraus entstehenden realen Handlungsspielräumen.",
+    "body": "Für die tatsächliche Kaufkraft ist maßgeblich, wie sich das Einkommen im Verhältnis zu den notwendigen Ausgaben entwickelt. Dabei kann eine durchschnittliche Preisentwicklung individuelle Belastungen nur eingeschränkt abbilden, weil Haushalte ihr Geld unterschiedlich verwenden. Wer einen besonders großen Anteil für unvermeidbare Kosten aufbringen muss, verfügt über geringere Anpassungsmöglichkeiten. Eine differenzierte Betrachtung unterscheidet deshalb zwischen nominalen Veränderungen und den daraus entstehenden realen Handlungsspielräumen.",
     "ending": "Eine einzelne Durchschnittszahl beschreibt diese Unterschiede nur unvollständig, selbst wenn sie korrekt berechnet wurde."
   },
   {

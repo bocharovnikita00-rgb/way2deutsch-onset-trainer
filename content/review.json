@@ -1,846 +1,2303 @@
 {
-  "date": "2026-12-03",
-  "scope": "Авторская редактура всех полных текстов, 20 пропусков и письменных пояснений; повторная проверка контекстных альтернатив и книжного сокращения составных слов. Не является независимой экспертизой или психометрической калибровкой",
+  "date": "2026-12-04",
+  "scope": "Повторная языковая редактура всех 168 полных текстов, 3360 пропусков и пояснений; контекстная допустимость, варианты ответов и различия сложности. С книгами сопоставлены правила и выборка примеров. Не является независимой экспертизой или эмпирической калибровкой CEFR",
   "passages": [
     {
       "id": "v2-a2-01",
       "sha256": "dcc1efab8a3d7ae9db9e3161e7d09f0d5441d8b6496ebd19e1d85abe7a93e7db",
-      "note": "Бытовая ситуация в библиотеке; сверены артикли, разрешение darf и направление hierher/hierhin. Tischen требует Dativ Plural"
+      "note": "Бытовая ситуация в библиотеке; сверены артикли, разрешение darf и направление hierher/hierhin. Tischen требует Dativ Plural",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-02",
       "sha256": "d77d9da260626fc18821a7275347413781f1e11d3f1d26944e92eef0e6cacaaf",
-      "note": "Последовательность доставки и получения посылки связна; nimmt entgegen и holt ab образуют правильные рамки; местоимения различают соседа и соседку"
+      "note": "Последовательность доставки и получения посылки связна; nimmt entgegen и holt ab образуют правильные рамки; местоимения различают соседа и соседку",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-03",
       "sha256": "dd722186b78b2d36788bb4d02acce32e7ffcbda27816ba1ee3d4de38e8e28b7b",
-      "note": "Поездка описана конкретно; Wochenende и Bahnhof сокращены по последнему компоненту, vier оставлено допустимой альтернативой к viele"
+      "note": "Поездка описана конкретно; Wochenende и Bahnhof сокращены по последнему компоненту, vier оставлено допустимой альтернативой к viele",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-04",
       "sha256": "2fe8592e99b153c7b420bba4712123b462374c0227a4d49e96c96f5b6f557cbe",
-      "note": "Конкретные действия на кухне, устойчивые den Tisch decken и Salat vorbereiten; безличный Passiv в последнем пропуске объяснён отдельно"
+      "note": "Конкретные действия на кухне, устойчивые den Tisch decken и Salat vorbereiten; безличный Passiv в последнем пропуске объяснён отдельно",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-05",
-      "sha256": "2863d3d207164865f13b0492c6ad3f7cb079b6d68b292fb2b75d3881e9ec08a0",
-      "note": "Рабочая бытовая лексика; Mitarbeitern не подходит после dem neuen, правильная форма Mitarbeiter; Räume, Dativ ihm и косвенный вопрос wo согласованы"
+      "sha256": "69a91b18caadeedcf85f9247d0961c2bd08d80297990cac4130f20ce52cd1445",
+      "note": "Рабочая бытовая лексика; Mitarbeitern не подходит после dem neuen, правильная форма Mitarbeiter; Räume, Dativ ihm и косвенный вопрос wo согласованы",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 18,
+            "word": "Frage"
+          }
+        ]
+      }
     },
     {
       "id": "v2-a2-06",
       "sha256": "96d457ba42e647357812e0d934fa3b0e0355795415d5e66255ce0c99362073bc",
-      "note": "Возврат куртки логически связан с короткими рукавами; сравнительная степень größere и sich für etwas entscheiden согласованы"
+      "note": "Возврат куртки логически связан с короткими рукавами; сравнительная степень größere и sich für etwas entscheiden согласованы",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-07",
       "sha256": "a835890d38a9a5031d5f07bc34901e4dab63142181a11df15cae785349170f62",
-      "note": "Ранняя тренировка и последующая поездка на работу; Hallenbad получает книжное сокращение последнего компонента; sich bewegen и sich anziehen объяснены"
+      "note": "Ранняя тренировка и последующая поездка на работу; Hallenbad получает книжное сокращение последнего компонента; sich bewegen и sich anziehen объяснены",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-08",
       "sha256": "b08e3fe95794b82f87d5d63c168381956a23589a00c096ade39946bf3f471b89",
-      "note": "Звонок родителям; Sonntag, отделяемое anrufen, gefallen с Dativ и косвенный вопрос ob проверены"
+      "note": "Звонок родителям; Sonntag, отделяемое anrufen, gefallen с Dativ и косвенный вопрос ob проверены",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-01",
       "sha256": "bcb34380fdc75cb948afee7a2ae9fe91693336aaa91bba84e0ae733aa6768037",
-      "note": "Языковой тандем предполагает двух участников; Muttersprachen сокращено по sprachen, gleich viel и Passiv Infinitiv логически связаны"
+      "note": "Языковой тандем предполагает двух участников; Muttersprachen сокращено по sprachen, gleich viel и Passiv Infinitiv логически связаны",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-02",
       "sha256": "95d5a84266f2db81f55431f6ec50b629ac4a52c1e1aeb6a45e59527914425b1a",
-      "note": "Совет о поиске стажировки; допустимы sollte и soll, составное Vorstellungsgespräch сокращается по Gespräch; sammeln и erwerben не смешаны"
+      "note": "Совет о поиске стажировки; допустимы sollte и soll, составное Vorstellungsgespräch сокращается по Gespräch; sammeln и erwerben не смешаны",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-03",
-      "sha256": "af65f77ef6f055a762216a007fd9fb9efe22911acbebe2c067cb3397d206c772",
-      "note": "Правила общей квартиры; представления о порядке объясняют необходимость обсуждения; hinausbringt и придаточное sobald проверены, sollen допустимо наряду с sollten"
+      "sha256": "1f1125e5735ea0513492a2cb69f6c9b320bad296ac6d101cc0fb5060182bbcc2",
+      "note": "Правила общей квартиры; представления о порядке объясняют необходимость обсуждения; hinausbringt и придаточное sobald проверены, sollen допустимо наряду с sollten",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 4,
+            "word": "leider"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-04",
-      "sha256": "024ed78cc5beb562759025a26bd637171339ee0eada856ca8f2ec3ede8e82d5f",
-      "note": "Ремонт вещей вместо выбрасывания; Fehler beheben и sich beheben lässt проверены; vielen, vier и vierzig грамматически допустимы перед Städten; повторно проверены контекстные альтернативы модальных форм и связующих наречий"
+      "sha256": "dc87960bd3240a1beb5455851c0138de1991368d669a004ceb6a4cef07007896",
+      "note": "Ремонт вещей вместо выбрасывания; Fehler beheben и sich beheben lässt проверены; vielen, vier и vierzig грамматически допустимы перед Städten; повторно проверены контекстные альтернативы модальных форм и связующих наречий",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 15,
+            "word": "Dadurch"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-05",
       "sha256": "c831168667f8c9f39a1db6becfc745b38b1c25bbe668fa9724a329ba0644c546",
-      "note": "Условия выбора велосипеда; abhängen von и umsteigen auf проверены, Radfahren сокращено по последнему компоненту"
+      "note": "Условия выбора велосипеда; abhängen von и umsteigen auf проверены, Radfahren сокращено по последнему компоненту",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-06",
-      "sha256": "147cf99537589524f8ab5ff7ebb5f4b99accafd52bb21d552aaf2402b87d03a4",
-      "note": "Заменено den Blick entspannen на die Augen entlasten; обновлены ключи и объяснения; sollte/soll допустимы, Arbeitsplatzes сохраняет Genitiv -es"
+      "sha256": "1e9c3dd70a6b30967e2e27cf81e382591bdcd9a668d04012deb1a75e618ef01a",
+      "note": "Заменено den Blick entspannen на die Augen entlasten; обновлены ключи и объяснения; sollte/soll допустимы, Arbeitsplatzes сохраняет Genitiv -es",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "explanation",
+            "gap": 14
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-07",
-      "sha256": "df73912aa5a6c765ff1a8949813d32e21b69cc04de84e797667cc01d38f8be7d",
-      "note": "Проверка источника новости; пассив wurde genommen, первоначальный контекст и wer liest согласованы; добавлено допустимое soll"
+      "sha256": "8588b2a96b1973d74954f043a2e2ff55f75b49d76404237ee56b5dc969816161",
+      "note": "Проверка источника новости; пассив wurde genommen, первоначальный контекст и wer liest согласованы; добавлено допустимое soll",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 20,
+            "word": "leider"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-08",
       "sha256": "9524f58b628ec0f42ecd077c6db9e34abca82aaf4bf159e4e1e8e401d84decf0",
-      "note": "Общий книжный шкаф; hineinstellen, rund um die Uhr и Zustand sein проверены; последняя фраза завершает тему соседского общения"
+      "note": "Общий книжный шкаф; hineinstellen, rund um die Uhr и Zustand sein проверены; последняя фраза завершает тему соседского общения",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-01",
       "sha256": "44c9e7b51e9a2c98af89de5893c88f1821ed602146d3cf6825593aff0a7cb850",
-      "note": "Сопоставление лекции и семинара; Auseinandersetzung mit, nicht nur sondern auch и Fachtexte проверены; сложность задают академические сочетания; повторно проверены контекстные альтернативы модальных форм и связующих наречий"
+      "note": "Сопоставление лекции и семинара; Auseinandersetzung mit, nicht nur sondern auch и Fachtexte проверены; сложность задают академические сочетания; повторно проверены контекстные альтернативы модальных форм и связующих наречий",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-02",
       "sha256": "141681b129b8592ec5147f8674cc2737284939d28400ab8d33a1d3bc2e01c51d",
-      "note": "Домашняя работа и границы рабочего дня; wodurch связывает экономию дороги и время, Feierabend сокращено по последней части"
+      "note": "Домашняя работа и границы рабочего дня; wodurch связывает экономию дороги и время, Feierabend сокращено по последней части",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-03",
       "sha256": "611ebc0ba7f78908e8b98789e48441efd18b5d87f8249dbb6284bc4b95ea2c3b",
-      "note": "Относительное восприятие цены; условный Passiv без wenn, teurere и aussagen проверены; sollen также допустимо в рекомендации"
+      "note": "Относительное восприятие цены; условный Passiv без wenn, teurere и aussagen проверены; sollen также допустимо в рекомендации",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-04",
       "sha256": "5ca5fe42d08e4c9e42c18adf4ded24bb811cb89a8e52dc260bec76ef3f60260a",
-      "note": "Конкурирующие функции городского пространства; deren относится к Gruppen, lassen sich vereinbaren и Sitzgelegenheiten проверены"
+      "note": "Конкурирующие функции городского пространства; deren относится к Gruppen, lassen sich vereinbaren и Sitzgelegenheiten проверены",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-05",
       "sha256": "9a063655c62a33b22cfb1fa99f6ef3a8a0794d5acfdd1a0c37981a83eefbc940",
-      "note": "Нагрев поверхности и испарительное охлаждение; Sonnenstrahlung, Partizip-II-определение и nur dann wenn проверены; wieder не объявлено приставкой abgeben"
+      "note": "Нагрев поверхности и испарительное охлаждение; Sonnenstrahlung, Partizip-II-определение и nur dann wenn проверены; wieder не объявлено приставкой abgeben",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-06",
       "sha256": "73c0af569bef1e61a147fb8762f6c150d6747902364b1edaf1e211ca47d8d3b8",
-      "note": "Совместимость цифровых устройств; единый стандарт противопоставлен собственным разъёмам, können/könnten допустимы; weiterentwickelt сокращено по entwickelt; повторно проверены контекстные альтернативы модальных форм и связующих наречий"
+      "note": "Совместимость цифровых устройств; единый стандарт противопоставлен собственным разъёмам, können/könnten допустимы; weiterentwickelt сокращено по entwickelt; повторно проверены контекстные альтернативы модальных форм и связующих наречий",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-07",
-      "sha256": "3448a5dd126bd5929d56045e94d9fefa1c004a21e5bd66183fe1c1724eed1e90",
-      "note": "Понятность медицинских объяснений; два общих Passiv и Genitiv Plural согласованы; допускаются daß и dürften в соответствующих позициях"
+      "sha256": "6246942b2339137ceb23090587cf64ac1a5f2d2d8b4e2a85ba3fe6ce514b3dda",
+      "note": "Понятность медицинских объяснений; два общих Passiv и Genitiv Plural согласованы; допускаются daß и dürften в соответствующих позициях",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 18,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-08",
-      "sha256": "b3098a52065c2cfb0e19a78641a845098da8d64279c4355c8b4f20d98d70d990",
-      "note": "Участие разных групп в работе музея; abhängen von, beteiligen an и nicht nur sondern auch проверены; два прозрачных сложных слова исправлены; повторно проверены контекстные альтернативы модальных форм и связующих наречий"
+      "sha256": "c871ebeb6f90ad988de1c200f4b2f562f1a63bdc2c6838b06eb7493f53c7f32d",
+      "note": "Участие разных групп в работе музея; abhängen von, beteiligen an и nicht nur sondern auch проверены; два прозрачных сложных слова исправлены; повторно проверены контекстные альтернативы модальных форм и связующих наречий",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 16,
+            "word": "Darum"
+          },
+          {
+            "kind": "alternative",
+            "gap": 11,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-09",
       "sha256": "096d04ead96c8cc5953844d4482d5d4440093844ef0e1691aa56b355d75d0267",
-      "note": "Репрезентативность опроса; от выборки к формулировке вопросов и методике; nicht ohne Weiteres и übertragen auf проверены; soll допускается наряду с sollte; повторно проверены контекстные альтернативы модальных форм и связующих наречий"
+      "note": "Репрезентативность опроса; от выборки к формулировке вопросов и методике; nicht ohne Weiteres и übertragen auf проверены; soll допускается наряду с sollte; повторно проверены контекстные альтернативы модальных форм и связующих наречий",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-10",
-      "sha256": "113043d01b905e3e88e19d8c2da3c1f2ed24557346430b57c368deb28f5a29f9",
-      "note": "Повышение квалификации; angesichts с Genitiv, angewiesen auf и применение изученного согласованы; Spielräume сокращается по Räume"
+      "sha256": "b619c14538e8fbdd876a40c2d2e3dd45ea8288ff5bb45b01dee16b3665cbffcf",
+      "note": "Повышение квалификации; angesichts с Genitiv, angewiesen auf и применение изученного согласованы; Spielräume сокращается по Räume",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 1,
+            "word": "einst"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-11",
-      "sha256": "2034a590f413175a2e115180b6e03a36352fb60d92fa369f53f746f5c25c0f1b",
-      "note": "Суммарная стоимость подписок; возвратные sich summieren и es lohnt sich проверены; практический вывод следует из учёта всех расходов"
+      "sha256": "e84531252d73d2b2975d8edf25feffb5de932b84e765476ed5e900f7efdc2a90",
+      "note": "Суммарная стоимость подписок; возвратные sich summieren и es lohnt sich проверены; практический вывод следует из учёта всех расходов",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 10,
+            "word": "laufende"
+          },
+          {
+            "kind": "explanation",
+            "gap": 10
+          },
+          {
+            "kind": "alternative",
+            "gap": 9,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-12",
-      "sha256": "38215f351ba2e5ca2a96d7d4efb468d9b1f118f0fc6d36824124554f980a740d",
-      "note": "Связность пересадок; Reisekette и Umsteigezeit сокращены по последним компонентам; условное Verzögert sich и Genitiv последующих Anschlüsse проверены"
+      "sha256": "5ac90d1ff8a74e590e78fc754e1d81510ef022dc09c422da900509d448efb66e",
+      "note": "Связность пересадок; Reisekette и Umsteigezeit сокращены по последним компонентам; условное Verzögert sich и Genitiv последующих Anschlüsse проверены",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 15,
+            "word": "nachfolgenden"
+          },
+          {
+            "kind": "explanation",
+            "gap": 15
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-13",
       "sha256": "a3d2d68c9b41c1f16a31b0e02cb9d058b4b1f89e106472abb6bc4b432c1c4fe0",
-      "note": "Полив по потребностям растений; bedarfsgerechte, Wasserzufuhr и Messergebnisse размечены; объяснение Kenntnisse исправлено, deren относится к Überwachung"
+      "note": "Полив по потребностям растений; bedarfsgerechte, Wasserzufuhr и Messergebnisse размечены; объяснение Kenntnisse исправлено, deren относится к Überwachung",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-14",
-      "sha256": "614ce85c319ce10f9952ef2a92844ca7280c300aebf4c7c49ccd497da4147b18",
-      "note": "Заголовок и полная статья; мнение, факты и оценки разведены; ist zu prüfen и Passiv getrennt werden согласованы; повторно проверены контекстные альтернативы модальных форм и связующих наречий"
+      "sha256": "3523348adf6811d500120cc7bcb594c540965887ef033882570e7e922130d8ab",
+      "note": "Заголовок и полная статья; мнение, факты и оценки разведены; ist zu prüfen и Passiv getrennt werden согласованы; повторно проверены контекстные альтернативы модальных форм и связующих наречий",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 10,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-15",
       "sha256": "a62b7bc1b077544eb51a7b0a9ea6c9ab664fad6622559ca1298bf1c0fa01e987",
-      "note": "Взаимопомощь поколений; unterstützen без дополнения заменено на helfen; 20 позиций сохранились; ihrer Enkel в Genitiv и dürfen nicht проверены"
+      "note": "Взаимопомощь поколений; unterstützen без дополнения заменено на helfen; 20 позиций сохранились; ihrer Enkel в Genitiv и dürfen nicht проверены",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-16",
-      "sha256": "9d6bdd32d51e9cb1d8c1e9c8a56d8a0c0082e0a7be1118ee4970fc79c49b2cd8",
-      "note": "Спорт с адаптацией к возможностям; условный Passiv, entsprechen с Dativ и измерение личного прогресса; Sportangebot и Ausgangspunkt исправлены; повторно проверены контекстные альтернативы модальных форм и связующих наречий"
+      "sha256": "b16e16308ade196dde4f64475611430396a82222667a0a3909b649273b997001",
+      "note": "Спорт с адаптацией к возможностям; условный Passiv, entsprechen с Dativ и измерение личного прогресса; Sportangebot и Ausgangspunkt исправлены; повторно проверены контекстные альтернативы модальных форм и связующих наречий",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 16,
+            "word": "daher"
+          },
+          {
+            "kind": "alternative",
+            "gap": 16,
+            "word": "darum"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-01",
-      "sha256": "a466d3071b727e516a20e17717e4ae5cec2bd11a75ea363930b7f8e2045cada2",
-      "note": "Корреляция и причинность; систематическая проверка альтернативных объяснений, darzustellen с внутренним zu и ограничениями применимости вывода"
+      "sha256": "c752cbeceaef9eb71970f8d5b3b18bf418440c165700681418ea3bcdead18cef",
+      "note": "Корреляция и причинность; систематическая проверка альтернативных объяснений, darzustellen с внутренним zu и ограничениями применимости вывода",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 3,
+            "word": "deswegen"
+          },
+          {
+            "kind": "alternative",
+            "gap": 13,
+            "word": "weil"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-02",
-      "sha256": "2938985892339fd46d6e586e916f57a60652939ec8476b194b61d8346913f7c1",
-      "note": "Ограничения количественных показателей; Kennzahlen сокращено по Zahlen; скрытый вклад противопоставлен измеримому результату, deren Nutzen относится к Arbeit"
+      "sha256": "5f859f15690addfa915e792aea4f14eb01e4140080afee658d7e918c2316fd03",
+      "note": "Ограничения количественных показателей; Kennzahlen сокращено по Zahlen; скрытый вклад противопоставлен измеримому результату, deren Nutzen относится к Arbeit",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 13,
+            "word": "schwerer"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-03",
       "sha256": "06ed29b4fa2199dd77a1a66b2c5cf2d28ff51ccb2cd643f7bbb627a0d2fe8af4",
-      "note": "Алгоритмические решения и смещение данных; Bewertungskriterien исправлено; können и könnten возможны, sein zu выражает необходимость проверки"
+      "note": "Алгоритмические решения и смещение данных; Bewertungskriterien исправлено; können и könnten возможны, sein zu выражает необходимость проверки",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-04",
       "sha256": "ec6b5ec841c52b973eba6942556ccc18256f05707336b236aa8df5c025800d2b",
-      "note": "Последствия обновления района; длинное определение не меняет подлежащее Steigerung; zugutekommen требует Dativ, auch относится к прежним жителям"
+      "note": "Последствия обновления района; длинное определение не меняет подлежащее Steigerung; zugutekommen требует Dativ, auch относится к прежним жителям",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-05",
       "sha256": "d2059159ae6b7f46d66a6d85434e339f6c89d2483807ffd7376511c6573a4cfa",
-      "note": "Повторно разобран запрос пользователя: Nutzungskos + ten, Nutzerverh + alten; инфинитив hervorrufen и insofern als связаны с эффектом роста потребления"
+      "note": "Повторно разобран запрос пользователя: Nutzungskos + ten, Nutzerverh + alten; инфинитив hervorrufen и insofern als связаны с эффектом роста потребления",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-06",
       "sha256": "e3a2e6a2ee99151af6832996a9b230d2b047accf61bd0198e66ad66b9e95291b",
-      "note": "Памятники и изменение оценок; widerspiegeln без e в wider, условное Verändern sich и weniger als проверены; Maßstäbe сокращено по Stäbe; повторно проверены контекстные альтернативы модальных форм и связующих наречий"
+      "note": "Памятники и изменение оценок; widerspiegeln без e в wider, условное Verändern sich и weniger als проверены; Maßstäbe сокращено по Stäbe; повторно проверены контекстные альтернативы модальных форм и связующих наречий",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-07",
-      "sha256": "c8feb956b3ad962d9820758c695f04ed4c228dcb2c4d1636eee3b6b03001a3b5",
-      "note": "Формальный доступ и реальные ограничения; gewährleistet согласовано с Zugänglichkeit, Defiziten в Dativ после zuschreiben, условный Passiv сохранён"
+      "sha256": "25038387f0d9c843bd68c355a57584bf61779e6234a461946ff93b80920b9c7e",
+      "note": "Формальный доступ и реальные ограничения; gewährleistet согласовано с Zugänglichkeit, Defiziten в Dativ после zuschreiben, условный Passiv сохранён",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 11,
+            "word": "ungleichmäßig"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-08",
-      "sha256": "60410a0ae16d4d30820058b261b214f9bdb38fdd6eb68d444d1dded992f264f5",
-      "note": "Научная неопределённость и доверие; готовность к пересмотру противопоставлена обещанию однозначности, gehören zu и ohne dass согласованы"
+      "sha256": "0620df94a034edc8212ca698c8a93109eaec6dca8fa4f4dc351df27d3582935e",
+      "note": "Научная неопределённость и доверие; готовность к пересмотру противопоставлена обещанию однозначности, gehören zu и ohne dass согласованы",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 16,
+            "word": "frühe"
+          },
+          {
+            "kind": "alternative",
+            "gap": 19,
+            "word": "bisherige"
+          },
+          {
+            "kind": "explanation",
+            "gap": 19
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-09",
-      "sha256": "c99b788b61bed3f873249d6849a44ae243612ed9570943e30e702ff72cb5620b",
-      "note": "Повторение исследования и расхождения; deren относится к Studie, Einflussgrößen сокращено по Größen; Abweichungen не приравнены автоматически к ошибке"
+      "sha256": "c3a9a4e3220c7b5c8b57f8fb42101d59b3e2d40a82a7a39edc411934183f5303",
+      "note": "Повторение исследования и расхождения; deren относится к Studie, Einflussgrößen сокращено по Größen; Abweichungen не приравнены автоматически к ошибке",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 17,
+            "word": "Deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-10",
-      "sha256": "710a540b793fb50c5a320e2086c3bb75069d23b9caa6b1c39c88bbc14aa1d1d8",
-      "note": "Неявные профессиональные знания; Entscheidungsschritt и Arbeitsphasen исправлены; после zu нужен только инфинитив können, форма könnten не допускается"
+      "sha256": "480860c6946cf2e043dde32ab3b1754ceb7d407749a8ec18b1c2ebef13f45fd1",
+      "note": "Неявные профессиональные знания; Entscheidungsschritt и Arbeitsphasen исправлены; после zu нужен только инфинитив können, форма könnten не допускается",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 3,
+            "word": "warum"
+          },
+          {
+            "kind": "alternative",
+            "gap": 20,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-11",
-      "sha256": "34072cc81e15dbd47b5215bc889f457a7ef2f5253bf781512d5ceb8bb3eb648f",
-      "note": "Издержки для третьих лиц; Preisbildung сокращено по Bildung, Verursachern в Dativ; предложение Wie dies gestaltet wird выступает подлежащим"
+      "sha256": "bde1170a6e7f6f9e0429029ff497944cd1a8721233eeb1bf7fdbf6e9838c0e93",
+      "note": "Издержки для третьих лиц; Preisbildung сокращено по Bildung, Verursachern в Dativ; предложение Wie dies gestaltet wird выступает подлежащим",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 15,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-12",
       "sha256": "a07fea9e7f1b158bd1ea75dda15255422b589f196041241f8a34cd8c4b1adaf3",
-      "note": "Туризм и распределение последствий; einhergehende, zugutekommen и Wohnkosten исправлены; ihr относится к Bevölkerung, verteilen auf требует Akkusativ"
+      "note": "Туризм и распределение последствий; einhergehende, zugutekommen и Wohnkosten исправлены; ihr относится к Bevölkerung, verteilen auf требует Akkusativ",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-13",
-      "sha256": "da334e7b4fec9e7994bb37b4c78cfa34f18d15e3ee4247ddd70703e190d379d4",
-      "note": "Снижение выбросов и адаптация; Schutzmaßnahmen исправлено, естественные и общественные ограничения сохранены; конечные формы sollen/sollten и können/könnten допустимы"
+      "sha256": "cdef0734501a3a3904308cde329181d5d545e9ea1ebccf31a2a7bb8604fc0d05",
+      "note": "Снижение выбросов и адаптация; Schutzmaßnahmen исправлено, естественные и общественные ограничения сохранены; конечные формы sollen/sollten и können/könnten допустимы",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 1,
+            "word": "geringe"
+          },
+          {
+            "kind": "alternative",
+            "gap": 19,
+            "word": "Deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-14",
       "sha256": "f7a928c88887113b257d89518faabe14b1e07f47f43279d87f9c149af9c86aec",
-      "note": "Ограничение цели обработки данных; personenbezogener и Datensammlung исправлены, deren künftiger требует сильного окончания, weder noch и inwiefern согласованы"
+      "note": "Ограничение цели обработки данных; personenbezogener и Datensammlung исправлены, deren künftiger требует сильного окончания, weder noch и inwiefern согласованы",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-15",
       "sha256": "d1e1d63884b94a254584399f9971186258f52d0f40109c4384e5f4f4791aafb7",
-      "note": "Распределение заботы и участие в работе; Fürsorgearbeit и Erwerbstätigkeit сокращены по последним компонентам; nachgehen с Dativ и старое muß проверены"
+      "note": "Распределение заботы и участие в работе; Fürsorgearbeit и Erwerbstätigkeit сокращены по последним компонентам; nachgehen с Dativ и старое muß проверены",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-16",
-      "sha256": "49d97ab4d7e6cada1dec3700cf52c469fbbc3c286f01fd02ca1ad01c0d3a203f",
-      "note": "Зависимость вежливости от контекста; длинное относительное предложение согласовано с Erwartungen, общий werden завершает два Passiv, Gegensatz hingegen уместен"
+      "sha256": "2d4565ec4b51f66a770740eb82d6188e7d4a0839970b73b494cb784ae9a974de",
+      "note": "Зависимость вежливости от контекста; длинное относительное предложение согласовано с Erwartungen, общий werden завершает два Passiv, Gegensatz hingegen уместен",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 9,
+            "word": "Zusammenhanges"
+          }
+        ]
+      }
     },
     {
       "id": "v2-a2-09",
       "sha256": "122c3aa3b50cb00043f7ca4dd2a51d4f66b804aacd2105812f7ebf266ff24fb6",
-      "note": "Ein neuer Sprachkurs. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: Abendku + rs"
+      "note": "Ein neuer Sprachkurs. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: Abendku + rs",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-10",
-      "sha256": "0c3642782e0abc7c2677f373b737b9dbb50edfebe368648bd48b3370815ae742",
-      "note": "Zusammen für die Prüfung lernen. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "sha256": "8c9de6b4a4c2369e45f4ba3640d146c0bd1fe8c639e8486a23b3012c3d4c7663",
+      "note": "Zusammen für die Prüfung lernen. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 7,
+            "word": "Notiz"
+          }
+        ]
+      }
     },
     {
       "id": "v2-a2-11",
       "sha256": "d6112924513628ac14037586f0b093b4ada061f6e245f839901b56dc9b535fb5",
-      "note": "Der erste Tag in der neuen Wohnung. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "note": "Der erste Tag in der neuen Wohnung. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-12",
       "sha256": "aa06662b1897c8215d5469e9252949f2468e7b9d226d7ca3cca16d678dce7487",
-      "note": "Die Heizung bleibt kalt. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: Nachmit + tag"
+      "note": "Die Heizung bleibt kalt. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: Nachmit + tag",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-13",
       "sha256": "3c361d635bfde9e32d8ad7ab4e5953847f158afb3478b5c8ed87a7893c1e968a",
-      "note": "Die richtige Fahrkarte. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "note": "Die richtige Fahrkarte. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-14",
       "sha256": "8513c1d7eaa555c28f7167c8a8e8b90ba716aa30f417b1b1b56936f30323db92",
-      "note": "Ein Koffer auf dem Gepäckband. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "note": "Ein Koffer auf dem Gepäckband. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-15",
       "sha256": "c1341bd58c14273859ca3cd12576abb3fd4b2f4b9522ab6bb4c095b7be4a009f",
-      "note": "Ein Termin beim Arzt. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "note": "Ein Termin beim Arzt. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-16",
       "sha256": "cbb982c1f214a35e07e457bac4b7ff346f3128106167231ce87f9b633cca82c0",
-      "note": "Gemüse für die ganze Woche. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "note": "Gemüse für die ganze Woche. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-17",
-      "sha256": "a3be721aee1518b85884f7481ece16ceb12f47f5fb57142327bc771aa5ba7119",
-      "note": "Eine Schicht tauschen. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: freiha + ben"
+      "sha256": "022d2d710d5245b56345c383dd18818898121abf5b48629789fa056e8507016e",
+      "note": "Eine Schicht tauschen. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: freiha + ben",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 5,
+            "word": "Deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-a2-18",
-      "sha256": "367ee30449e0808b81850162ec18d7cc0c9171138c56002922b0b9b2d05aa48d",
-      "note": "Ein kleines Café sucht Hilfe. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: Wochenen + den"
+      "sha256": "a724e882e4d9ad3229dede11b92e767b33d2adea772ae5d58b52c626ad5d08e6",
+      "note": "Ein kleines Café sucht Hilfe. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: Wochenen + den",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "intro"
+          },
+          {
+            "kind": "explanation",
+            "gap": 5
+          },
+          {
+            "kind": "explanation",
+            "gap": 15
+          }
+        ]
+      }
     },
     {
       "id": "v2-a2-19",
       "sha256": "dacd36ac256a243e6070aa76e662f7df4b3d296dba271dc1df805c6c6a9d7553",
-      "note": "Für ein Fahrrad sparen. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: zusammengeko + mmen"
+      "note": "Für ein Fahrrad sparen. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: zusammengeko + mmen",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-20",
       "sha256": "bc15ed60ee11910adc292c0e8c651b3daf80fb1c55014ea6da9eb7e2c9fe3035",
-      "note": "Die falsche Größe bestellt. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "note": "Die falsche Größe bestellt. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-21",
-      "sha256": "799ffc9eb8df3797133289a10f3b17a5c9f5d4dc1a915e30e79d685110da54fa",
-      "note": "Zum ersten Mal im Sportverein. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "sha256": "3a3be42bf399d5c8d2ad921f37e6154e8cd3837cc5b7bd8963d5db923927b5db",
+      "note": "Zum ersten Mal im Sportverein. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 12,
+            "word": "lange"
+          },
+          {
+            "kind": "alternative",
+            "gap": 14,
+            "word": "Dann"
+          }
+        ]
+      }
     },
     {
       "id": "v2-a2-22",
       "sha256": "d0c086051d6ced9c2a52967f5dfa46a51b752a9d681a37d852e1c84c92ad12bd",
-      "note": "Eine Wanderung für Anfänger. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: Bushalteste + lle"
+      "note": "Eine Wanderung für Anfänger. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: Bushalteste + lle",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-23",
-      "sha256": "e116bf8e1c42b68b0781518695a3d0f57a9185e5475b51541dafd0791c952101",
-      "note": "Eine Nachricht für die ganze Gruppe. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "sha256": "95c87cb60e9bdd721342d3ab40a1f8a3bff7280844661596d7608481dcf45988",
+      "note": "Eine Nachricht für die ganze Gruppe. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 16,
+            "word": "Deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-a2-24",
-      "sha256": "05d684d2e7e85836a2b200e18f0e37b9bed81430a4aa8f16b529e9edd1f4be11",
-      "note": "Das Handy bleibt in der Tasche. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "sha256": "d7fa19abeb3abafe0363d0bd7f962dfdc5ae6ec37424b31aca69009b1962d56f",
+      "note": "Das Handy bleibt in der Tasche. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 2,
+            "word": "gern"
+          },
+          {
+            "kind": "alternative",
+            "gap": 2,
+            "word": "gerne"
+          },
+          {
+            "kind": "alternative",
+            "gap": 16,
+            "word": "Dann"
+          }
+        ]
+      }
     },
     {
       "id": "v2-a2-25",
       "sha256": "3e96c9a1306606ad808629d332bd964ed1a68e4e22c39ada85eab3282ae32048",
-      "note": "Ein Abend im Theater. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "note": "Ein Abend im Theater. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-26",
       "sha256": "53b69727838668365411d1b57225069b300bcef538002f2f5e652c90b81ac045",
-      "note": "Ein Fest auf dem Marktplatz. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "note": "Ein Fest auf dem Marktplatz. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-27",
-      "sha256": "0fb627a7cd193b1fa890cfce5c4b7ff7fa109e3ce641a3cb28c26d0e257f7759",
-      "note": "Eine Geschichte vorlesen. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: weiterge + hen, Lieblingsfi + gur"
+      "sha256": "5699033009783bfce4a16c01b6eae7d7534a00c1f226121c69c8e1f7bae0d4d0",
+      "note": "Eine Geschichte vorlesen. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: weiterge + hen, Lieblingsfi + gur",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 15,
+            "word": "Dann"
+          }
+        ]
+      }
     },
     {
       "id": "v2-a2-28",
-      "sha256": "c2effed453a51bd26ab5b20aa4320b7f06c6e51e06abdf06d29b2f6219f8a8af",
-      "note": "Tomaten auf dem Balkon. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "sha256": "a5b9f545681f18f378eed6827c51a8d931363c62feb3ecb26d7b862cf254b5a5",
+      "note": "Tomaten auf dem Balkon. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "explanation",
+            "gap": 10
+          }
+        ]
+      }
     },
     {
       "id": "v2-a2-29",
       "sha256": "6861c08d89cfe816e7175e4785274a66153ecfc5980a10e14247e58ba86c7cef",
-      "note": "Wohin mit dem alten Papier?. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "note": "Wohin mit dem alten Papier?. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-30",
-      "sha256": "aa8783f30eeefd269e91a63070cc3e41d4db3e6e2b43e3fa46f70fa61f8585b2",
-      "note": "Nach dem Regen im Wald. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "sha256": "6a712d5804deba14d5280d2275759a337ea7da7fe2b10c64d04009f950fad424",
+      "note": "Nach dem Regen im Wald. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 4,
+            "word": "einzelnen"
+          },
+          {
+            "kind": "alternative",
+            "gap": 7,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-a2-31",
       "sha256": "33a1c8be6721f71a9871f181093ffaa7ca388ab1e3c89424621e479baed0e532",
-      "note": "Der Drucker macht eine Pause. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: Bildsch + irm"
+      "note": "Der Drucker macht eine Pause. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: Bildsch + irm",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-32",
       "sha256": "e2a5fa21673d9cea20f41494cdcfb6a40bf0f4ccf1c7efee9cee8e9f131bfd64",
-      "note": "Ein Gespräch mit Bild. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "note": "Ein Gespräch mit Bild. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-33",
-      "sha256": "6a26a96285dfea5ffa7339a08ff60db7e2bc22f5af58dc1c70e5e99188272ac0",
-      "note": "Unterwegs ohne Akku. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: Steckdo + se"
+      "sha256": "16f1b028d5c73be0d4fac73f399990f55ad3dbd01f7d446cd06a5b912c44feb3",
+      "note": "Unterwegs ohne Akku. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: Steckdo + se",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 20,
+            "word": "Dann"
+          }
+        ]
+      }
     },
     {
       "id": "v2-a2-34",
       "sha256": "b123000604790f4cea219c6aaf94c2a5ab4ee5d6dc76d0a69a85352e56c9275f",
-      "note": "Was eine Pflanze zum Wachsen braucht. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "note": "Was eine Pflanze zum Wachsen braucht. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-35",
-      "sha256": "5501895a4b3ad2b9ccbba518afd21e13869da870111edca4e6114695bb61601b",
-      "note": "Fragen auf dem Schulhof. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "sha256": "e45db9f4b9fca4413f4e339db35fabb058525b0951e4e98f75b04b18718c30c4",
+      "note": "Fragen auf dem Schulhof. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 20,
+            "word": "Dann"
+          }
+        ]
+      }
     },
     {
       "id": "v2-a2-36",
       "sha256": "8cf8f0050c9fbc05fba79d6f08cff7688a287c6f2257295b8066ca7697f62d8c",
-      "note": "Sterne am dunklen Himmel. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "note": "Sterne am dunklen Himmel. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-37",
       "sha256": "e02a2db612b67872ea4a90d7cec4f9309423e8ef738a179630fcebeefd6e3b43",
-      "note": "Ein Geburtstag mit vielen Gästen. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: Großmut + ter"
+      "note": "Ein Geburtstag mit vielen Gästen. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: Großmut + ter",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-38",
       "sha256": "e9eee1b8e824454bcd3a0b201a22e3f7f5b0bc5eb88a8ae4cd681b6f998f1086",
-      "note": "Neue Leute im Haus. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: Spielpl + atz"
+      "note": "Neue Leute im Haus. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: Spielpl + atz",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-39",
       "sha256": "ef86a8c82eca5bb998c4a9b786c40c48d4edd5a7c214fa0dcae9d8d2c79149ba",
-      "note": "Einkaufen für die Nachbarin. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "note": "Einkaufen für die Nachbarin. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-40",
       "sha256": "8240a5faa00cf89e734628364ec92217a457791e77c12cf8d3ef885ef2d39973",
-      "note": "Neue Wörter unterwegs wiederholen. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "note": "Neue Wörter unterwegs wiederholen. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-41",
       "sha256": "87e6bda28fd63a1eda89d75b1a07216a000abf2085d59d2b62a39df53e808cf7",
-      "note": "Ein Café zum Deutschsprechen. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: fehlerfr + ei"
+      "note": "Ein Café zum Deutschsprechen. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений; книжные сокращения: fehlerfr + ei",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-a2-42",
       "sha256": "04c93f2e626f40ec3d7eeb22d097e4aedcf9db3fabb8506e7de8e0f5edeb55c3",
-      "note": "Noch einmal langsam, bitte. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений"
+      "note": "Noch einmal langsam, bitte. Конкретная повседневная ситуация, короткие фразы, основные падежи и глагольные рамки. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-09",
       "sha256": "ef01de922b1992cd925728e9dcdaeb5f1c22bb9ffc3481ff38bdd83a1d7b0328",
-      "note": "Eine Präsentation gemeinsam vorbereiten. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "note": "Eine Präsentation gemeinsam vorbereiten. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-10",
-      "sha256": "02d2ab6580e86ae8c1c15c049dc4cc17d98a5bd76b5368d104c5869674bc8dcb",
-      "note": "Mit einem Lernplan ruhiger bleiben. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "sha256": "24abd04b1899c1958d8f0d9fe5cfe23895a688ad0f96b56266e0a1ca061cf0f3",
+      "note": "Mit einem Lernplan ruhiger bleiben. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 5,
+            "word": "Dann"
+          },
+          {
+            "kind": "alternative",
+            "gap": 8,
+            "word": "kleine"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-11",
-      "sha256": "f96cbb79e48bd7f15d22d344e8dc258f8d9ad1889e4b9f4c72c7560cf2357361",
-      "note": "Wenn Musik durch die Wand klingt. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "sha256": "94f2801f0bb6ecebee2f26c58781994c25755e0c8793842c9556f683a1d62915",
+      "note": "Wenn Musik durch die Wand klingt. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 15,
+            "word": "warum"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-12",
       "sha256": "0aaa16b631f8157c88ca5df87b4043495e44a26d0e01eff942c4bc2bbd4984d2",
-      "note": "Ein Garten hinter dem Haus. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: Werkze + ug"
+      "note": "Ein Garten hinter dem Haus. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: Werkze + ug",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-13",
       "sha256": "6395d82edb6f89f6ad0de2e0ecec0ee5952a1269dd6967b4c4001d18c7089f4f",
-      "note": "Wenn der Anschluss nicht wartet. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: Ankunftsze + it"
+      "note": "Wenn der Anschluss nicht wartet. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: Ankunftsze + it",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-14",
-      "sha256": "ab8c8bb160ebdb36e579615596645c0112255200da4bbb891ce6eccc57aba860",
-      "note": "Eine Reise mit unterschiedlichen Bedürfnissen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: Nachmit + tage"
+      "sha256": "4db6d0a85a291a43797ee570639ee9f25984ed15506aa07f618e2ad028fe5dce",
+      "note": "Eine Reise mit unterschiedlichen Bedürfnissen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: Nachmit + tage",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 8,
+            "word": "vorab"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-15",
-      "sha256": "7e10ece94193da3d8a042ca894991e97ec9bc3ee12e5346dba8b9a5133732253",
-      "note": "Informationen für das Arztgespräch sammeln. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "sha256": "af961115ab3007536f2b0cddce6f20b9c7a272a555a141dc61e3e43bf2f49acc",
+      "note": "Informationen für das Arztgespräch sammeln. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 4,
+            "word": "vorab"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-16",
-      "sha256": "64d4d6dceb15bb2a54f660a4ff873e7f3874af12a93af0a3da3727ba5db4c95e",
-      "note": "Abends leichter zur Ruhe kommen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: gleichbleib + ender"
+      "sha256": "5c7481e378980203f6386f4eae098af4f9cd980d435e46846029b6464afe49a6",
+      "note": "Abends leichter zur Ruhe kommen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: gleichbleib + ender",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 10,
+            "word": "bewusst"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-17",
-      "sha256": "312259360988bf3c62e837de15d95b7c79667d76788b2e83d655fd346b814e3f",
-      "note": "Eine Aufgabe freiwillig übernehmen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "sha256": "e715a5e753a0296de61895b4dac7366df2d467522446a1a86149a9ba19345088",
+      "note": "Eine Aufgabe freiwillig übernehmen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 6,
+            "word": "dazu"
+          },
+          {
+            "kind": "alternative",
+            "gap": 8,
+            "word": "kleinere"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-18",
-      "sha256": "370b8d7c82b63d930723ab118fd52c2d0ffb559127cd653c7846fa9ee0e047e5",
-      "note": "Rückmeldungen, mit denen man arbeiten kann. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "sha256": "62f772607a70071b6c23bbd2811e2bdd081b671e97b686e641bf8f59bcfe169a",
+      "note": "Rückmeldungen, mit denen man arbeiten kann. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 12,
+            "word": "Dann"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-19",
       "sha256": "a170079c80e47f0f79d5900b1c5ffd5f0b6b880a9c993548c12ecad6c7d69bf7",
-      "note": "Ein gebrauchtes Gerät kaufen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "note": "Ein gebrauchtes Gerät kaufen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-20",
-      "sha256": "4448a0ea83a9833db08ef986cbbc72e25f4bca60a5ee68adf3fdc6f309e99f69",
-      "note": "Kleine Ausgaben im Blick behalten. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: wiederkehr + ende"
+      "sha256": "5fbb698c4f397f2f8402d42ef815f594ebdee17700bd68b3deef51757ffc1de7",
+      "note": "Kleine Ausgaben im Blick behalten. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: wiederkehr + ende",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 1,
+            "word": "kleinere"
+          },
+          {
+            "kind": "alternative",
+            "gap": 18,
+            "word": "vielleicht"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-21",
-      "sha256": "aa9a919e71b31d5619978b39d54f229056b6287a9f7a6ba03b8ca4a0b8891b2d",
-      "note": "Tanzen ohne feste Partnerin. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "sha256": "2fa39148173a30ca66f48d9befdc60b3d827c5f7b4a2581200b008db1c304d7e",
+      "note": "Tanzen ohne feste Partnerin. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 9,
+            "word": "einzelne"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-22",
       "sha256": "5abcbc3100f817afb20ced86918673e0440b5e352d223a7f59054445c2216f71",
-      "note": "Mehr Bewegung auf kurzen Wegen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: Tagesabl + auf"
+      "note": "Mehr Bewegung auf kurzen Wegen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: Tagesabl + auf",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-23",
       "sha256": "0bdebc8c702d25dff3dabd8b2b0419f28ab0883611525f9155197c60bdfc1086",
-      "note": "Gemeinsam ein Turnier organisieren. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: Zeitpl + an, Veranstaltungst + ag"
+      "note": "Gemeinsam ein Turnier organisieren. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: Zeitpl + an, Veranstaltungst + ag",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-24",
       "sha256": "632f37cbac2d9ee4053557d218df6f9f49a6d54670812c97070b3daf23dbef76",
-      "note": "Wenn Werbung wie ein Rat aussieht. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "note": "Wenn Werbung wie ein Rat aussieht. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-25",
       "sha256": "37223138a604ad73c89e57b65c969d3313d977aba5803cea16be64c60d507a16",
-      "note": "Fotos teilen, ohne andere zu übergehen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "note": "Fotos teilen, ohne andere zu übergehen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-26",
       "sha256": "be07f3524fa27130bc5377dfc47828b398a926e395fdc77730dd3382546964da",
-      "note": "Über dasselbe Buch anders denken. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "note": "Über dasselbe Buch anders denken. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-27",
       "sha256": "2a7c3f2b64027dada07d6e0eaf566f7211c4b23296cae243c667e0d9e22d14cc",
-      "note": "Die eigene Stadt neu kennenlernen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "note": "Die eigene Stadt neu kennenlernen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-28",
       "sha256": "a3af3cdc6c6810fa1a9508c6af16b89ee20fd00259b80185d16eacf5814f9d82",
-      "note": "Lebensmittel gemeinsam retten. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "note": "Lebensmittel gemeinsam retten. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-29",
-      "sha256": "dcc8c46488e311fbbbb007df9f95045ddaf5bbd0c243315c9b4e5c7f84219d44",
-      "note": "Eine Wiese darf länger wachsen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "sha256": "fa8810412a2a2732f3ed17810d8230fbb1af8a21e718c76e42fc9c261c460ce3",
+      "note": "Eine Wiese darf länger wachsen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 14,
+            "word": "wann"
+          },
+          {
+            "kind": "alternative",
+            "gap": 15,
+            "word": "selten"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-30",
       "sha256": "7555f850a04e4e9b242f58bccbf5c21d790f714d4adadad54d7db59bbc1ea370",
-      "note": "Wetter beobachten und Warnungen beachten. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "note": "Wetter beobachten und Warnungen beachten. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-31",
       "sha256": "89958c24a54511768224983718c2074f0c720d9167c40cc80c9f6b673271fbea",
-      "note": "Ein Passwort für jeden Zugang. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: Passwortman + ager"
+      "note": "Ein Passwort für jeden Zugang. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: Passwortman + ager",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-32",
       "sha256": "7dc0d2471218caa55689badada2a12ad094ab7559aa8a38cffbef08e208115d0",
-      "note": "Warum ein Gerät neue Software braucht. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: Zeitpu + nkt"
+      "note": "Warum ein Gerät neue Software braucht. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: Zeitpu + nkt",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-33",
-      "sha256": "d97082d6bf6f3c25d4a4d001f419e1a48cbdee2f36b092999e2328f7282ce551",
-      "note": "Der kürzeste Weg ist nicht immer der beste. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "sha256": "8bb2e136a067f93c58d5d400d35fff3e4f10e12499b40c8aa7a19e7651d8f9a2",
+      "note": "Der kürzeste Weg ist nicht immer der beste. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 13,
+            "word": "Deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-34",
       "sha256": "fdc8790940d0bd37a8e69d5f3ba25bfcfd67e602bc65351fa8311f584d31807e",
-      "note": "Vögel zählen für ein gemeinsames Projekt. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "note": "Vögel zählen für ein gemeinsames Projekt. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-35",
-      "sha256": "75c1c72b53947b1b73962729aeca5aa13f670f2c6e2d58aaf05f18acfdfd455d",
-      "note": "Zwei Becher, eine Frage. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "sha256": "ff701c62aa5c110200eb60a8783aed102f1c4cbdd34033b0cd3169b4bbe77a80",
+      "note": "Zwei Becher, eine Frage. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 19,
+            "word": "mehr"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-36",
       "sha256": "38f9bd82512b743c41d393c3cbfcc01d4f4474ee2e4f85d2bfbdbefc15de8b6c",
-      "note": "Eine Frage kann Antworten verändern. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: Antwortmöglic + hkeiten"
+      "note": "Eine Frage kann Antworten verändern. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений; книжные сокращения: Antwortmöglic + hkeiten",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-37",
       "sha256": "a08623bc1ef6fc92169bad34d3af0c953025b48ee26b8fea06fc2cecc28a651e",
-      "note": "Aufgaben im Haushalt sichtbar machen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "note": "Aufgaben im Haushalt sichtbar machen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-38",
       "sha256": "d0728925148d228e3eab12685a5094626568e8bec5656e1cc0e4cd6a87a70f65",
-      "note": "Betreuung gemeinsam organisieren. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "note": "Betreuung gemeinsam organisieren. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-39",
       "sha256": "c36bc07ea8b7b5e9c32b3e6308134a94c37f1163cf36fa04c04c567532dd5c80",
-      "note": "Familientraditionen dürfen sich verändern. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "note": "Familientraditionen dürfen sich verändern. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-40",
-      "sha256": "b2a410f118497f480b59cca7cac99ac383187d0e384b4d2edb84a0517f957659",
-      "note": "Wenn Deutsch anders klingt als im Kurs. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "sha256": "c340b94faa5c1ab1e19e9726c49fe344e1c32700130dade6e7ab4b566909a0ba",
+      "note": "Wenn Deutsch anders klingt als im Kurs. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 3,
+            "word": "schnell"
+          },
+          {
+            "kind": "alternative",
+            "gap": 9,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b1-41",
       "sha256": "3022700572fb0d0cb275780ecb7482611242e81d6972b451d06830abcaf2c795",
-      "note": "Wörter mit ihren Nachbarn lernen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "note": "Wörter mit ihren Nachbarn lernen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b1-42",
-      "sha256": "b228a0cf445685a68a25767058b9c18edd4ff2a364d392b3951c659eba307731",
-      "note": "Im Beruf lieber genau nachfragen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений"
+      "sha256": "7f1eed9336c39ae998df94c5b3f49d7b8312db4d2b4a65c4767c6000e2642982",
+      "note": "Im Beruf lieber genau nachfragen. Связное объяснение или практическая ситуация, причины и условия, распространённые устойчивые сочетания. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 15,
+            "word": "danach"
+          },
+          {
+            "kind": "alternative",
+            "gap": 15,
+            "word": "daraufhin"
+          },
+          {
+            "kind": "alternative",
+            "gap": 18,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-17",
-      "sha256": "c88d845b047be6f75a831ab76055c27f12cca57314475a6b9be4e8559de36286",
-      "note": "Feedback braucht einen nächsten Schritt. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений"
+      "sha256": "ac6877ff0c0539a7b9cc1371a9a0b55456fb03bbbd39e8d771ae4cdb9a5f4a74",
+      "note": "Feedback braucht einen nächsten Schritt. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 8,
+            "word": "Lerner"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-18",
       "sha256": "c9b8d4c4dd9b8113028472ef479ba26bfe7e040f6033200fc8f94dde70610e79",
-      "note": "Ein fertiger Text ist noch kein Verständnis. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Fragestel + lung"
+      "note": "Ein fertiger Text ist noch kein Verständnis. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Fragestel + lung",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-19",
-      "sha256": "12ffabef3950248a4c5b43a24b5862d331013f7fd818fe66bfa900a36a30f639",
-      "note": "Aus leeren Büros werden nicht sofort Wohnungen. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Grundri + sse"
+      "sha256": "4457bbfdb2274bb04ae1f937f77fcb5ec08d5926030843db17a1655074903b67",
+      "note": "Aus leeren Büros werden nicht sofort Wohnungen. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Grundri + sse",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 13,
+            "word": "kleine"
+          },
+          {
+            "kind": "explanation",
+            "gap": 17
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-20",
       "sha256": "b75364bf08396d90e03fee4e9133531109eeb740696ce75d4201fc8cd95ae1f9",
-      "note": "Eine lebendige Stadt braucht auch Ruhe. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Ansprechpers + onen"
+      "note": "Eine lebendige Stadt braucht auch Ruhe. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Ansprechpers + onen",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-21",
-      "sha256": "de0c7fd30030bc3006ae2f6987e9ce754245d49e1561e6c44c6581c770867015",
-      "note": "Urlaub außerhalb der Hauptsaison. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Schulfer + ien, Zeiträ + ume, Hauptsai + son, Dienstleist + ungen"
+      "sha256": "54fc6526f74944ca5b9faaa21cc7104fda1aa91092eda4816927d8f14e8a1d0f",
+      "note": "Urlaub außerhalb der Hauptsaison. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Schulfer + ien, Zeiträ + ume, Hauptsai + son, Dienstleist + ungen",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 1,
+            "word": "gleichmäßige"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-22",
       "sha256": "9139450f3ca228905bed8afc45225ff60734bc1f8065df39fb46e93b194e80a3",
-      "note": "Barrierefreiheit entlang der ganzen Reise. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений"
+      "note": "Barrierefreiheit entlang der ganzen Reise. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-23",
       "sha256": "3baca0b066d0e26e5a818612316b1a62563acbdd68cfa7debc8cf59698c1ff04",
-      "note": "Was hinter einer Risikozahl steckt. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений"
+      "note": "Was hinter einer Risikozahl steckt. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-24",
       "sha256": "acd71fc0307b3220050f39df74cb39ecf29470e4f9a62a6e33fc696fa46540ba",
-      "note": "Wenn der Dienstplan den Schlaf bestimmt. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: gesundheitsförde + rliche"
+      "note": "Wenn der Dienstplan den Schlaf bestimmt. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: gesundheitsförde + rliche",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-25",
-      "sha256": "db49fa8e52f910d6dee4b22b761b79f6a0370fc763c2130e36b5ca3ff74e31a5",
-      "note": "Weniger Tage, dieselbe Belastung?. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Arbeitsze + it"
+      "sha256": "94e3c26d164bfdf092774486e401b8e63e76e2a6774867b9e191c480402d8e72",
+      "note": "Weniger Tage, dieselbe Belastung?. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Arbeitsze + it",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 3,
+            "word": "wenige"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-26",
       "sha256": "717ce085dfc3bd880ee1785805ee15e191e9ea4ed1dfea496a45199d955785e2",
-      "note": "Die Kosten nach dem Kauf. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений"
+      "note": "Die Kosten nach dem Kauf. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-27",
       "sha256": "cb0f0c6b5f429784cdf8a2b8c7a040c226e1aea571ec3712da073a2c6c4159ca",
-      "note": "Sportangebote müssen erreichbar sein. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Öffnungszei + ten"
+      "note": "Sportangebote müssen erreichbar sein. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Öffnungszei + ten",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-28",
       "sha256": "5198b7c7f921a3231882350c9ff3f232d12ca1d713d898298a5b295395924f93",
-      "note": "Wenn die Uhr das Training bewertet. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Messverf + ahren"
+      "note": "Wenn die Uhr das Training bewertet. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Messverf + ahren",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-29",
-      "sha256": "0ed34aa8890e7007aac736435d8d7d8b44530c8ac5e062afb8d9de8150cfb3b2",
-      "note": "Warum ähnliche Beiträge immer wieder auftauchen. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений"
+      "sha256": "ddbc2a52249f0b33a31a1fdcb0da5fd3ead7e8e8d8302811f1298ac1ea3fd53a",
+      "note": "Warum ähnliche Beiträge immer wieder auftauchen. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 12,
+            "word": "selten"
+          },
+          {
+            "kind": "alternative",
+            "gap": 15,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-30",
-      "sha256": "acfe6dd1ffaf55d811b0eb40c1208348764410e4076564868238e66fad99ef92",
-      "note": "Eine gute Geschichte ersetzt keinen Beleg. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений"
+      "sha256": "6bdbcb45422c32043e9d999e454f9d5bf6ffadbb120825baec95899cd1e344cb",
+      "note": "Eine gute Geschichte ersetzt keinen Beleg. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 9,
+            "word": "leichter"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-31",
       "sha256": "86833f29550af3e0584998cdae42990c4d51ee6fa4fbc82db736f44643d99361",
-      "note": "Das Museum auf dem Bildschirm. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Bildsch + irm"
+      "note": "Das Museum auf dem Bildschirm. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Bildsch + irm",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-32",
       "sha256": "d4847c45fdd867bff1bb7f9e5e6f83b79e4ab470278ac3b654a64fb8c214b660",
-      "note": "Ein Festival hinterlässt mehr als Besucherzahlen. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Verkehrsbela + stung"
+      "note": "Ein Festival hinterlässt mehr als Besucherzahlen. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Verkehrsbela + stung",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-33",
-      "sha256": "b538c8c62fd9ca7552973f7138337d81d7aa55bcf8fc6b9ab32017970a3eb964",
-      "note": "Mehrweg ist eine Frage des gesamten Weges. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Rückgabemöglic + hkeiten"
+      "sha256": "d6ac1a8c962d2634f5a57f5c84a77d008d161e552ab105d191b3c306961457ad",
+      "note": "Mehrweg ist eine Frage des gesamten Weges. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Rückgabemöglic + hkeiten",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 13,
+            "word": "gering"
+          },
+          {
+            "kind": "alternative",
+            "gap": 16,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-34",
       "sha256": "95b38f05f6ad54e2436127ad1d2996df96443c7e61d222d640350ed0a4c5b0ca",
-      "note": "Wenn automatische Hilfe Wissen ersetzt. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений"
+      "note": "Wenn automatische Hilfe Wissen ersetzt. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-35",
-      "sha256": "ffddbff3da737e8d8c594d9f3011b1756f95d81219c61470120b69b938e58654",
-      "note": "Ein austauschbares Teil kann entscheidend sein. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений"
+      "sha256": "7c236c034ba37847279d24df17114e04edc926ba01aa99601a0611a6776cc060",
+      "note": "Ein austauschbares Teil kann entscheidend sein. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 12,
+            "word": "daher"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-36",
       "sha256": "0eae7045048668332b5d742b08891cc572e56c4da106155b2ac2c884cd54ba1c",
-      "note": "Auch ein unspektakuläres Ergebnis zählt. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Aussagekr + aft"
+      "note": "Auch ein unspektakuläres Ergebnis zählt. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Aussagekr + aft",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-37",
-      "sha256": "9dc2d94a4d0bbc8319b0cbff0469fa25bfe1d70b94fcd640b810d68b5b419c6e",
-      "note": "Veränderungen über Jahre beobachten. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений"
+      "sha256": "ee21b5c5593b0aceb651fe716d5e686693bb2ce6d17dd0360668a657c950d1ec",
+      "note": "Veränderungen über Jahre beobachten. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 8,
+            "word": "schwierig"
+          },
+          {
+            "kind": "alternative",
+            "gap": 9,
+            "word": "Teilnehmer"
+          },
+          {
+            "kind": "alternative",
+            "gap": 14,
+            "word": "darum"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-38",
       "sha256": "a684bb1cc9d2c298843221cbeacaba20e21685aca8ee461e7324c66d1755767a",
-      "note": "Familienfreundlichkeit zeigt sich im Alltag. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений"
+      "note": "Familienfreundlichkeit zeigt sich im Alltag. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-39",
-      "sha256": "9172d1c61006f0e5ddf97b83b24b72e2b9d10b93f006e56e8bc25867bda81bd6",
-      "note": "Viele Kontakte bedeuten nicht automatisch Nähe. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений"
+      "sha256": "a54a7cbb7f28e2ed6310052622adb3a8aa03da2063feb85fb44166db92805189",
+      "note": "Viele Kontakte bedeuten nicht automatisch Nähe. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 16,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-40",
-      "sha256": "25737227cbb63b70797f98340d8ffa924fb6006ecac4d8ef03d311c5939e1868",
-      "note": "Neue Wörter, vertraute Regeln. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Schreibwe + ise"
+      "sha256": "975c11485b5c6f1e6cdab3669167c9f833072bb6ff6113093e4509bab288cb3f",
+      "note": "Neue Wörter, vertraute Regeln. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений; книжные сокращения: Schreibwe + ise",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 7,
+            "word": "Daher"
+          },
+          {
+            "kind": "alternative",
+            "gap": 7,
+            "word": "Darum"
+          },
+          {
+            "kind": "alternative",
+            "gap": 7,
+            "word": "Damit"
+          }
+        ]
+      }
     },
     {
       "id": "v2-b2-41",
       "sha256": "0c2d0cef66ada3e62cbb6a2c8b635de82916d32249b874015fdd595ff6ff2ae9",
-      "note": "Ein verständlicher Brief spart Rückfragen. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений"
+      "note": "Ein verständlicher Brief spart Rückfragen. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-b2-42",
       "sha256": "f8a750047d77ca9d4d9429bae2986ccbdfb3bb66c66f3c5e7c90095345d1da75",
-      "note": "Mehrsprachig zusammenarbeiten. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений"
+      "note": "Mehrsprachig zusammenarbeiten. Развёрнутая аргументация, пассивные конструкции, распространённые определения и точная тематическая лексика. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-17",
-      "sha256": "8cadbbc03602e48b018dba37086df24609cd8c8e037cbc601d1229b2d047c990",
-      "note": "Was ein Abschluss sichtbar macht. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Bewertungsverf + ahren, Bildungswe + ge"
+      "sha256": "a5474b47ee18e10ada14c5a8f3bb3edf6c2fec76665b4d74fd466f4f15c9f74e",
+      "note": "Was ein Abschluss sichtbar macht. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Bewertungsverf + ahren, Bildungswe + ge",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 12,
+            "word": "leichter"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-18",
       "sha256": "9b22a91f01e7ac922dc872ef5e064887befb97f0f13feb1f94980a08b7237942",
-      "note": "Gleiche Prüfungsaufgaben, ungleiche Hürden. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений"
+      "note": "Gleiche Prüfungsaufgaben, ungleiche Hürden. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-19",
-      "sha256": "64d5a854ec5c1e047545d0ea5dedc26fdf091041d0101b1f0ee0d7604bf4a574",
-      "note": "Wer bei der Stadtplanung tatsächlich mitredet. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений"
+      "sha256": "3337e3e138a259564b0309ee95a8ec2648f8cd580a96a0310c0625e10bf92509",
+      "note": "Wer bei der Stadtplanung tatsächlich mitredet. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 14,
+            "word": "wirkungsvoll"
+          },
+          {
+            "kind": "alternative",
+            "gap": 19,
+            "word": "leichter"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-20",
       "sha256": "98631be54f876722c83ce12e4b714f15a8912323d89efb6817054de2b97e16f8",
-      "note": "Verdichtung zwischen Flächenschutz und Lebensqualität. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Freira + um, Stando + rt"
+      "note": "Verdichtung zwischen Flächenschutz und Lebensqualität. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Freira + um, Stando + rt",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-21",
       "sha256": "d00b23f63cf94314a90c05a606c1d5f1ada37754d8bee54df268afaccfd092fa",
-      "note": "Kompensation und die Frage nach vermiedenen Emissionen. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений"
+      "note": "Kompensation und die Frage nach vermiedenen Emissionen. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-22",
-      "sha256": "be0c7c67bb5bbc4a8eeb8e4a0ac563063abc204319b8649409c7b63ac6a6b236",
-      "note": "Mobilität als ungleich verteilte Möglichkeit. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений"
+      "sha256": "746b11661cafb3152027cb27bea53650dbea21d914596adbf4ff0b553965726b",
+      "note": "Mobilität als ungleich verteilte Möglichkeit. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 20,
+            "word": "dabei"
+          },
+          {
+            "kind": "alternative",
+            "gap": 20,
+            "word": "damit"
+          },
+          {
+            "kind": "alternative",
+            "gap": 20,
+            "word": "dann"
+          },
+          {
+            "kind": "explanation",
+            "gap": 16
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-23",
       "sha256": "bcd46d46ea16a74f787d1a22a3124a42e5226f03c74e7870891540e2003de845",
-      "note": "Prävention jenseits individueller Vorsätze. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Wohnumf + eld"
+      "note": "Prävention jenseits individueller Vorsätze. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Wohnumf + eld",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-24",
       "sha256": "dfea5350cf17804968f16b8a22364439d7401a2b2c243a4362330e443556b7f8",
-      "note": "Frühe Erkennung ist nicht automatisch ein Vorteil. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Fehlala + rme"
+      "note": "Frühe Erkennung ist nicht automatisch ein Vorteil. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Fehlala + rme",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-25",
-      "sha256": "4513fda039af80c80d504a9daa66faaeec56588dbf8ffc82fa218442e4885a35",
-      "note": "Essgewohnheiten entstehen nicht im luftleeren Raum. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений"
+      "sha256": "3bbb477ccd6e5856dcb8a9eba7e87344bf3802435a39f5e03d9473ee444157f1",
+      "note": "Essgewohnheiten entstehen nicht im luftleeren Raum. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 18,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-26",
       "sha256": "01100385951f46b567baeac50f3bd6ccab7f60735bea1c57e6487fc107ab163f",
-      "note": "Messbare Aktivität und tatsächlich geleistete Arbeit. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений"
+      "note": "Messbare Aktivität und tatsächlich geleistete Arbeit. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-27",
-      "sha256": "b52f4d87d39ad70bfb073892139d82b9573faf8447b235e1db4d925726a299f2",
-      "note": "Mehr Einkommen und dennoch weniger Spielraum. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Kaufkr + aft, Preisentwi + cklung"
+      "sha256": "c85fabe7010ba0638c725942d69ab1f80cfe7cf670e1a6ee20a7ea3ac0fa03a1",
+      "note": "Mehr Einkommen und dennoch weniger Spielraum. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Kaufkr + aft, Preisentwi + cklung",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 14,
+            "word": "wenn"
+          },
+          {
+            "kind": "explanation",
+            "gap": 8
+          },
+          {
+            "kind": "phrase"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-28",
-      "sha256": "7127a48f683211f405f3aaf12c5c28168f96b0bf4546429f922b8871f634dfd9",
-      "note": "Bezahlen ohne spürbare Unterbrechung. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений"
+      "sha256": "b37cb95955ab6f945ecf154b4be5b127035e585ecab1241b057901adc2485296",
+      "note": "Bezahlen ohne spürbare Unterbrechung. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 14,
+            "word": "schwer"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-29",
-      "sha256": "8a8a2cae6adf5ac566c72e093fb919b673b5d78253d6dc607ccea9e30345dd20",
-      "note": "Wenn Fortschritt nur noch in Zahlen erscheint. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Vergleichswer + ten, Erholungspha + sen"
+      "sha256": "bfa7452f7284fcd6ab3193e69479a663ce6cba4682c69142929a34b5d244f8ed",
+      "note": "Wenn Fortschritt nur noch in Zahlen erscheint. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Vergleichswer + ten, Erholungspha + sen",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 12,
+            "word": "Planes"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-30",
-      "sha256": "391a6c22d98f8f83005b7f9f97e422b8a32591aecbf0a6f22751966d87d3f099",
-      "note": "Freizeitflächen als umkämpfter öffentlicher Raum. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Tageszei + ten"
+      "sha256": "f6a5de1232019b998d394c143debd6adc37ee73b9223b31b87be0fe592c02035",
+      "note": "Freizeitflächen als umkämpfter öffentlicher Raum. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Tageszei + ten",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 20,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-31",
       "sha256": "de1deeb7538b4d902ae24f72ae9d7f04896e7bd417b4420c6df47544c7cfd8d4",
-      "note": "Der Verein zwischen Engagement und Dienstleistung. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений"
+      "note": "Der Verein zwischen Engagement und Dienstleistung. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-32",
-      "sha256": "524c647bc66b1dec4301dc680c9eadd30196577b646694172a6f5c0537239216",
-      "note": "Vertrautheit ist kein Nachweis für Wahrheit. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Ausgangspu + nkt"
+      "sha256": "5d461dd4052f0f6c8d1549d989380417809696b9e94f6d9f3de4d00a0f1f4387",
+      "note": "Vertrautheit ist kein Nachweis für Wahrheit. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Ausgangspu + nkt",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 1,
+            "word": "leichtere"
+          },
+          {
+            "kind": "alternative",
+            "gap": 13,
+            "word": "daher"
+          },
+          {
+            "kind": "alternative",
+            "gap": 13,
+            "word": "dabei"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-33",
       "sha256": "5a79f7319deb69f89c5c871bcf77cd6d5686c146ddc8ef513fd01decb5bdfb39",
-      "note": "Wenn Verweildauer zum Maßstab wird. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Sachver + halt, Spannungsverhä + ltnis"
+      "note": "Wenn Verweildauer zum Maßstab wird. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Sachver + halt, Spannungsverhä + ltnis",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-34",
-      "sha256": "3c2078977040d79cd96e90b521add6e77800dcbcd9dd45eb1e6d9ad88da8ed13",
-      "note": "Übersetzen verändert den Zugang zu Literatur. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: zurücktre + ten"
+      "sha256": "7b8596c6341fda7eec3387198e98079e5c27fa7d385b1d941ecdab591ccbebcf",
+      "note": "Übersetzen verändert den Zugang zu Literatur. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: zurücktre + ten",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 7,
+            "word": "leichter"
+          },
+          {
+            "kind": "alternative",
+            "gap": 12,
+            "word": "wenn"
+          },
+          {
+            "kind": "alternative",
+            "gap": 19,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-35",
-      "sha256": "6b7a966ef299ff767ff2474bbef5632c41f0ef3ab343dc6c05ec475b977c3f94",
-      "note": "Die Herkunft eines Ausstellungsstücks gehört zur Geschichte. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений"
+      "sha256": "46676b913c98230686db5286e6b8a82e8df304bf9f6adf7597bf64441c0f4918",
+      "note": "Die Herkunft eines Ausstellungsstücks gehört zur Geschichte. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 16,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-36",
-      "sha256": "29432cc1e9233b7c9f5397b8fbf6cf355a6ced6373f30ef8d1655dd70ceca30c",
-      "note": "Ein Umweltproblem lässt sich nicht auf eine Zahl reduzieren. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: hervorru + fen"
+      "sha256": "855669db947d750cf9623d2b19e10783ec9c15971081ab3dd9a92ca5a825657c",
+      "note": "Ein Umweltproblem lässt sich nicht auf eine Zahl reduzieren. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: hervorru + fen",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 10,
+            "word": "günstigen"
+          },
+          {
+            "kind": "alternative",
+            "gap": 10,
+            "word": "günstigeren"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-37",
       "sha256": "f7be45bd526733f838262c4752cb6222f37bbdaa3a4db9bde04c23dbcb149846",
-      "note": "Eine Erklärung muss mehr leisten als Plausibilität. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений"
+      "note": "Eine Erklärung muss mehr leisten als Plausibilität. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-38",
-      "sha256": "6e708696a5c605ea85bd078e542081ff82e0bda017c88f5b0f8b81587f349725",
-      "note": "Was eine Befragung über Zufriedenheit aussagt. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений"
+      "sha256": "942ac3c3ad8ea23e63a9aee77785832bfdd49bbc790e63576020c2392a0ce3f0",
+      "note": "Was eine Befragung über Zufriedenheit aussagt. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 17,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-39",
       "sha256": "9cb8b9908bfc93cb88b52d3280c558ace4117c313f00dea8f4c6d448c2c7f82a",
-      "note": "Bevölkerungsprognosen beschreiben keine feststehende Zukunft. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений"
+      "note": "Bevölkerungsprognosen beschreiben keine feststehende Zukunft. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-40",
       "sha256": "4d9e1d9754d1c59182d3ee89d63b8d6b6724665a6db87640f461d99d3e022979",
-      "note": "Starke Gemeinschaften können auch Grenzen ziehen. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений"
+      "note": "Starke Gemeinschaften können auch Grenzen ziehen. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     },
     {
       "id": "v2-c1-41",
-      "sha256": "0c896092e1d51879f8f5d3949e14c1fc11c95f941ee15d68daa4fad9cda3beed",
-      "note": "Bezeichnungen machen Unterschiede sichtbar und unsichtbar. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Sprachverwe + ndung"
+      "sha256": "0014ba4dd730e08fb4a9f471261374af76bca8d347549baefa8ae2d7cb468284",
+      "note": "Bezeichnungen machen Unterschiede sichtbar und unsichtbar. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений; книжные сокращения: Sprachverwe + ndung",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": [
+          {
+            "kind": "alternative",
+            "gap": 20,
+            "word": "deswegen"
+          }
+        ]
+      }
     },
     {
       "id": "v2-c1-42",
       "sha256": "8403889dff158ab43eb999dbfbe9febba9e68920db5cc5a207276613c0354225",
-      "note": "Wenn eine höfliche Andeutung zur unklaren Aufgabe wird. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений"
+      "note": "Wenn eine höfliche Andeutung zur unklaren Aufgabe wird. Абстрактные понятия, плотные именные группы, логические ограничения и сложные синтаксические связи. Сверены все 20 ответов и пояснений",
+      "contextReview": {
+        "date": "2026-12-04",
+        "gapsChecked": 20,
+        "changes": []
+      }
     }
   ]
 }
