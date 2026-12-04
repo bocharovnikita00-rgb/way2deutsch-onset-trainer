@@ -145,7 +145,7 @@
     if(state.practiceChecked)return;
     state.practiceChecked=true;const test=getTest(),answers=answersIn($('practiceText')),result=CTest.assess(test,answers);
     paintResult($('practiceText'),result);document.querySelector('[data-action="check-practice"]').disabled=true;
-    $('practiceResult').textContent=`${result.score} из 20 · ${percent(result.score,20)}%. Ниже есть объяснение каждого ответа`;
+    $('practiceResult').textContent=`${result.score} из 20 · ${percent(result.score,20)}%`;
     renderReview($('practiceReview'),test,result);
     addRecord({attemptId:`single-${Date.now()}-${test.id}`,kind:'single',title:test.title,score:result.score,total:20,entries:[{testId:test.id,answers}]});
     $('practiceResult').scrollIntoView({block:'start',behavior:'smooth'});

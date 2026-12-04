@@ -613,7 +613,7 @@ const TESTS = [
         "explanation": "trinken: пить; второй инфинитив, также зависит от darf"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-02",
@@ -826,7 +826,7 @@ const TESTS = [
         "explanation": "seine Sachen: свои вещи; множественное число от die Sache"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-03",
@@ -1047,7 +1047,7 @@ const TESTS = [
         "explanation": "alle: все; согласуется с können во множественном числе"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-04",
@@ -1260,7 +1260,7 @@ const TESTS = [
         "explanation": "wird … aufgeräumt: безличный Passiv, форма wird в единственном числе"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-05",
@@ -1449,7 +1449,9 @@ const TESTS = [
         "answer": "gen",
         "wordParts": null,
         "position": 294,
-        "alternatives": [],
+        "alternatives": [
+          "Frage"
+        ],
         "explanation": "Fragen: вопросы; множественное число от die Frage"
       },
       {
@@ -1473,7 +1475,7 @@ const TESTS = [
         "explanation": "hilfreiche Tipps: полезные советы; без артикля в Akkusativ Plural окончание -e"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-06",
@@ -1686,7 +1688,7 @@ const TESTS = [
         "explanation": "sich für etwas entscheiden: выбрать что-либо; возвратное местоимение"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-07",
@@ -1902,7 +1904,7 @@ const TESTS = [
         "explanation": "anschließend: после этого; поездка на работу следует за душем и переодеванием"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-08",
@@ -2118,7 +2120,7 @@ const TESTS = [
         "explanation": "auf dem Schreibtisch: на письменном столе; местонахождение, Dativ"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-01",
@@ -2334,7 +2336,7 @@ const TESTS = [
         "explanation": "niemand: никто; в придаточном цели никто не должен потерять желание общаться"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-02",
@@ -2552,7 +2554,7 @@ const TESTS = [
         "explanation": "nach etwas fragen: спрашивать о чём-либо; инфинитив после können"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-03",
@@ -2601,7 +2603,9 @@ const TESTS = [
         "answer": "cht",
         "wordParts": null,
         "position": 119,
-        "alternatives": [],
+        "alternatives": [
+          "leider"
+        ],
         "explanation": "leicht: легко; здесь разногласия могут возникнуть без особых причин"
       },
       {
@@ -2770,7 +2774,7 @@ const TESTS = [
         "explanation": "ein Problem: проблема; подлежащее среднего рода в Nominativ"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-04",
@@ -2935,7 +2939,8 @@ const TESTS = [
         "alternatives": [
           "Damit",
           "Daher",
-          "Dann"
+          "Dann",
+          "Dadurch"
         ],
         "explanation": "Dabei: при этом; обучение происходит во время ремонта"
       },
@@ -2990,7 +2995,7 @@ const TESTS = [
         "explanation": "ihrer Geräte: своих приборов; Genitiv Plural"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-05",
@@ -3206,7 +3211,7 @@ const TESTS = [
         "explanation": "auf öffentliche Verkehrsmittel umsteigen: пересесть на общественный транспорт"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-06",
@@ -3358,7 +3363,7 @@ const TESTS = [
         "wordParts": null,
         "position": 241,
         "alternatives": [],
-        "explanation": "das Handy: мобильный телефон; прямой объект направления взгляда"
+        "explanation": "das Handy: мобильный телефон; в сочетании auf das Handy schauen стоит Akkusativ после предлога auf"
       },
       {
         "index": 15,
@@ -3424,7 +3429,7 @@ const TESTS = [
         "explanation": "des Arbeitsplatzes: рабочего места; Genitiv единственного числа с -es"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-07",
@@ -3635,11 +3640,13 @@ const TESTS = [
         "answer": "cht",
         "wordParts": null,
         "position": 377,
-        "alternatives": [],
+        "alternatives": [
+          "leider"
+        ],
         "explanation": "leicht: легко; невнимательный читатель легко упускает детали"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-08",
@@ -3855,7 +3862,7 @@ const TESTS = [
         "explanation": "und соединяет проверку содержимого и удаление повреждённых книг"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-01",
@@ -4073,7 +4080,7 @@ const TESTS = [
         "explanation": "Entscheidend ist …: решающим является…; прилагательное в роли сказуемого"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-02",
@@ -4289,7 +4296,7 @@ const TESTS = [
         "explanation": "Erwartungen begrenzen: ограничивать ожидания; множественное число от Erwartung"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-03",
@@ -4504,7 +4511,7 @@ const TESTS = [
         "explanation": "Aufmerksamkeit verdienen: заслуживать внимания; устойчивое сочетание"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-04",
@@ -4720,7 +4727,7 @@ const TESTS = [
         "explanation": "Diskussion: обсуждение; подлежащее при kann sichtbar machen"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-05",
@@ -4936,7 +4943,7 @@ const TESTS = [
         "explanation": "wenn: если; вводит условия устойчивого результата, в конце steht и ausgewählt werden"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-06",
@@ -5156,7 +5163,7 @@ const TESTS = [
         "explanation": "Anforderungen erfüllen: выполнять требования; глагол в конце придаточного"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-07",
@@ -5347,7 +5354,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 406,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; конкретные сравнения предлагаются как следствие недостаточной понятности процентов"
       },
       {
@@ -5373,7 +5382,7 @@ const TESTS = [
         "explanation": "dürfen ... nicht: не должны, им нельзя; запрет скрывать неопределённость относится к Vergleiche"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-08",
@@ -5495,7 +5504,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 276,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; объясняет попытки привлечь разные группы"
       },
       {
@@ -5551,7 +5562,8 @@ const TESTS = [
         "alternatives": [
           "Damit",
           "Daher",
-          "Dann"
+          "Dann",
+          "Darum"
         ],
         "explanation": "Dabei: при этом; уточняет смысл участия"
       },
@@ -5596,7 +5608,7 @@ const TESTS = [
         "explanation": "sondern auch: но и; вторая часть конструкции nicht nur …"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-09",
@@ -5813,7 +5825,7 @@ const TESTS = [
         "explanation": "ihre Daten: их данные; данные исследователей, множественное число"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-10",
@@ -5832,7 +5844,9 @@ const TESTS = [
         "answer": "mal",
         "wordParts": null,
         "position": 85,
-        "alternatives": [],
+        "alternatives": [
+          "einst"
+        ],
         "explanation": "einmal erworben: когда-то приобретённый; einmal относится к моменту получения квалификации"
       },
       {
@@ -6029,7 +6043,7 @@ const TESTS = [
         "explanation": "unmittelbar angewendet: применено непосредственно; наречие описывает связь обучения с практикой"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-11",
@@ -6128,7 +6142,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 197,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; вывод из необходимости контролировать финансы"
       },
       {
@@ -6138,8 +6154,10 @@ const TESTS = [
         "answer": "enden",
         "wordParts": null,
         "position": 215,
-        "alternatives": [],
-        "explanation": "sämtliche laufenden Zahlungen: все текущие платежи; окончание -en"
+        "alternatives": [
+          "laufende"
+        ],
+        "explanation": "laufenden Zahlungen: текущих платежей; после sämtliche обычно -en, также допустимо сильное окончание -e: laufende"
       },
       {
         "index": 11,
@@ -6242,7 +6260,7 @@ const TESTS = [
         "explanation": "die vereinbarten Fristen: согласованные сроки; Akkusativ Plural"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-12",
@@ -6407,8 +6425,10 @@ const TESTS = [
         "answer": "lgender",
         "wordParts": null,
         "position": 327,
-        "alternatives": [],
-        "explanation": "sämtlicher nachfolgender Anschlüsse: всех последующих соединений; Genitiv Plural, окончание -er"
+        "alternatives": [
+          "nachfolgenden"
+        ],
+        "explanation": "nachfolgender Anschlüsse: последующих пересадок; Genitiv Plural после sämtlicher, допустимы nachfolgender и nachfolgenden"
       },
       {
         "index": 16,
@@ -6463,7 +6483,7 @@ const TESTS = [
         "explanation": "auch bei unerwarteten Störungen: даже при непредвиденных сбоях; auch расширяет условия действия решения"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-13",
@@ -6685,7 +6705,7 @@ const TESTS = [
         "explanation": "und соединяет две характеристики, которые следует учитывать: Bodenbeschaffenheit и Entwicklungszustand"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-14",
@@ -6796,7 +6816,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 234,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; вводит рекомендацию читателю"
       },
       {
@@ -6903,7 +6925,7 @@ const TESTS = [
         "explanation": "die Herkunft: происхождение; качество источника влияет на доверие"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-15",
@@ -7118,7 +7140,7 @@ const TESTS = [
         "explanation": "nicht selbstverständlich werden: не становиться само собой разумеющимся"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-16",
@@ -7292,7 +7314,9 @@ const TESTS = [
         "position": 378,
         "alternatives": [
           "dann",
-          "dafür"
+          "dafür",
+          "daher",
+          "darum"
         ],
         "explanation": "dabei: при этом; связывает принцип оценки прогресса с адаптированными занятиями"
       },
@@ -7340,7 +7364,7 @@ const TESTS = [
         "explanation": "ständig Vergleiche anstellen: постоянно сравнивать; наречие относится к anstellen"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-01",
@@ -7379,7 +7403,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 140,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; вывод из различия связи и причины"
       },
       {
@@ -7483,7 +7509,9 @@ const TESTS = [
         "answer": "nn",
         "wordParts": null,
         "position": 350,
-        "alternatives": [],
+        "alternatives": [
+          "weil"
+        ],
         "explanation": "wenn: если, когда; вводит условие убедительности"
       },
       {
@@ -7557,7 +7585,7 @@ const TESTS = [
         "explanation": "zu prüfen: проверять; инфинитив после versuchen"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-02",
@@ -7699,7 +7727,9 @@ const TESTS = [
         "answer": "wer",
         "wordParts": null,
         "position": 294,
-        "alternatives": [],
+        "alternatives": [
+          "schwerer"
+        ],
         "explanation": "schwer beziffern: трудно выразить в числах; наречие трудности"
       },
       {
@@ -7773,7 +7803,7 @@ const TESTS = [
         "explanation": "eine angemessene Bewertung: адекватная оценка; Nominativ женского рода"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-03",
@@ -7991,7 +8021,7 @@ const TESTS = [
         "explanation": "bleibt: остаётся; подлежащее die Frage в единственном числе"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-04",
@@ -8207,7 +8237,7 @@ const TESTS = [
         "explanation": "ausschließlich: исключительно; ограничивает критерий оценки только состоянием зданий"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-05",
@@ -8429,7 +8459,7 @@ const TESTS = [
         "explanation": "vom Nutzerverhalten: от поведения пользователей; Dativ после von, vom = von dem"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-06",
@@ -8649,7 +8679,7 @@ const TESTS = [
         "explanation": "Widersprüche: противоречия; множественное число от Widerspruch"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-07",
@@ -8768,7 +8798,9 @@ const TESTS = [
         "answer": "eich",
         "wordParts": null,
         "position": 317,
-        "alternatives": [],
+        "alternatives": [
+          "ungleichmäßig"
+        ],
         "explanation": "ungleich verteilte: неравномерно распределённые; ungleich уточняет Partizip II и не получает окончания"
       },
       {
@@ -8862,7 +8894,7 @@ const TESTS = [
         "explanation": "Wirksame Förderung: действенная поддержка; Nominativ женского рода без артикля"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-08",
@@ -9031,7 +9063,9 @@ const TESTS = [
         "answer": "here",
         "wordParts": null,
         "position": 360,
-        "alternatives": [],
+        "alternatives": [
+          "frühe"
+        ],
         "explanation": "frühere Annahmen: прежние предположения; Akkusativ Plural"
       },
       {
@@ -9063,8 +9097,10 @@ const TESTS = [
         "answer": "rigen",
         "wordParts": null,
         "position": 408,
-        "alternatives": [],
-        "explanation": "sämtliche bisherigen Ergebnisse: все прежние результаты; окончание -en"
+        "alternatives": [
+          "bisherige"
+        ],
+        "explanation": "bisherigen: прежние, полученные до настоящего момента; после sämtliche допустимы оба варианта: sämtliche bisherigen Ergebnisse и sämtliche bisherige Ergebnisse"
       },
       {
         "index": 20,
@@ -9077,7 +9113,7 @@ const TESTS = [
         "explanation": "wertlos werden: обесцениваться; -los обозначает отсутствие ценности"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-09",
@@ -9261,7 +9297,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 386,
-        "alternatives": [],
+        "alternatives": [
+          "Deswegen"
+        ],
         "explanation": "Deshalb: поэтому; вывод о необходимости описывать методику"
       },
       {
@@ -9295,7 +9333,7 @@ const TESTS = [
         "explanation": "der verwendeten Verfahren: использованных методов; Genitiv Plural с -en"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-10",
@@ -9334,7 +9372,9 @@ const TESTS = [
         "answer": "nn",
         "wordParts": null,
         "position": 145,
-        "alternatives": [],
+        "alternatives": [
+          "warum"
+        ],
         "explanation": "wann: когда; косвенный вопрос о моменте изменения процесса"
       },
       {
@@ -9510,11 +9550,13 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 449,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; вывод о необходимости совместной работы"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-11",
@@ -9676,7 +9718,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 339,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; объясняет цель экономических мер"
       },
       {
@@ -9730,7 +9774,7 @@ const TESTS = [
         "explanation": "beeinflusst: влияет; подлежащее выражено всей конструкцией Wie …"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-12",
@@ -9952,7 +9996,7 @@ const TESTS = [
         "explanation": "an Übernachtungszahlen ausgerichtet: ориентированный на число ночёвок; ausrichten an + Dativ"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-13",
@@ -9971,7 +10015,9 @@ const TESTS = [
         "answer": "ngere",
         "wordParts": null,
         "position": 143,
-        "alternatives": [],
+        "alternatives": [
+          "geringe"
+        ],
         "explanation": "geringere Emissionen: меньшие выбросы; сравнительная степень gering"
       },
       {
@@ -10158,7 +10204,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 476,
-        "alternatives": [],
+        "alternatives": [
+          "Deswegen"
+        ],
         "explanation": "Deshalb: поэтому; следствие риска нежелательных последствий"
       },
       {
@@ -10172,7 +10220,7 @@ const TESTS = [
         "explanation": "unterschiedliche Möglichkeiten: различные варианты; Nominativ Plural"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-14",
@@ -10391,7 +10439,7 @@ const TESTS = [
         "explanation": "vermutet wird: предполагается; Passiv в относительном придаточном, подлежащее Nutzen единственного числа"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-15",
@@ -10612,7 +10660,7 @@ const TESTS = [
         "explanation": "berücksichtigen: учитывать; инфинитив после muss"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-16",
@@ -10711,7 +10759,9 @@ const TESTS = [
         "answer": "enhangs",
         "wordParts": null,
         "position": 234,
-        "alternatives": [],
+        "alternatives": [
+          "Zusammenhanges"
+        ],
         "explanation": "dieses Zusammenhangs: этого контекста; Genitiv мужского рода с окончанием -s"
       },
       {
@@ -10825,7 +10875,7 @@ const TESTS = [
         "explanation": "solche Äußerungen: подобные высказывания; Akkusativ Plural после deuten"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-09",
@@ -11041,7 +11091,7 @@ const TESTS = [
         "explanation": "der: vor der Anmeldung: перед регистрацией; Dativ женского рода"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-10",
@@ -11120,7 +11170,9 @@ const TESTS = [
         "answer": "izen",
         "wordParts": null,
         "position": 140,
-        "alternatives": [],
+        "alternatives": [
+          "Notiz"
+        ],
         "explanation": "Notizen: seine Notizen: свои записи; множественное число"
       },
       {
@@ -11256,7 +11308,7 @@ const TESTS = [
         "explanation": "einer: nach einer Stunde: через час; Dativ женского рода"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-11",
@@ -11469,7 +11521,7 @@ const TESTS = [
         "explanation": "und: соединяет sucht и findet"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-12",
@@ -11685,7 +11737,7 @@ const TESTS = [
         "explanation": "das: das Gerät: прибор; Akkusativ среднего рода"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-13",
@@ -11900,7 +11952,7 @@ const TESTS = [
         "explanation": "und: соединяет bezahlt и nimmt"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-14",
@@ -12113,7 +12165,7 @@ const TESTS = [
         "explanation": "auf: auf dem Schild: на бирке; Dativ"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-15",
@@ -12328,7 +12380,7 @@ const TESTS = [
         "explanation": "Ärztin: врач-женщина; подлежащее при untersucht"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-16",
@@ -12541,7 +12593,7 @@ const TESTS = [
         "explanation": "Hause: zu Hause: дома; устойчивое выражение"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-17",
@@ -12600,7 +12652,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 115,
-        "alternatives": [],
+        "alternatives": [
+          "Deswegen"
+        ],
         "explanation": "Deshalb: поэтому; просьба вызвана занятостью в пятницу"
       },
       {
@@ -12757,17 +12811,17 @@ const TESTS = [
         "explanation": "ihrem: mit ihrem Chef: со своим начальником; Dativ мужского рода"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-18",
     "level": "A2",
     "topic": "Работа",
     "title": "Ein kleines Café sucht Hilfe",
-    "intro": "In einem Café hängt ein Schild mit einem Stellenangebot.",
+    "intro": "In einem Café entdeckt Lara ein Schild mit einem Stellenangebot.",
     "body": "Das Team sucht für die Wochenenden eine freundliche Hilfe. Lara interessiert sich für die Arbeit und geht hinein. Die Besitzerin fragt, ob sie schon in einem Café gearbeitet hat. Lara erzählt von ihrer früheren Stelle und stellt Fragen zu den Arbeitszeiten. Am nächsten Samstag darf sie einen Vormittag zur Probe mitarbeiten.",
     "ending": "Danach wollen beide entscheiden, ob sie sich eine Zusammenarbeit vorstellen können.",
-    "fullText": "In einem Café hängt ein Schild mit einem Stellenangebot. Das Team sucht für die Wochenenden eine freundliche Hilfe. Lara interessiert sich für die Arbeit und geht hinein. Die Besitzerin fragt, ob sie schon in einem Café gearbeitet hat. Lara erzählt von ihrer früheren Stelle und stellt Fragen zu den Arbeitszeiten. Am nächsten Samstag darf sie einen Vormittag zur Probe mitarbeiten. Danach wollen beide entscheiden, ob sie sich eine Zusammenarbeit vorstellen können.",
+    "fullText": "In einem Café entdeckt Lara ein Schild mit einem Stellenangebot. Das Team sucht für die Wochenenden eine freundliche Hilfe. Lara interessiert sich für die Arbeit und geht hinein. Die Besitzerin fragt, ob sie schon in einem Café gearbeitet hat. Lara erzählt von ihrer früheren Stelle und stellt Fragen zu den Arbeitszeiten. Am nächsten Samstag darf sie einen Vormittag zur Probe mitarbeiten. Danach wollen beide entscheiden, ob sie sich eine Zusammenarbeit vorstellen können.",
     "gaps": [
       {
         "index": 1,
@@ -12775,7 +12829,7 @@ const TESTS = [
         "prefix": "Te",
         "answer": "am",
         "wordParts": null,
-        "position": 61,
+        "position": 69,
         "alternatives": [],
         "explanation": "Team: команда; das Team, подлежащее единственного числа"
       },
@@ -12785,7 +12839,7 @@ const TESTS = [
         "prefix": "f",
         "answer": "ür",
         "wordParts": null,
-        "position": 72,
+        "position": 80,
         "alternatives": [],
         "explanation": "für: für die Wochenenden: на выходные; Akkusativ"
       },
@@ -12798,7 +12852,7 @@ const TESTS = [
           "Wochen",
           "enden"
         ],
-        "position": 80,
+        "position": 88,
         "alternatives": [],
         "explanation": "Wochenenden: выходные; множественное число Wochenende"
       },
@@ -12808,7 +12862,7 @@ const TESTS = [
         "prefix": "freun",
         "answer": "dliche",
         "wordParts": null,
-        "position": 97,
+        "position": 105,
         "alternatives": [],
         "explanation": "freundliche: eine freundliche Hilfe: приветливый помощник; окончание -e"
       },
@@ -12818,9 +12872,9 @@ const TESTS = [
         "prefix": "La",
         "answer": "ra",
         "wordParts": null,
-        "position": 116,
+        "position": 124,
         "alternatives": [],
-        "explanation": "Lara: имя девушки; она заинтересована в работе"
+        "explanation": "Lara: имя девушки, названной во вступлении; она заинтересована в работе"
       },
       {
         "index": 6,
@@ -12828,7 +12882,7 @@ const TESTS = [
         "prefix": "si",
         "answer": "ch",
         "wordParts": null,
-        "position": 134,
+        "position": 142,
         "alternatives": [],
         "explanation": "sich: sich interessieren für: интересоваться; возвратный глагол"
       },
@@ -12838,7 +12892,7 @@ const TESTS = [
         "prefix": "d",
         "answer": "ie",
         "wordParts": null,
-        "position": 143,
+        "position": 151,
         "alternatives": [],
         "explanation": "die: für die Arbeit: работой; Akkusativ после für"
       },
@@ -12848,7 +12902,7 @@ const TESTS = [
         "prefix": "u",
         "answer": "nd",
         "wordParts": null,
-        "position": 154,
+        "position": 162,
         "alternatives": [],
         "explanation": "und: соединяет interessiert sich и geht"
       },
@@ -12858,7 +12912,7 @@ const TESTS = [
         "prefix": "hin",
         "answer": "ein",
         "wordParts": null,
-        "position": 163,
+        "position": 171,
         "alternatives": [],
         "explanation": "hinein: внутрь; geht hinein означает заходит"
       },
@@ -12868,7 +12922,7 @@ const TESTS = [
         "prefix": "Besit",
         "answer": "zerin",
         "wordParts": null,
-        "position": 175,
+        "position": 183,
         "alternatives": [],
         "explanation": "Besitzerin: владелица; подлежащее при fragt"
       },
@@ -12878,7 +12932,7 @@ const TESTS = [
         "prefix": "o",
         "answer": "b",
         "wordParts": null,
-        "position": 193,
+        "position": 201,
         "alternatives": [],
         "explanation": "ob: ли; косвенный вопрос о прошлом опыте"
       },
@@ -12888,7 +12942,7 @@ const TESTS = [
         "prefix": "sc",
         "answer": "hon",
         "wordParts": null,
-        "position": 200,
+        "position": 208,
         "alternatives": [],
         "explanation": "schon: уже; опыт работы до этой встречи"
       },
@@ -12898,7 +12952,7 @@ const TESTS = [
         "prefix": "ei",
         "answer": "nem",
         "wordParts": null,
-        "position": 209,
+        "position": 217,
         "alternatives": [],
         "explanation": "einem: in einem Café: в кафе; Dativ среднего рода"
       },
@@ -12908,7 +12962,7 @@ const TESTS = [
         "prefix": "gearb",
         "answer": "eitet",
         "wordParts": null,
-        "position": 220,
+        "position": 228,
         "alternatives": [],
         "explanation": "gearbeitet: hat gearbeitet: работала; Partizip II от arbeiten с ge- и окончанием -et"
       },
@@ -12918,9 +12972,9 @@ const TESTS = [
         "prefix": "La",
         "answer": "ra",
         "wordParts": null,
-        "position": 236,
+        "position": 244,
         "alternatives": [],
-        "explanation": "Lara: имя той же соискательницы"
+        "explanation": "Lara: имя той же соискательницы, полностью данное во вступлении"
       },
       {
         "index": 16,
@@ -12928,7 +12982,7 @@ const TESTS = [
         "prefix": "v",
         "answer": "on",
         "wordParts": null,
-        "position": 249,
+        "position": 257,
         "alternatives": [],
         "explanation": "von: von ihrer Stelle erzählen: рассказывать о месте работы; Dativ"
       },
@@ -12938,7 +12992,7 @@ const TESTS = [
         "prefix": "früh",
         "answer": "eren",
         "wordParts": null,
-        "position": 259,
+        "position": 267,
         "alternatives": [],
         "explanation": "früheren: ihrer früheren Stelle: прежней работе; окончание -en"
       },
@@ -12948,7 +13002,7 @@ const TESTS = [
         "prefix": "u",
         "answer": "nd",
         "wordParts": null,
-        "position": 275,
+        "position": 283,
         "alternatives": [],
         "explanation": "und: соединяет erzählt и stellt"
       },
@@ -12958,7 +13012,7 @@ const TESTS = [
         "prefix": "Fra",
         "answer": "gen",
         "wordParts": null,
-        "position": 286,
+        "position": 294,
         "alternatives": [],
         "explanation": "Fragen: Fragen stellen: задавать вопросы"
       },
@@ -12968,12 +13022,12 @@ const TESTS = [
         "prefix": "d",
         "answer": "en",
         "wordParts": null,
-        "position": 296,
+        "position": 304,
         "alternatives": [],
         "explanation": "den: zu den Arbeitszeiten: о рабочем времени; Dativ Plural"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-19",
@@ -13192,7 +13246,7 @@ const TESTS = [
         "explanation": "zusammengekommen: ist zusammengekommen: накопилось; Perfekt с sein, zusammen + gekommen"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-20",
@@ -13407,7 +13461,7 @@ const TESTS = [
         "explanation": "Paket: посылка; Akkusativ после das"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-21",
@@ -13536,7 +13590,9 @@ const TESTS = [
         "answer": "gsam",
         "wordParts": null,
         "position": 197,
-        "alternatives": [],
+        "alternatives": [
+          "lange"
+        ],
         "explanation": "langsam: медленно; наречие к laufen"
       },
       {
@@ -13556,7 +13612,9 @@ const TESTS = [
         "answer": "ach",
         "wordParts": null,
         "position": 222,
-        "alternatives": [],
+        "alternatives": [
+          "Dann"
+        ],
         "explanation": "Danach: после этого; упражнения идут после бега"
       },
       {
@@ -13620,7 +13678,7 @@ const TESTS = [
         "explanation": "Regel: правило; Akkusativ после jede"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-22",
@@ -13837,7 +13895,7 @@ const TESTS = [
         "explanation": "mehrere: несколько; mehrere Pausen в Akkusativ Plural"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-23",
@@ -14006,7 +14064,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 284,
-        "alternatives": [],
+        "alternatives": [
+          "Deswegen"
+        ],
         "explanation": "Deshalb: поэтому; дата остаётся невыбранной"
       },
       {
@@ -14050,7 +14110,7 @@ const TESTS = [
         "explanation": "Gruppe: группа; подлежащее при entscheidet"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-24",
@@ -14079,7 +14139,10 @@ const TESTS = [
         "answer": "ade",
         "wordParts": null,
         "position": 87,
-        "alternatives": [],
+        "alternatives": [
+          "gern",
+          "gerne"
+        ],
         "explanation": "gerade: сейчас, как раз; рассказ происходит в этот момент"
       },
       {
@@ -14221,7 +14284,9 @@ const TESTS = [
         "answer": "ach",
         "wordParts": null,
         "position": 239,
-        "alternatives": [],
+        "alternatives": [
+          "Dann"
+        ],
         "explanation": "Danach: затем; разговор после отключения звука"
       },
       {
@@ -14265,7 +14330,7 @@ const TESTS = [
         "explanation": "die: die anderen: остальные друзья; Nominativ Plural"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-25",
@@ -14478,7 +14543,7 @@ const TESTS = [
         "explanation": "Freundinnen: подруги; множественное число Freundin"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-26",
@@ -14693,7 +14758,7 @@ const TESTS = [
         "explanation": "helfen: помогают; далее beim Aufräumen"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-27",
@@ -14857,7 +14922,9 @@ const TESTS = [
         "answer": "ach",
         "wordParts": null,
         "position": 253,
-        "alternatives": [],
+        "alternatives": [
+          "Dann"
+        ],
         "explanation": "Danach: после этого; рисование после чтения"
       },
       {
@@ -14916,7 +14983,7 @@ const TESTS = [
         "explanation": "können: могут; далее инфинитив aussuchen"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-28",
@@ -15026,7 +15093,7 @@ const TESTS = [
         "wordParts": null,
         "position": 178,
         "alternatives": [],
-        "explanation": "schauen: schauen nach: проверяют; отделяемое nachschauen"
+        "explanation": "schauen: nach den Pflanzen schauen: присматривать за растениями, проверять их состояние; nach здесь предлог с Dativ"
       },
       {
         "index": 11,
@@ -15129,7 +15196,7 @@ const TESTS = [
         "explanation": "sie: они; семья должна ждать"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-29",
@@ -15344,7 +15411,7 @@ const TESTS = [
         "explanation": "kaputte: für kaputte Elektrogeräte: для сломанных приборов; окончание -e"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-30",
@@ -15393,7 +15460,9 @@ const TESTS = [
         "answer": "igen",
         "wordParts": null,
         "position": 98,
-        "alternatives": [],
+        "alternatives": [
+          "einzelnen"
+        ],
         "explanation": "einigen: an einigen Stellen: в некоторых местах; Dativ Plural"
       },
       {
@@ -15423,7 +15492,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 143,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; скользкая земля объясняет выбор дорожки"
       },
       {
@@ -15557,7 +15628,7 @@ const TESTS = [
         "explanation": "Unterwegs: по дороге; сбор мусора во время прогулки"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-31",
@@ -15773,7 +15844,7 @@ const TESTS = [
         "explanation": "gedruckten: die gedruckten Seiten: напечатанные страницы; Partizip II с -en"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-32",
@@ -15986,7 +16057,7 @@ const TESTS = [
         "explanation": "einzelnen: die einzelnen Räume: отдельные комнаты; слабое окончание -en"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-33",
@@ -16198,11 +16269,13 @@ const TESTS = [
         "answer": "ach",
         "wordParts": null,
         "position": 302,
-        "alternatives": [],
+        "alternatives": [
+          "Dann"
+        ],
         "explanation": "Danach: затем; сообщение после небольшой зарядки"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-34",
@@ -16415,7 +16488,7 @@ const TESTS = [
         "explanation": "einigen: nach einigen Wochen: через несколько недель; Dativ Plural"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-35",
@@ -16624,11 +16697,13 @@ const TESTS = [
         "answer": "ach",
         "wordParts": null,
         "position": 311,
-        "alternatives": [],
+        "alternatives": [
+          "Dann"
+        ],
         "explanation": "Danach: затем; подсчёт следует за сбором ответов"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-36",
@@ -16841,7 +16916,7 @@ const TESTS = [
         "explanation": "noch: ещё; noch eine Weile означает ещё некоторое время"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-37",
@@ -17057,7 +17132,7 @@ const TESTS = [
         "explanation": "Großmutter: бабушка; Groß + Mutter"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-38",
@@ -17273,7 +17348,7 @@ const TESTS = [
         "explanation": "weitere: weitere Familien: другие семьи; Akkusativ Plural"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-39",
@@ -17486,7 +17561,7 @@ const TESTS = [
         "explanation": "und: соединяет ruft an и fragt"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-40",
@@ -17699,7 +17774,7 @@ const TESTS = [
         "explanation": "sie: она; Сора откладывает знакомые карточки"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-41",
@@ -17915,7 +17990,7 @@ const TESTS = [
         "explanation": "kann: может; единственное число для Gruppe"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-a2-42",
@@ -18131,7 +18206,7 @@ const TESTS = [
         "explanation": "verstanden: verstanden hat: поняла; Perfekt от verstehen без ge-"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-09",
@@ -18344,7 +18419,7 @@ const TESTS = [
         "explanation": "wichtige: wichtige Informationen: важная информация; Nominativ Plural"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-10",
@@ -18405,7 +18480,8 @@ const TESTS = [
         "position": 147,
         "alternatives": [
           "Dafür",
-          "Dabei"
+          "Dabei",
+          "Dann"
         ],
         "explanation": "Dazu: для этого; далее способ составить план"
       },
@@ -18436,7 +18512,9 @@ const TESTS = [
         "answer": "nere",
         "wordParts": null,
         "position": 175,
-        "alternatives": [],
+        "alternatives": [
+          "kleine"
+        ],
         "explanation": "kleinere: in kleinere Abschnitte: на более мелкие разделы; сравнительная степень"
       },
       {
@@ -18562,7 +18640,7 @@ const TESTS = [
         "explanation": "nicht: nicht immer: не всегда; ограничение понимания"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-11",
@@ -18724,7 +18802,9 @@ const TESTS = [
         "answer": "nn",
         "wordParts": null,
         "position": 272,
-        "alternatives": [],
+        "alternatives": [
+          "warum"
+        ],
         "explanation": "wann: когда; косвенный вопрос о времени шума"
       },
       {
@@ -18778,7 +18858,7 @@ const TESTS = [
         "explanation": "suchen: искать; инфинитив после sollte, управление nach"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-12",
@@ -18994,7 +19074,7 @@ const TESTS = [
         "explanation": "dauerhaft: постоянно; ответственность не должна оставаться только у одного"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-13",
@@ -19210,7 +19290,7 @@ const TESTS = [
         "explanation": "Lage: ситуация; подлежащее при ändert sich"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-14",
@@ -19299,7 +19379,9 @@ const TESTS = [
         "answer": "her",
         "wordParts": null,
         "position": 192,
-        "alternatives": [],
+        "alternatives": [
+          "vorab"
+        ],
         "explanation": "vorher: заранее; обсуждение до путешествия"
       },
       {
@@ -19428,7 +19510,7 @@ const TESTS = [
         "explanation": "angesprochen: angesprochen werden: обсуждаться; Partizip II от ansprechen"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-15",
@@ -19477,7 +19559,9 @@ const TESTS = [
         "answer": "her",
         "wordParts": null,
         "position": 116,
-        "alternatives": [],
+        "alternatives": [
+          "vorab"
+        ],
         "explanation": "vorher: заранее; записи до приёма"
       },
       {
@@ -19643,7 +19727,7 @@ const TESTS = [
         "explanation": "nur: только; вместо простого кивания"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-16",
@@ -19755,7 +19839,9 @@ const TESTS = [
         "answer": "sster",
         "wordParts": null,
         "position": 212,
-        "alternatives": [],
+        "alternatives": [
+          "bewusst"
+        ],
         "explanation": "bewusster: осознаннее; сравнительная степень bewusst"
       },
       {
@@ -19859,7 +19945,7 @@ const TESTS = [
         "explanation": "die: которая; относительное местоимение к Gewohnheit"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-17",
@@ -19930,7 +20016,9 @@ const TESTS = [
         "answer": "für",
         "wordParts": null,
         "position": 161,
-        "alternatives": [],
+        "alternatives": [
+          "dazu"
+        ],
         "explanation": "dafür: для этого; для выполнения задачи"
       },
       {
@@ -19950,7 +20038,9 @@ const TESTS = [
         "answer": "ine",
         "wordParts": null,
         "position": 188,
-        "alternatives": [],
+        "alternatives": [
+          "kleinere"
+        ],
         "explanation": "kleine: eine kleine Tätigkeit: небольшое дело; окончание -e"
       },
       {
@@ -20074,7 +20164,7 @@ const TESTS = [
         "explanation": "wenden: sich an jemanden wenden: обращаться к кому-либо"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-18",
@@ -20203,7 +20293,9 @@ const TESTS = [
         "answer": "ach",
         "wordParts": null,
         "position": 250,
-        "alternatives": [],
+        "alternatives": [
+          "Dann"
+        ],
         "explanation": "Danach: затем; обсуждение будущих действий после примера"
       },
       {
@@ -20289,7 +20381,7 @@ const TESTS = [
         "explanation": "zu: zu erwähnen: упомянуть; инфинитив с zu"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-19",
@@ -20504,7 +20596,7 @@ const TESTS = [
         "explanation": "kann: может; форма для Zubehör"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-20",
@@ -20523,7 +20615,9 @@ const TESTS = [
         "answer": "ine",
         "wordParts": null,
         "position": 77,
-        "alternatives": [],
+        "alternatives": [
+          "kleinere"
+        ],
         "explanation": "kleine: viele kleine Einkäufe: много небольших покупок; Nominativ Plural"
       },
       {
@@ -20700,7 +20794,9 @@ const TESTS = [
         "answer": "mehr",
         "wordParts": null,
         "position": 322,
-        "alternatives": [],
+        "alternatives": [
+          "vielleicht"
+        ],
         "explanation": "vielmehr: скорее; уточняет истинную цель обзора"
       },
       {
@@ -20724,7 +20820,7 @@ const TESTS = [
         "explanation": "und: соединяет важные и менее важные расходы"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-21",
@@ -20823,7 +20919,9 @@ const TESTS = [
         "answer": "ige",
         "wordParts": null,
         "position": 217,
-        "alternatives": [],
+        "alternatives": [
+          "einzelne"
+        ],
         "explanation": "einige: некоторые; речь об участниках курса"
       },
       {
@@ -20937,7 +21035,7 @@ const TESTS = [
         "explanation": "Wünsche: желания; Akkusativ Plural после die"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-22",
@@ -21155,7 +21253,7 @@ const TESTS = [
         "explanation": "seine: seine körperlichen Grenzen: свои физические ограничения; Akkusativ Plural"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-23",
@@ -21378,7 +21476,7 @@ const TESTS = [
         "explanation": "zu: etwas zu trinken: что-нибудь попить; инфинитив с zu"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-24",
@@ -21591,7 +21689,7 @@ const TESTS = [
         "explanation": "erwähnt: erwähnt werden: упоминаются; Passiv"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-25",
@@ -21810,7 +21908,7 @@ const TESTS = [
         "explanation": "kleine: eine kleine Nachfrage: короткое уточнение; окончание -e"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-26",
@@ -22023,7 +22121,7 @@ const TESTS = [
         "explanation": "Buch: im Buch: в книге; in dem"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-27",
@@ -22236,7 +22334,7 @@ const TESTS = [
         "explanation": "die: die Führung: экскурсия; Nominativ женского рода"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-28",
@@ -22451,7 +22549,7 @@ const TESTS = [
         "explanation": "den: den Platz: место; Akkusativ мужского рода"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-29",
@@ -22602,7 +22700,9 @@ const TESTS = [
         "answer": "rum",
         "wordParts": null,
         "position": 283,
-        "alternatives": [],
+        "alternatives": [
+          "wann"
+        ],
         "explanation": "warum: почему; косвенный вопрос о кошении"
       },
       {
@@ -22612,7 +22712,9 @@ const TESTS = [
         "answer": "ener",
         "wordParts": null,
         "position": 294,
-        "alternatives": [],
+        "alternatives": [
+          "selten"
+        ],
         "explanation": "seltener: реже; сравнительная степень selten"
       },
       {
@@ -22668,7 +22770,7 @@ const TESTS = [
         "explanation": "zugänglich: доступными; zugänglich bleiben означает оставаться доступными"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-30",
@@ -22883,7 +22985,7 @@ const TESTS = [
         "explanation": "Vorhersage: прогноз; Nominativ после eine"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-31",
@@ -23101,7 +23203,7 @@ const TESTS = [
         "explanation": "Anfragen: запросы; Akkusativ Plural после unbekannte"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-32",
@@ -23319,7 +23421,7 @@ const TESTS = [
         "explanation": "Zeitpunkt: момент; Zeit + Punkt"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-33",
@@ -23458,7 +23560,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 276,
-        "alternatives": [],
+        "alternatives": [
+          "Deswegen"
+        ],
         "explanation": "Deshalb: поэтому; вывод о предварительном просмотре маршрута"
       },
       {
@@ -23532,7 +23636,7 @@ const TESTS = [
         "explanation": "Umgebung: окружение; die Umgebung mitbeobachten означает также смотреть вокруг"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-34",
@@ -23747,7 +23851,7 @@ const TESTS = [
         "explanation": "Menschen: люди; подлежащее при mitmachen"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-35",
@@ -23948,7 +24052,9 @@ const TESTS = [
         "answer": "rere",
         "wordParts": null,
         "position": 328,
-        "alternatives": [],
+        "alternatives": [
+          "mehr"
+        ],
         "explanation": "mehrere: mehrere Bedingungen: несколько условий; Akkusativ Plural"
       },
       {
@@ -23962,7 +24068,7 @@ const TESTS = [
         "explanation": "gleichzeitig: одновременно; меняется несколько условий сразу"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-36",
@@ -24180,7 +24286,7 @@ const TESTS = [
         "explanation": "hilft: помогает; форма helfen для Test"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-37",
@@ -24395,7 +24501,7 @@ const TESTS = [
         "explanation": "besprechen: обсудить; инфинитив после sollten"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-38",
@@ -24610,7 +24716,7 @@ const TESTS = [
         "explanation": "Aufgaben: задачи; Akkusativ Plural после wechseln"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-39",
@@ -24823,7 +24929,7 @@ const TESTS = [
         "explanation": "ist: является; что является важным для семьи"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-40",
@@ -24862,7 +24968,9 @@ const TESTS = [
         "answer": "eller",
         "wordParts": null,
         "position": 112,
-        "alternatives": [],
+        "alternatives": [
+          "schnell"
+        ],
         "explanation": "schneller: быстрее; сравнительная степень schnell"
       },
       {
@@ -24922,7 +25030,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 193,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; связь с особенностями местной речи"
       },
       {
@@ -25036,7 +25146,7 @@ const TESTS = [
         "explanation": "vertraute: vertraute Muster: знакомые модели; Nominativ Plural"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-41",
@@ -25249,7 +25359,7 @@ const TESTS = [
         "explanation": "eigenen: im eigenen Leben: в своей жизни; окончание -en"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b1-42",
@@ -25409,7 +25519,9 @@ const TESTS = [
         "wordParts": null,
         "position": 283,
         "alternatives": [
-          "dabei"
+          "dabei",
+          "danach",
+          "daraufhin"
         ],
         "explanation": "dann: тогда; после пересказа задачи"
       },
@@ -25440,7 +25552,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 335,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; вывод о полезности вопросов"
       },
       {
@@ -25464,7 +25578,7 @@ const TESTS = [
         "explanation": "jemand: кто-то; подлежащее придаточного с dass"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-17",
@@ -25553,7 +25667,9 @@ const TESTS = [
         "answer": "ende",
         "wordParts": null,
         "position": 228,
-        "alternatives": [],
+        "alternatives": [
+          "Lerner"
+        ],
         "explanation": "Lernende: учащиеся; субстантивированное Partizip I"
       },
       {
@@ -25677,7 +25793,7 @@ const TESTS = [
         "explanation": "kann: может; форма для Austausch"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-18",
@@ -25895,7 +26011,7 @@ const TESTS = [
         "explanation": "Vorschläge: предложения; verschiedene Vorschläge vergleichen"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-19",
@@ -26037,7 +26153,9 @@ const TESTS = [
         "answer": "nere",
         "wordParts": null,
         "position": 289,
-        "alternatives": [],
+        "alternatives": [
+          "kleine"
+        ],
         "explanation": "kleinere: in kleinere Wohnungen: на меньшие квартиры; Akkusativ Plural"
       },
       {
@@ -26078,7 +26196,7 @@ const TESTS = [
         "wordParts": null,
         "position": 354,
         "alternatives": [],
-        "explanation": "Umbauten: перестройки; Plural от Umbau с умлаутом"
+        "explanation": "Umbauten: перестройки; Plural от Umbau с окончанием -ten, без умлаута"
       },
       {
         "index": 18,
@@ -26111,7 +26229,7 @@ const TESTS = [
         "explanation": "passenden: einer passenden Versorgung: подходящего обеспечения; -en"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-20",
@@ -26327,7 +26445,7 @@ const TESTS = [
         "explanation": "werden: sichtbar werden: становиться заметными"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-21",
@@ -26346,7 +26464,9 @@ const TESTS = [
         "answer": "äßigere",
         "wordParts": null,
         "position": 113,
-        "alternatives": [],
+        "alternatives": [
+          "gleichmäßige"
+        ],
         "explanation": "gleichmäßigere: eine gleichmäßigere Verteilung: более равномерное распределение; сравнительная степень"
       },
       {
@@ -26552,7 +26672,7 @@ const TESTS = [
         "explanation": "touristische: touristische Nachfrage: туристический спрос; Akkusativ женского рода"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-22",
@@ -26765,7 +26885,7 @@ const TESTS = [
         "explanation": "die: in die Planung: к планированию; Akkusativ"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-23",
@@ -26978,7 +27098,7 @@ const TESTS = [
         "explanation": "Informationen: сведения; Nominativ Plural после verständliche"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-24",
@@ -27196,7 +27316,7 @@ const TESTS = [
         "explanation": "von: von Arbeitsstunden: рабочих часов; Dativ Plural"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-25",
@@ -27235,7 +27355,9 @@ const TESTS = [
         "answer": "iger",
         "wordParts": null,
         "position": 129,
-        "alternatives": [],
+        "alternatives": [
+          "wenige"
+        ],
         "explanation": "weniger: weniger Tage: меньше дней; Akkusativ Plural"
       },
       {
@@ -27414,7 +27536,7 @@ const TESTS = [
         "explanation": "Ob: ли; косвенный вопрос о результате модели"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-26",
@@ -27629,7 +27751,7 @@ const TESTS = [
         "explanation": "voraussichtlich: предположительно; ожидаемый срок использования"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-27",
@@ -27845,7 +27967,7 @@ const TESTS = [
         "explanation": "aus: приставка aus завершает reicht aus"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-28",
@@ -28063,7 +28185,7 @@ const TESTS = [
         "explanation": "persönliche: das persönliche Körpergefühl: личное ощущение тела; -e"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-29",
@@ -28192,7 +28314,9 @@ const TESTS = [
         "answer": "ener",
         "wordParts": null,
         "position": 320,
-        "alternatives": [],
+        "alternatives": [
+          "selten"
+        ],
         "explanation": "seltener: реже; сравнительная степень selten"
       },
       {
@@ -28222,7 +28346,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 367,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; вывод о неполноте картины"
       },
       {
@@ -28276,7 +28402,7 @@ const TESTS = [
         "explanation": "ist: является; согласовано с was"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-30",
@@ -28375,7 +28501,9 @@ const TESTS = [
         "answer": "cht",
         "wordParts": null,
         "position": 244,
-        "alternatives": [],
+        "alternatives": [
+          "leichter"
+        ],
         "explanation": "leicht: легко; leicht im Gedächtnis bleiben"
       },
       {
@@ -28491,7 +28619,7 @@ const TESTS = [
         "explanation": "typisch: типичный; предикативное прилагательное без окончания"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-31",
@@ -28709,7 +28837,7 @@ const TESTS = [
         "explanation": "werden: verbunden werden: соединяться; Passiv Infinitiv"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-32",
@@ -28927,7 +29055,7 @@ const TESTS = [
         "explanation": "Eine: eine umfassende Bewertung: всесторонняя оценка; Nominativ"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-33",
@@ -29066,7 +29194,9 @@ const TESTS = [
         "answer": "nger",
         "wordParts": null,
         "position": 307,
-        "alternatives": [],
+        "alternatives": [
+          "gering"
+        ],
         "explanation": "geringer: меньшим; сравнительная степень gering"
       },
       {
@@ -29096,7 +29226,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 363,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; вывод о необходимости организовать возврат"
       },
       {
@@ -29143,7 +29275,7 @@ const TESTS = [
         "explanation": "die: die Bereitschaft: готовность; Nominativ"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-34",
@@ -29358,7 +29490,7 @@ const TESTS = [
         "explanation": "Bedarf: bei Bedarf: при необходимости; устойчивое сочетание"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-35",
@@ -29490,7 +29622,8 @@ const TESTS = [
         "wordParts": null,
         "position": 294,
         "alternatives": [
-          "dabei"
+          "dabei",
+          "daher"
         ],
         "explanation": "dafür: для этого; для возможности ремонта"
       },
@@ -29575,7 +29708,7 @@ const TESTS = [
         "explanation": "wirtschaftlich: экономически; wirtschaftlich beheben означает устранить с разумными затратами"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-36",
@@ -29791,7 +29924,7 @@ const TESTS = [
         "explanation": "Aussagekraft: доказательная сила; Aussage + Kraft"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-37",
@@ -29880,7 +30013,9 @@ const TESTS = [
         "answer": "eriger",
         "wordParts": null,
         "position": 251,
-        "alternatives": [],
+        "alternatives": [
+          "schwierig"
+        ],
         "explanation": "schwieriger: сложнее; сравнительная степень schwierig"
       },
       {
@@ -29890,7 +30025,9 @@ const TESTS = [
         "answer": "hmende",
         "wordParts": null,
         "position": 269,
-        "alternatives": [],
+        "alternatives": [
+          "Teilnehmer"
+        ],
         "explanation": "Teilnehmende: участники; субстантивированное Partizip I"
       },
       {
@@ -29942,7 +30079,8 @@ const TESTS = [
         "position": 348,
         "alternatives": [
           "daher",
-          "dadurch"
+          "dadurch",
+          "darum"
         ],
         "explanation": "dann: тогда; после выбывания участников"
       },
@@ -30009,7 +30147,7 @@ const TESTS = [
         "explanation": "Auswirkungen: последствия; welche Auswirkungen haben"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-38",
@@ -30222,7 +30360,7 @@ const TESTS = [
         "explanation": "angesprochen: angesprochen werden: обсуждаются; Passiv"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-39",
@@ -30393,7 +30531,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 353,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; вывод о содержании программ"
       },
       {
@@ -30437,7 +30577,7 @@ const TESTS = [
         "explanation": "Personen: люди; Genitiv Plural после vieler"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-40",
@@ -30519,7 +30659,10 @@ const TESTS = [
         "alternatives": [
           "Dadurch",
           "Danach",
-          "Dann"
+          "Dann",
+          "Daher",
+          "Darum",
+          "Damit"
         ],
         "explanation": "Dabei: при этом; в ходе заимствования"
       },
@@ -30659,7 +30802,7 @@ const TESTS = [
         "explanation": "Entscheidend: решающим является; предикативное прилагательное"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-41",
@@ -30872,7 +31015,7 @@ const TESTS = [
         "explanation": "wo: где; в местах, важных для понимания"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-b2-42",
@@ -31087,7 +31230,7 @@ const TESTS = [
         "explanation": "machen: сделать; второй инфинитив после helfen"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-17",
@@ -31219,7 +31362,9 @@ const TESTS = [
         "answer": "cht",
         "wordParts": null,
         "position": 358,
-        "alternatives": [],
+        "alternatives": [
+          "leichter"
+        ],
         "explanation": "leicht: легко; вероятность ошибочного отождествления"
       },
       {
@@ -31306,7 +31451,7 @@ const TESTS = [
         "explanation": "differenzierte: eine differenzierte Beurteilung: всесторонняя оценка; Partizip II с -e"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-18",
@@ -31523,7 +31668,7 @@ const TESTS = [
         "explanation": "Anforderungen: требования; Nominativ Plural после welche"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-19",
@@ -31672,7 +31817,9 @@ const TESTS = [
         "answer": "svoller",
         "wordParts": null,
         "position": 354,
-        "alternatives": [],
+        "alternatives": [
+          "wirkungsvoll"
+        ],
         "explanation": "wirkungsvoller: эффективнее; сравнительная степень wirkungsvoll"
       },
       {
@@ -31722,7 +31869,9 @@ const TESTS = [
         "answer": "cht",
         "wordParts": null,
         "position": 464,
-        "alternatives": [],
+        "alternatives": [
+          "leichter"
+        ],
         "explanation": "leicht: легко; риск принять позиции участников за все потребности"
       },
       {
@@ -31736,7 +31885,7 @@ const TESTS = [
         "explanation": "vollständiges: als vollständiges Abbild: как полное отражение; сильное -es"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-20",
@@ -31955,7 +32104,7 @@ const TESTS = [
         "explanation": "greift: greift zu kurz: слишком узко рассматривает вопрос"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-21",
@@ -32168,7 +32317,7 @@ const TESTS = [
         "explanation": "Bilanz: баланс; подлежащее при vermittelt"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-22",
@@ -32338,7 +32487,7 @@ const TESTS = [
         "wordParts": null,
         "position": 414,
         "alternatives": [],
-        "explanation": "Bewegung: перемещение; Akkusativ после wer"
+        "explanation": "Bewegung: перемещение; прямое дополнение к deutet в Akkusativ; wer является подлежащим"
       },
       {
         "index": 17,
@@ -32377,11 +32526,15 @@ const TESTS = [
         "answer": "her",
         "wordParts": null,
         "position": 492,
-        "alternatives": [],
+        "alternatives": [
+          "dabei",
+          "damit",
+          "dann"
+        ],
         "explanation": "daher: поэтому; вывод о структурных ограничениях"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-23",
@@ -32599,7 +32752,7 @@ const TESTS = [
         "explanation": "Bedingungen: условия; Akkusativ Plural после berücksichtigen"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-24",
@@ -32817,7 +32970,7 @@ const TESTS = [
         "explanation": "nicht: nicht ausreichen: быть недостаточным"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-25",
@@ -33006,7 +33159,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 409,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; вывод об изменении среды"
       },
       {
@@ -33030,7 +33185,7 @@ const TESTS = [
         "explanation": "als: чем; сравнительное andere Wirkungen als"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-26",
@@ -33245,7 +33400,7 @@ const TESTS = [
         "explanation": "zwischen: zwischen Information und Aussage: между данными и выводом; Dativ"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-27",
@@ -33253,9 +33408,9 @@ const TESTS = [
     "topic": "Деньги и покупки",
     "title": "Mehr Einkommen und dennoch weniger Spielraum",
     "intro": "Eine gestiegene Geldsumme bedeutet nicht zwangsläufig, dass mehr Güter und Dienstleistungen verfügbar werden.",
-    "body": "Für die tatsächliche Kaufkraft ist maßgeblich, wie sich das Einkommen im Verhältnis zu den benötigten Ausgaben entwickelt. Dabei kann eine durchschnittliche Preisentwicklung individuelle Belastungen nur eingeschränkt abbilden, weil Haushalte ihr Geld unterschiedlich verwenden. Wer einen besonders großen Anteil für unvermeidbare Kosten aufbringen muss, verfügt über geringere Anpassungsmöglichkeiten. Eine differenzierte Betrachtung unterscheidet deshalb zwischen nominalen Veränderungen und den daraus entstehenden realen Handlungsspielräumen.",
+    "body": "Für die tatsächliche Kaufkraft ist maßgeblich, wie sich das Einkommen im Verhältnis zu den notwendigen Ausgaben entwickelt. Dabei kann eine durchschnittliche Preisentwicklung individuelle Belastungen nur eingeschränkt abbilden, weil Haushalte ihr Geld unterschiedlich verwenden. Wer einen besonders großen Anteil für unvermeidbare Kosten aufbringen muss, verfügt über geringere Anpassungsmöglichkeiten. Eine differenzierte Betrachtung unterscheidet deshalb zwischen nominalen Veränderungen und den daraus entstehenden realen Handlungsspielräumen.",
     "ending": "Eine einzelne Durchschnittszahl beschreibt diese Unterschiede nur unvollständig, selbst wenn sie korrekt berechnet wurde.",
-    "fullText": "Eine gestiegene Geldsumme bedeutet nicht zwangsläufig, dass mehr Güter und Dienstleistungen verfügbar werden. Für die tatsächliche Kaufkraft ist maßgeblich, wie sich das Einkommen im Verhältnis zu den benötigten Ausgaben entwickelt. Dabei kann eine durchschnittliche Preisentwicklung individuelle Belastungen nur eingeschränkt abbilden, weil Haushalte ihr Geld unterschiedlich verwenden. Wer einen besonders großen Anteil für unvermeidbare Kosten aufbringen muss, verfügt über geringere Anpassungsmöglichkeiten. Eine differenzierte Betrachtung unterscheidet deshalb zwischen nominalen Veränderungen und den daraus entstehenden realen Handlungsspielräumen. Eine einzelne Durchschnittszahl beschreibt diese Unterschiede nur unvollständig, selbst wenn sie korrekt berechnet wurde.",
+    "fullText": "Eine gestiegene Geldsumme bedeutet nicht zwangsläufig, dass mehr Güter und Dienstleistungen verfügbar werden. Für die tatsächliche Kaufkraft ist maßgeblich, wie sich das Einkommen im Verhältnis zu den notwendigen Ausgaben entwickelt. Dabei kann eine durchschnittliche Preisentwicklung individuelle Belastungen nur eingeschränkt abbilden, weil Haushalte ihr Geld unterschiedlich verwenden. Wer einen besonders großen Anteil für unvermeidbare Kosten aufbringen muss, verfügt über geringere Anpassungsmöglichkeiten. Eine differenzierte Betrachtung unterscheidet deshalb zwischen nominalen Veränderungen und den daraus entstehenden realen Handlungsspielräumen. Eine einzelne Durchschnittszahl beschreibt diese Unterschiede nur unvollständig, selbst wenn sie korrekt berechnet wurde.",
     "gaps": [
       {
         "index": 1,
@@ -33336,9 +33491,9 @@ const TESTS = [
         "prefix": "Ausg",
         "answer": "aben",
         "wordParts": null,
-        "position": 212,
+        "position": 213,
         "alternatives": [],
-        "explanation": "Ausgaben: расходы; Dativ Plural после benötigten"
+        "explanation": "Ausgaben: расходы; в сочетании zu den notwendigen Ausgaben стоит Dativ Plural после zu"
       },
       {
         "index": 9,
@@ -33346,7 +33501,7 @@ const TESTS = [
         "prefix": "Da",
         "answer": "bei",
         "wordParts": null,
-        "position": 233,
+        "position": 234,
         "alternatives": [],
         "explanation": "Dabei: при этом; уточняет различия между домохозяйствами"
       },
@@ -33356,7 +33511,7 @@ const TESTS = [
         "prefix": "ei",
         "answer": "ne",
         "wordParts": null,
-        "position": 244,
+        "position": 245,
         "alternatives": [],
         "explanation": "eine: eine durchschnittliche Preisentwicklung: средняя динамика цен; Nominativ"
       },
@@ -33369,7 +33524,7 @@ const TESTS = [
           "Preis",
           "entwicklung"
         ],
-        "position": 267,
+        "position": 268,
         "alternatives": [],
         "explanation": "Preisentwicklung: динамика цен; Preis + Entwicklung"
       },
@@ -33379,7 +33534,7 @@ const TESTS = [
         "prefix": "Belas",
         "answer": "tungen",
         "wordParts": null,
-        "position": 297,
+        "position": 298,
         "alternatives": [],
         "explanation": "Belastungen: нагрузки; Akkusativ Plural после individuelle"
       },
@@ -33389,7 +33544,7 @@ const TESTS = [
         "prefix": "einges",
         "answer": "chränkt",
         "wordParts": null,
-        "position": 313,
+        "position": 314,
         "alternatives": [],
         "explanation": "eingeschränkt: ограниченно; nur eingeschränkt abbilden"
       },
@@ -33399,8 +33554,10 @@ const TESTS = [
         "prefix": "we",
         "answer": "il",
         "wordParts": null,
-        "position": 337,
-        "alternatives": [],
+        "position": 338,
+        "alternatives": [
+          "wenn"
+        ],
         "explanation": "weil: потому что; причина слабого отражения личных расходов"
       },
       {
@@ -33409,7 +33566,7 @@ const TESTS = [
         "prefix": "i",
         "answer": "hr",
         "wordParts": null,
-        "position": 352,
+        "position": 353,
         "alternatives": [],
         "explanation": "ihr: ihr Geld: свои деньги; Akkusativ среднего рода"
       },
@@ -33419,7 +33576,7 @@ const TESTS = [
         "prefix": "untersc",
         "answer": "hiedlich",
         "wordParts": null,
-        "position": 361,
+        "position": 362,
         "alternatives": [],
         "explanation": "unterschiedlich: по-разному; разные структуры расходов"
       },
@@ -33429,7 +33586,7 @@ const TESTS = [
         "prefix": "W",
         "answer": "er",
         "wordParts": null,
-        "position": 388,
+        "position": 389,
         "alternatives": [],
         "explanation": "Wer: тот, кто; вводит условие высокой обязательной нагрузки"
       },
@@ -33439,7 +33596,7 @@ const TESTS = [
         "prefix": "beso",
         "answer": "nders",
         "wordParts": null,
-        "position": 398,
+        "position": 399,
         "alternatives": [],
         "explanation": "besonders: особенно; усиление großen Anteil"
       },
@@ -33449,7 +33606,7 @@ const TESTS = [
         "prefix": "Ant",
         "answer": "eil",
         "wordParts": null,
-        "position": 415,
+        "position": 416,
         "alternatives": [],
         "explanation": "Anteil: доля; Akkusativ после einen"
       },
@@ -33459,12 +33616,12 @@ const TESTS = [
         "prefix": "unverm",
         "answer": "eidbare",
         "wordParts": null,
-        "position": 426,
+        "position": 427,
         "alternatives": [],
         "explanation": "unvermeidbare: für unvermeidbare Kosten: на неизбежные расходы; Akkusativ Plural"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-28",
@@ -33613,7 +33770,9 @@ const TESTS = [
         "answer": "erer",
         "wordParts": null,
         "position": 339,
-        "alternatives": [],
+        "alternatives": [
+          "schwer"
+        ],
         "explanation": "schwerer: труднее; schwerer fallen означает даваться труднее"
       },
       {
@@ -33679,7 +33838,7 @@ const TESTS = [
         "explanation": "zwangsläufig: неизбежно; отрицается универсальность следствия"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-29",
@@ -33814,7 +33973,9 @@ const TESTS = [
         "answer": "ans",
         "wordParts": null,
         "position": 320,
-        "alternatives": [],
+        "alternatives": [
+          "Planes"
+        ],
         "explanation": "Plans: план; Genitiv мужского рода с -s"
       },
       {
@@ -33898,7 +34059,7 @@ const TESTS = [
         "explanation": "Leistung: результативность; Dativ после zwischen kurzfristiger"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-30",
@@ -34110,11 +34271,13 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 460,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; вывод о риске сохранения исключения"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-31",
@@ -34327,7 +34490,7 @@ const TESTS = [
         "explanation": "bleiben: tragbar bleiben: оставаться посильными"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-32",
@@ -34346,7 +34509,9 @@ const TESTS = [
         "answer": "chte",
         "wordParts": null,
         "position": 106,
-        "alternatives": [],
+        "alternatives": [
+          "leichtere"
+        ],
         "explanation": "leichte: die leichte Wiedererkennbarkeit: лёгкость узнавания; -e"
       },
       {
@@ -34466,7 +34631,10 @@ const TESTS = [
         "answer": "nn",
         "wordParts": null,
         "position": 326,
-        "alternatives": [],
+        "alternatives": [
+          "daher",
+          "dabei"
+        ],
         "explanation": "dann: тогда; при забытом первоисточнике"
       },
       {
@@ -34547,7 +34715,7 @@ const TESTS = [
         "explanation": "muss: должна; форма для Prüfung"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-33",
@@ -34766,7 +34934,7 @@ const TESTS = [
         "explanation": "und: соединяет стимулы и качество"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-34",
@@ -34845,7 +35013,9 @@ const TESTS = [
         "answer": "terer",
         "wordParts": null,
         "position": 238,
-        "alternatives": [],
+        "alternatives": [
+          "leichter"
+        ],
         "explanation": "leichterer: zugunsten leichterer Verständlichkeit: ради большей понятности; Genitiv"
       },
       {
@@ -34898,7 +35068,9 @@ const TESTS = [
         "answer": "il",
         "wordParts": null,
         "position": 344,
-        "alternatives": [],
+        "alternatives": [
+          "wenn"
+        ],
         "explanation": "weil: потому что; причина невозможности полного совпадения"
       },
       {
@@ -34968,7 +35140,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 466,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; вывод о необходимости выбора"
       },
       {
@@ -34982,7 +35156,7 @@ const TESTS = [
         "explanation": "Ansprüche: требования; Akkusativ Plural после unterschiedliche"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-35",
@@ -35151,7 +35325,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 403,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; вывод из недостатка документов"
       },
       {
@@ -35195,7 +35371,7 @@ const TESTS = [
         "explanation": "Vermutungen: предположения; Dativ Plural после begründeten"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-36",
@@ -35307,7 +35483,10 @@ const TESTS = [
         "answer": "igsten",
         "wordParts": null,
         "position": 260,
-        "alternatives": [],
+        "alternatives": [
+          "günstigen",
+          "günstigeren"
+        ],
         "explanation": "günstigsten: den günstigsten Kennwert: наиболее выгодный показатель; превосходная степень"
       },
       {
@@ -35413,7 +35592,7 @@ const TESTS = [
         "explanation": "wurden: berücksichtigt wurden: были учтены; Passiv Präteritum"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-37",
@@ -35626,7 +35805,7 @@ const TESTS = [
         "explanation": "genügt: отвечает, достаточно; genügen требует Dativ Anforderungen"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-38",
@@ -35810,7 +35989,9 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 416,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; вывод об ограничениях измерения"
       },
       {
@@ -35844,7 +36025,7 @@ const TESTS = [
         "explanation": "seiner: seiner begrenzten Erfassung: его ограниченным измерением; Dativ"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-39",
@@ -36057,7 +36238,7 @@ const TESTS = [
         "explanation": "als: чем; сравнительное hilfreicher als"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-40",
@@ -36272,7 +36453,7 @@ const TESTS = [
         "explanation": "sowohl: sowohl ... als auch: как ..., так и ..."
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-41",
@@ -36484,11 +36665,13 @@ const TESTS = [
         "answer": "halb",
         "wordParts": null,
         "position": 466,
-        "alternatives": [],
+        "alternatives": [
+          "deswegen"
+        ],
         "explanation": "deshalb: поэтому; вывод о необходимости проверять категории"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   },
   {
     "id": "v2-c1-42",
@@ -36703,7 +36886,7 @@ const TESTS = [
         "explanation": "Höflichkeit: auf Höflichkeit verzichten: отказаться от вежливости; Akkusativ"
       }
     ],
-    "version": "2026-12-03-book2"
+    "version": "2026-12-04-context1"
   }
 ];
 const EXAM_FORMS = [

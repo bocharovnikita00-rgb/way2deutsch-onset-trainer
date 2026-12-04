@@ -5,7 +5,7 @@
   else root.CTest = api;
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   "use strict";
-  const VERSION = "2026-12-03-book2";
+  const VERSION = "2026-12-04-context1";
   const TEXT_MS = 5 * 60 * 1000;
   const WORD_RE = /[A-Za-zÄÖÜäöüß]+/g;
   const words = text => [...text.matchAll(WORD_RE)].map(m => ({word:m[0], position:m.index}));
